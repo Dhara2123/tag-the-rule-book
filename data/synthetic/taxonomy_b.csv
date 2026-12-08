@@ -1,0 +1,524 @@
+term_id,preferred_label,description,alt_labels,broader_id
+PRV,Personal data processing,Provisions concerning personal data processing.,,
+PRV-10,Data collection,"Requirements, rights and rules concerning data collection.",,PRV
+PRV-10-011,Data collection threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of data collection),trigger amount|materiality threshold|limit,PRV-10
+PRV-10-022,Data collection notification deadline,"When a report, notice or response must be made. (in the context of data collection)",reporting deadline|time limit|turnaround,PRV-10
+PRV-10-022-A,Data collection deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of data collection),hour-based deadline,PRV-10-022
+PRV-10-022-B,Data collection deadline in days,Deadline expressed in days from a stated date. (in the context of data collection),day-based deadline,PRV-10-022
+PRV-10-033,Data collection consent requirement,Need for the individual's prior agreement before acting. (in the context of data collection),opt-in|permission|authorisation,PRV-10
+PRV-10-044,Data collection retention limit,Maximum period for which information may be kept. (in the context of data collection),storage limitation|deletion|retention period,PRV-10
+PRV-10-055,Data collection access right,Entitlement of an individual to see or obtain information held. (in the context of data collection),right of access|copy of data|disclosure to individual,PRV-10
+PRV-10-066,Data collection safeguard standard,Required technical or organisational protective measures. (in the context of data collection),security measures|controls|protection standard,PRV-10
+PRV-10-077,Data collection third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of data collection),flow-down|processor obligations|contractual pass-through,PRV-10
+PRV-10-088,Data collection cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of data collection),international transfer|third-country transfer|data localisation,PRV-10
+PRV-10-099,Data collection audit and testing,Periodic independent review or testing of effectiveness. (in the context of data collection),independent review|effectiveness testing|assurance,PRV-10
+PRV-10-110,Data collection escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of data collection),senior management reporting|board reporting|escalation,PRV-10
+PRV-10-121,Data collection documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of data collection),written record|register|documented basis,PRV-10
+PRV-11,Privacy notices,"Requirements, rights and rules concerning privacy notices.",,PRV
+PRV-11-011,Privacy notices threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of privacy notices),trigger amount|materiality threshold|limit,PRV-11
+PRV-11-022,Privacy notices notification deadline,"When a report, notice or response must be made. (in the context of privacy notices)",reporting deadline|time limit|turnaround,PRV-11
+PRV-11-022-A,Privacy notices deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of privacy notices),hour-based deadline,PRV-11-022
+PRV-11-022-B,Privacy notices deadline in days,Deadline expressed in days from a stated date. (in the context of privacy notices),day-based deadline,PRV-11-022
+PRV-11-033,Privacy notices consent requirement,Need for the individual's prior agreement before acting. (in the context of privacy notices),opt-in|permission|authorisation,PRV-11
+PRV-11-044,Privacy notices retention limit,Maximum period for which information may be kept. (in the context of privacy notices),storage limitation|deletion|retention period,PRV-11
+PRV-11-055,Privacy notices access right,Entitlement of an individual to see or obtain information held. (in the context of privacy notices),right of access|copy of data|disclosure to individual,PRV-11
+PRV-11-066,Privacy notices safeguard standard,Required technical or organisational protective measures. (in the context of privacy notices),security measures|controls|protection standard,PRV-11
+PRV-11-077,Privacy notices third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of privacy notices),flow-down|processor obligations|contractual pass-through,PRV-11
+PRV-11-088,Privacy notices cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of privacy notices),international transfer|third-country transfer|data localisation,PRV-11
+PRV-11-099,Privacy notices audit and testing,Periodic independent review or testing of effectiveness. (in the context of privacy notices),independent review|effectiveness testing|assurance,PRV-11
+PRV-11-110,Privacy notices escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of privacy notices),senior management reporting|board reporting|escalation,PRV-11
+PRV-12,Data subject requests,"Requirements, rights and rules concerning data subject requests.",,PRV
+PRV-12-011,Data subject requests threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of data subject requests),trigger amount|materiality threshold|limit,PRV-12
+PRV-12-022,Data subject requests notification deadline,"When a report, notice or response must be made. (in the context of data subject requests)",reporting deadline|time limit|turnaround,PRV-12
+PRV-12-022-A,Data subject requests deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of data subject requests),hour-based deadline,PRV-12-022
+PRV-12-022-B,Data subject requests deadline in days,Deadline expressed in days from a stated date. (in the context of data subject requests),day-based deadline,PRV-12-022
+PRV-12-033,Data subject requests consent requirement,Need for the individual's prior agreement before acting. (in the context of data subject requests),opt-in|permission|authorisation,PRV-12
+PRV-12-044,Data subject requests retention limit,Maximum period for which information may be kept. (in the context of data subject requests),storage limitation|deletion|retention period,PRV-12
+PRV-12-055,Data subject requests access right,Entitlement of an individual to see or obtain information held. (in the context of data subject requests),right of access|copy of data|disclosure to individual,PRV-12
+PRV-12-066,Data subject requests safeguard standard,Required technical or organisational protective measures. (in the context of data subject requests),security measures|controls|protection standard,PRV-12
+PRV-12-077,Data subject requests third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of data subject requests),flow-down|processor obligations|contractual pass-through,PRV-12
+PRV-12-088,Data subject requests cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of data subject requests),international transfer|third-country transfer|data localisation,PRV-12
+PRV-12-099,Data subject requests audit and testing,Periodic independent review or testing of effectiveness. (in the context of data subject requests),independent review|effectiveness testing|assurance,PRV-12
+PRV-12-110,Data subject requests escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of data subject requests),senior management reporting|board reporting|escalation,PRV-12
+PRV-12-121,Data subject requests documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of data subject requests),written record|register|documented basis,PRV-12
+PRV-13,Profiling,"Requirements, rights and rules concerning profiling.",,PRV
+PRV-13-011,Profiling threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of profiling),trigger amount|materiality threshold|limit,PRV-13
+PRV-13-022,Profiling notification deadline,"When a report, notice or response must be made. (in the context of profiling)",reporting deadline|time limit|turnaround,PRV-13
+PRV-13-022-A,Profiling deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of profiling),hour-based deadline,PRV-13-022
+PRV-13-022-B,Profiling deadline in days,Deadline expressed in days from a stated date. (in the context of profiling),day-based deadline,PRV-13-022
+PRV-13-033,Profiling consent requirement,Need for the individual's prior agreement before acting. (in the context of profiling),opt-in|permission|authorisation,PRV-13
+PRV-13-044,Profiling retention limit,Maximum period for which information may be kept. (in the context of profiling),storage limitation|deletion|retention period,PRV-13
+PRV-13-055,Profiling access right,Entitlement of an individual to see or obtain information held. (in the context of profiling),right of access|copy of data|disclosure to individual,PRV-13
+PRV-13-066,Profiling safeguard standard,Required technical or organisational protective measures. (in the context of profiling),security measures|controls|protection standard,PRV-13
+PRV-13-077,Profiling third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of profiling),flow-down|processor obligations|contractual pass-through,PRV-13
+PRV-13-088,Profiling cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of profiling),international transfer|third-country transfer|data localisation,PRV-13
+PRV-13-099,Profiling audit and testing,Periodic independent review or testing of effectiveness. (in the context of profiling),independent review|effectiveness testing|assurance,PRV-13
+PRV-13-110,Profiling escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of profiling),senior management reporting|board reporting|escalation,PRV-13
+PRV-13-121,Profiling documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of profiling),written record|register|documented basis,PRV-13
+PRV-14,Data minimisation,"Requirements, rights and rules concerning data minimisation.",,PRV
+PRV-14-011,Data minimisation threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of data minimisation),trigger amount|materiality threshold|limit,PRV-14
+PRV-14-022,Data minimisation notification deadline,"When a report, notice or response must be made. (in the context of data minimisation)",reporting deadline|time limit|turnaround,PRV-14
+PRV-14-022-A,Data minimisation deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of data minimisation),hour-based deadline,PRV-14-022
+PRV-14-022-B,Data minimisation deadline in days,Deadline expressed in days from a stated date. (in the context of data minimisation),day-based deadline,PRV-14-022
+PRV-14-033,Data minimisation consent requirement,Need for the individual's prior agreement before acting. (in the context of data minimisation),opt-in|permission|authorisation,PRV-14
+PRV-14-044,Data minimisation retention limit,Maximum period for which information may be kept. (in the context of data minimisation),storage limitation|deletion|retention period,PRV-14
+PRV-14-055,Data minimisation access right,Entitlement of an individual to see or obtain information held. (in the context of data minimisation),right of access|copy of data|disclosure to individual,PRV-14
+PRV-14-066,Data minimisation safeguard standard,Required technical or organisational protective measures. (in the context of data minimisation),security measures|controls|protection standard,PRV-14
+PRV-14-077,Data minimisation third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of data minimisation),flow-down|processor obligations|contractual pass-through,PRV-14
+PRV-14-088,Data minimisation cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of data minimisation),international transfer|third-country transfer|data localisation,PRV-14
+PRV-14-099,Data minimisation audit and testing,Periodic independent review or testing of effectiveness. (in the context of data minimisation),independent review|effectiveness testing|assurance,PRV-14
+PRV-14-110,Data minimisation escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of data minimisation),senior management reporting|board reporting|escalation,PRV-14
+PRV-14-121,Data minimisation documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of data minimisation),written record|register|documented basis,PRV-14
+AML,Anti-money laundering,Provisions concerning anti-money laundering.,,
+AML-15,Transaction monitoring,"Requirements, rights and rules concerning transaction monitoring.",,AML
+AML-15-011,Transaction monitoring threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of transaction monitoring),trigger amount|materiality threshold|limit,AML-15
+AML-15-022,Transaction monitoring notification deadline,"When a report, notice or response must be made. (in the context of transaction monitoring)",reporting deadline|time limit|turnaround,AML-15
+AML-15-022-A,Transaction monitoring deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of transaction monitoring),hour-based deadline,AML-15-022
+AML-15-022-B,Transaction monitoring deadline in days,Deadline expressed in days from a stated date. (in the context of transaction monitoring),day-based deadline,AML-15-022
+AML-15-033,Transaction monitoring consent requirement,Need for the individual's prior agreement before acting. (in the context of transaction monitoring),opt-in|permission|authorisation,AML-15
+AML-15-044,Transaction monitoring retention limit,Maximum period for which information may be kept. (in the context of transaction monitoring),storage limitation|deletion|retention period,AML-15
+AML-15-055,Transaction monitoring access right,Entitlement of an individual to see or obtain information held. (in the context of transaction monitoring),right of access|copy of data|disclosure to individual,AML-15
+AML-15-066,Transaction monitoring safeguard standard,Required technical or organisational protective measures. (in the context of transaction monitoring),security measures|controls|protection standard,AML-15
+AML-15-077,Transaction monitoring third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of transaction monitoring),flow-down|processor obligations|contractual pass-through,AML-15
+AML-15-088,Transaction monitoring cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of transaction monitoring),international transfer|third-country transfer|data localisation,AML-15
+AML-15-099,Transaction monitoring audit and testing,Periodic independent review or testing of effectiveness. (in the context of transaction monitoring),independent review|effectiveness testing|assurance,AML-15
+AML-15-110,Transaction monitoring escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of transaction monitoring),senior management reporting|board reporting|escalation,AML-15
+AML-15-121,Transaction monitoring documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of transaction monitoring),written record|register|documented basis,AML-15
+AML-16,Suspicious activity reports,"Requirements, rights and rules concerning suspicious activity reports.",,AML
+AML-16-011,Suspicious activity reports threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of suspicious activity reports),trigger amount|materiality threshold|limit,AML-16
+AML-16-022,Suspicious activity reports notification deadline,"When a report, notice or response must be made. (in the context of suspicious activity reports)",reporting deadline|time limit|turnaround,AML-16
+AML-16-022-A,Suspicious activity reports deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of suspicious activity reports),hour-based deadline,AML-16-022
+AML-16-022-B,Suspicious activity reports deadline in days,Deadline expressed in days from a stated date. (in the context of suspicious activity reports),day-based deadline,AML-16-022
+AML-16-033,Suspicious activity reports consent requirement,Need for the individual's prior agreement before acting. (in the context of suspicious activity reports),opt-in|permission|authorisation,AML-16
+AML-16-044,Suspicious activity reports retention limit,Maximum period for which information may be kept. (in the context of suspicious activity reports),storage limitation|deletion|retention period,AML-16
+AML-16-055,Suspicious activity reports access right,Entitlement of an individual to see or obtain information held. (in the context of suspicious activity reports),right of access|copy of data|disclosure to individual,AML-16
+AML-16-066,Suspicious activity reports safeguard standard,Required technical or organisational protective measures. (in the context of suspicious activity reports),security measures|controls|protection standard,AML-16
+AML-16-077,Suspicious activity reports third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of suspicious activity reports),flow-down|processor obligations|contractual pass-through,AML-16
+AML-16-088,Suspicious activity reports cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of suspicious activity reports),international transfer|third-country transfer|data localisation,AML-16
+AML-16-099,Suspicious activity reports audit and testing,Periodic independent review or testing of effectiveness. (in the context of suspicious activity reports),independent review|effectiveness testing|assurance,AML-16
+AML-16-110,Suspicious activity reports escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of suspicious activity reports),senior management reporting|board reporting|escalation,AML-16
+AML-16-121,Suspicious activity reports documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of suspicious activity reports),written record|register|documented basis,AML-16
+AML-17,Sanctions screening,"Requirements, rights and rules concerning sanctions screening.",,AML
+AML-17-011,Sanctions screening threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of sanctions screening),trigger amount|materiality threshold|limit,AML-17
+AML-17-022,Sanctions screening notification deadline,"When a report, notice or response must be made. (in the context of sanctions screening)",reporting deadline|time limit|turnaround,AML-17
+AML-17-022-A,Sanctions screening deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of sanctions screening),hour-based deadline,AML-17-022
+AML-17-022-B,Sanctions screening deadline in days,Deadline expressed in days from a stated date. (in the context of sanctions screening),day-based deadline,AML-17-022
+AML-17-033,Sanctions screening consent requirement,Need for the individual's prior agreement before acting. (in the context of sanctions screening),opt-in|permission|authorisation,AML-17
+AML-17-044,Sanctions screening retention limit,Maximum period for which information may be kept. (in the context of sanctions screening),storage limitation|deletion|retention period,AML-17
+AML-17-055,Sanctions screening access right,Entitlement of an individual to see or obtain information held. (in the context of sanctions screening),right of access|copy of data|disclosure to individual,AML-17
+AML-17-066,Sanctions screening safeguard standard,Required technical or organisational protective measures. (in the context of sanctions screening),security measures|controls|protection standard,AML-17
+AML-17-077,Sanctions screening third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of sanctions screening),flow-down|processor obligations|contractual pass-through,AML-17
+AML-17-088,Sanctions screening cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of sanctions screening),international transfer|third-country transfer|data localisation,AML-17
+AML-17-099,Sanctions screening audit and testing,Periodic independent review or testing of effectiveness. (in the context of sanctions screening),independent review|effectiveness testing|assurance,AML-17
+AML-17-110,Sanctions screening escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of sanctions screening),senior management reporting|board reporting|escalation,AML-17
+AML-17-121,Sanctions screening documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of sanctions screening),written record|register|documented basis,AML-17
+AML-18,Wire transfers,"Requirements, rights and rules concerning wire transfers.",,AML
+AML-18-011,Wire transfers threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of wire transfers),trigger amount|materiality threshold|limit,AML-18
+AML-18-022,Wire transfers notification deadline,"When a report, notice or response must be made. (in the context of wire transfers)",reporting deadline|time limit|turnaround,AML-18
+AML-18-022-A,Wire transfers deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of wire transfers),hour-based deadline,AML-18-022
+AML-18-022-B,Wire transfers deadline in days,Deadline expressed in days from a stated date. (in the context of wire transfers),day-based deadline,AML-18-022
+AML-18-033,Wire transfers consent requirement,Need for the individual's prior agreement before acting. (in the context of wire transfers),opt-in|permission|authorisation,AML-18
+AML-18-044,Wire transfers retention limit,Maximum period for which information may be kept. (in the context of wire transfers),storage limitation|deletion|retention period,AML-18
+AML-18-055,Wire transfers access right,Entitlement of an individual to see or obtain information held. (in the context of wire transfers),right of access|copy of data|disclosure to individual,AML-18
+AML-18-066,Wire transfers safeguard standard,Required technical or organisational protective measures. (in the context of wire transfers),security measures|controls|protection standard,AML-18
+AML-18-077,Wire transfers third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of wire transfers),flow-down|processor obligations|contractual pass-through,AML-18
+AML-18-088,Wire transfers cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of wire transfers),international transfer|third-country transfer|data localisation,AML-18
+AML-18-099,Wire transfers audit and testing,Periodic independent review or testing of effectiveness. (in the context of wire transfers),independent review|effectiveness testing|assurance,AML-18
+AML-18-110,Wire transfers escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of wire transfers),senior management reporting|board reporting|escalation,AML-18
+AML-18-121,Wire transfers documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of wire transfers),written record|register|documented basis,AML-18
+AML-19,Cash transactions,"Requirements, rights and rules concerning cash transactions.",,AML
+AML-19-011,Cash transactions threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of cash transactions),trigger amount|materiality threshold|limit,AML-19
+AML-19-022,Cash transactions notification deadline,"When a report, notice or response must be made. (in the context of cash transactions)",reporting deadline|time limit|turnaround,AML-19
+AML-19-022-A,Cash transactions deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of cash transactions),hour-based deadline,AML-19-022
+AML-19-022-B,Cash transactions deadline in days,Deadline expressed in days from a stated date. (in the context of cash transactions),day-based deadline,AML-19-022
+AML-19-033,Cash transactions consent requirement,Need for the individual's prior agreement before acting. (in the context of cash transactions),opt-in|permission|authorisation,AML-19
+AML-19-044,Cash transactions retention limit,Maximum period for which information may be kept. (in the context of cash transactions),storage limitation|deletion|retention period,AML-19
+AML-19-055,Cash transactions access right,Entitlement of an individual to see or obtain information held. (in the context of cash transactions),right of access|copy of data|disclosure to individual,AML-19
+AML-19-066,Cash transactions safeguard standard,Required technical or organisational protective measures. (in the context of cash transactions),security measures|controls|protection standard,AML-19
+AML-19-077,Cash transactions third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of cash transactions),flow-down|processor obligations|contractual pass-through,AML-19
+AML-19-088,Cash transactions cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of cash transactions),international transfer|third-country transfer|data localisation,AML-19
+AML-19-099,Cash transactions audit and testing,Periodic independent review or testing of effectiveness. (in the context of cash transactions),independent review|effectiveness testing|assurance,AML-19
+AML-19-110,Cash transactions escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of cash transactions),senior management reporting|board reporting|escalation,AML-19
+CYB,Cybersecurity,Provisions concerning cybersecurity.,,
+CYB-20,Access control,"Requirements, rights and rules concerning access control.",,CYB
+CYB-20-011,Access control threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of access control),trigger amount|materiality threshold|limit,CYB-20
+CYB-20-022,Access control notification deadline,"When a report, notice or response must be made. (in the context of access control)",reporting deadline|time limit|turnaround,CYB-20
+CYB-20-022-A,Access control deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of access control),hour-based deadline,CYB-20-022
+CYB-20-022-B,Access control deadline in days,Deadline expressed in days from a stated date. (in the context of access control),day-based deadline,CYB-20-022
+CYB-20-033,Access control consent requirement,Need for the individual's prior agreement before acting. (in the context of access control),opt-in|permission|authorisation,CYB-20
+CYB-20-044,Access control retention limit,Maximum period for which information may be kept. (in the context of access control),storage limitation|deletion|retention period,CYB-20
+CYB-20-055,Access control access right,Entitlement of an individual to see or obtain information held. (in the context of access control),right of access|copy of data|disclosure to individual,CYB-20
+CYB-20-066,Access control safeguard standard,Required technical or organisational protective measures. (in the context of access control),security measures|controls|protection standard,CYB-20
+CYB-20-077,Access control third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of access control),flow-down|processor obligations|contractual pass-through,CYB-20
+CYB-20-088,Access control cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of access control),international transfer|third-country transfer|data localisation,CYB-20
+CYB-20-099,Access control audit and testing,Periodic independent review or testing of effectiveness. (in the context of access control),independent review|effectiveness testing|assurance,CYB-20
+CYB-20-110,Access control escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of access control),senior management reporting|board reporting|escalation,CYB-20
+CYB-21,Encryption,"Requirements, rights and rules concerning encryption.",,CYB
+CYB-21-011,Encryption threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of encryption),trigger amount|materiality threshold|limit,CYB-21
+CYB-21-022,Encryption notification deadline,"When a report, notice or response must be made. (in the context of encryption)",reporting deadline|time limit|turnaround,CYB-21
+CYB-21-022-A,Encryption deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of encryption),hour-based deadline,CYB-21-022
+CYB-21-022-B,Encryption deadline in days,Deadline expressed in days from a stated date. (in the context of encryption),day-based deadline,CYB-21-022
+CYB-21-033,Encryption consent requirement,Need for the individual's prior agreement before acting. (in the context of encryption),opt-in|permission|authorisation,CYB-21
+CYB-21-044,Encryption retention limit,Maximum period for which information may be kept. (in the context of encryption),storage limitation|deletion|retention period,CYB-21
+CYB-21-055,Encryption access right,Entitlement of an individual to see or obtain information held. (in the context of encryption),right of access|copy of data|disclosure to individual,CYB-21
+CYB-21-066,Encryption safeguard standard,Required technical or organisational protective measures. (in the context of encryption),security measures|controls|protection standard,CYB-21
+CYB-21-077,Encryption third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of encryption),flow-down|processor obligations|contractual pass-through,CYB-21
+CYB-21-088,Encryption cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of encryption),international transfer|third-country transfer|data localisation,CYB-21
+CYB-21-099,Encryption audit and testing,Periodic independent review or testing of effectiveness. (in the context of encryption),independent review|effectiveness testing|assurance,CYB-21
+CYB-21-110,Encryption escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of encryption),senior management reporting|board reporting|escalation,CYB-21
+CYB-21-121,Encryption documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of encryption),written record|register|documented basis,CYB-21
+CYB-22,Vulnerability management,"Requirements, rights and rules concerning vulnerability management.",,CYB
+CYB-22-011,Vulnerability management threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of vulnerability management),trigger amount|materiality threshold|limit,CYB-22
+CYB-22-022,Vulnerability management notification deadline,"When a report, notice or response must be made. (in the context of vulnerability management)",reporting deadline|time limit|turnaround,CYB-22
+CYB-22-022-A,Vulnerability management deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of vulnerability management),hour-based deadline,CYB-22-022
+CYB-22-022-B,Vulnerability management deadline in days,Deadline expressed in days from a stated date. (in the context of vulnerability management),day-based deadline,CYB-22-022
+CYB-22-033,Vulnerability management consent requirement,Need for the individual's prior agreement before acting. (in the context of vulnerability management),opt-in|permission|authorisation,CYB-22
+CYB-22-044,Vulnerability management retention limit,Maximum period for which information may be kept. (in the context of vulnerability management),storage limitation|deletion|retention period,CYB-22
+CYB-22-055,Vulnerability management access right,Entitlement of an individual to see or obtain information held. (in the context of vulnerability management),right of access|copy of data|disclosure to individual,CYB-22
+CYB-22-066,Vulnerability management safeguard standard,Required technical or organisational protective measures. (in the context of vulnerability management),security measures|controls|protection standard,CYB-22
+CYB-22-077,Vulnerability management third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of vulnerability management),flow-down|processor obligations|contractual pass-through,CYB-22
+CYB-22-088,Vulnerability management cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of vulnerability management),international transfer|third-country transfer|data localisation,CYB-22
+CYB-22-099,Vulnerability management audit and testing,Periodic independent review or testing of effectiveness. (in the context of vulnerability management),independent review|effectiveness testing|assurance,CYB-22
+CYB-22-110,Vulnerability management escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of vulnerability management),senior management reporting|board reporting|escalation,CYB-22
+CYB-22-121,Vulnerability management documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of vulnerability management),written record|register|documented basis,CYB-22
+CYB-23,Logging and monitoring,"Requirements, rights and rules concerning logging and monitoring.",,CYB
+CYB-23-011,Logging and monitoring threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of logging and monitoring),trigger amount|materiality threshold|limit,CYB-23
+CYB-23-022,Logging and monitoring notification deadline,"When a report, notice or response must be made. (in the context of logging and monitoring)",reporting deadline|time limit|turnaround,CYB-23
+CYB-23-022-A,Logging and monitoring deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of logging and monitoring),hour-based deadline,CYB-23-022
+CYB-23-022-B,Logging and monitoring deadline in days,Deadline expressed in days from a stated date. (in the context of logging and monitoring),day-based deadline,CYB-23-022
+CYB-23-033,Logging and monitoring consent requirement,Need for the individual's prior agreement before acting. (in the context of logging and monitoring),opt-in|permission|authorisation,CYB-23
+CYB-23-044,Logging and monitoring retention limit,Maximum period for which information may be kept. (in the context of logging and monitoring),storage limitation|deletion|retention period,CYB-23
+CYB-23-055,Logging and monitoring access right,Entitlement of an individual to see or obtain information held. (in the context of logging and monitoring),right of access|copy of data|disclosure to individual,CYB-23
+CYB-23-066,Logging and monitoring safeguard standard,Required technical or organisational protective measures. (in the context of logging and monitoring),security measures|controls|protection standard,CYB-23
+CYB-23-077,Logging and monitoring third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of logging and monitoring),flow-down|processor obligations|contractual pass-through,CYB-23
+CYB-23-088,Logging and monitoring cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of logging and monitoring),international transfer|third-country transfer|data localisation,CYB-23
+CYB-23-099,Logging and monitoring audit and testing,Periodic independent review or testing of effectiveness. (in the context of logging and monitoring),independent review|effectiveness testing|assurance,CYB-23
+CYB-23-110,Logging and monitoring escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of logging and monitoring),senior management reporting|board reporting|escalation,CYB-23
+CYB-24,Incident planning,"Requirements, rights and rules concerning incident planning.",,CYB
+CYB-24-011,Incident planning threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of incident planning),trigger amount|materiality threshold|limit,CYB-24
+CYB-24-022,Incident planning notification deadline,"When a report, notice or response must be made. (in the context of incident planning)",reporting deadline|time limit|turnaround,CYB-24
+CYB-24-022-A,Incident planning deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of incident planning),hour-based deadline,CYB-24-022
+CYB-24-022-B,Incident planning deadline in days,Deadline expressed in days from a stated date. (in the context of incident planning),day-based deadline,CYB-24-022
+CYB-24-033,Incident planning consent requirement,Need for the individual's prior agreement before acting. (in the context of incident planning),opt-in|permission|authorisation,CYB-24
+CYB-24-044,Incident planning retention limit,Maximum period for which information may be kept. (in the context of incident planning),storage limitation|deletion|retention period,CYB-24
+CYB-24-055,Incident planning access right,Entitlement of an individual to see or obtain information held. (in the context of incident planning),right of access|copy of data|disclosure to individual,CYB-24
+CYB-24-066,Incident planning safeguard standard,Required technical or organisational protective measures. (in the context of incident planning),security measures|controls|protection standard,CYB-24
+CYB-24-077,Incident planning third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of incident planning),flow-down|processor obligations|contractual pass-through,CYB-24
+CYB-24-088,Incident planning cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of incident planning),international transfer|third-country transfer|data localisation,CYB-24
+CYB-24-099,Incident planning audit and testing,Periodic independent review or testing of effectiveness. (in the context of incident planning),independent review|effectiveness testing|assurance,CYB-24
+CYB-24-110,Incident planning escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of incident planning),senior management reporting|board reporting|escalation,CYB-24
+CYB-24-121,Incident planning documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of incident planning),written record|register|documented basis,CYB-24
+BRC,Breach response,Provisions concerning breach response.,,
+BRC-25,Breach detection,"Requirements, rights and rules concerning breach detection.",,BRC
+BRC-25-011,Breach detection threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of breach detection),trigger amount|materiality threshold|limit,BRC-25
+BRC-25-022,Breach detection notification deadline,"When a report, notice or response must be made. (in the context of breach detection)",reporting deadline|time limit|turnaround,BRC-25
+BRC-25-022-A,Breach detection deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of breach detection),hour-based deadline,BRC-25-022
+BRC-25-022-B,Breach detection deadline in days,Deadline expressed in days from a stated date. (in the context of breach detection),day-based deadline,BRC-25-022
+BRC-25-033,Breach detection consent requirement,Need for the individual's prior agreement before acting. (in the context of breach detection),opt-in|permission|authorisation,BRC-25
+BRC-25-044,Breach detection retention limit,Maximum period for which information may be kept. (in the context of breach detection),storage limitation|deletion|retention period,BRC-25
+BRC-25-055,Breach detection access right,Entitlement of an individual to see or obtain information held. (in the context of breach detection),right of access|copy of data|disclosure to individual,BRC-25
+BRC-25-066,Breach detection safeguard standard,Required technical or organisational protective measures. (in the context of breach detection),security measures|controls|protection standard,BRC-25
+BRC-25-077,Breach detection third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of breach detection),flow-down|processor obligations|contractual pass-through,BRC-25
+BRC-25-088,Breach detection cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of breach detection),international transfer|third-country transfer|data localisation,BRC-25
+BRC-25-099,Breach detection audit and testing,Periodic independent review or testing of effectiveness. (in the context of breach detection),independent review|effectiveness testing|assurance,BRC-25
+BRC-25-110,Breach detection escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of breach detection),senior management reporting|board reporting|escalation,BRC-25
+BRC-25-121,Breach detection documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of breach detection),written record|register|documented basis,BRC-25
+BRC-26,Breach notification,"Requirements, rights and rules concerning breach notification.",,BRC
+BRC-26-011,Breach notification threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of breach notification),trigger amount|materiality threshold|limit,BRC-26
+BRC-26-022,Breach notification notification deadline,"When a report, notice or response must be made. (in the context of breach notification)",reporting deadline|time limit|turnaround,BRC-26
+BRC-26-022-A,Breach notification deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of breach notification),hour-based deadline,BRC-26-022
+BRC-26-022-B,Breach notification deadline in days,Deadline expressed in days from a stated date. (in the context of breach notification),day-based deadline,BRC-26-022
+BRC-26-033,Breach notification consent requirement,Need for the individual's prior agreement before acting. (in the context of breach notification),opt-in|permission|authorisation,BRC-26
+BRC-26-044,Breach notification retention limit,Maximum period for which information may be kept. (in the context of breach notification),storage limitation|deletion|retention period,BRC-26
+BRC-26-055,Breach notification access right,Entitlement of an individual to see or obtain information held. (in the context of breach notification),right of access|copy of data|disclosure to individual,BRC-26
+BRC-26-066,Breach notification safeguard standard,Required technical or organisational protective measures. (in the context of breach notification),security measures|controls|protection standard,BRC-26
+BRC-26-077,Breach notification third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of breach notification),flow-down|processor obligations|contractual pass-through,BRC-26
+BRC-26-088,Breach notification cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of breach notification),international transfer|third-country transfer|data localisation,BRC-26
+BRC-26-099,Breach notification audit and testing,Periodic independent review or testing of effectiveness. (in the context of breach notification),independent review|effectiveness testing|assurance,BRC-26
+BRC-26-110,Breach notification escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of breach notification),senior management reporting|board reporting|escalation,BRC-26
+BRC-26-121,Breach notification documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of breach notification),written record|register|documented basis,BRC-26
+BRC-27,Containment,"Requirements, rights and rules concerning containment.",,BRC
+BRC-27-011,Containment threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of containment),trigger amount|materiality threshold|limit,BRC-27
+BRC-27-022,Containment notification deadline,"When a report, notice or response must be made. (in the context of containment)",reporting deadline|time limit|turnaround,BRC-27
+BRC-27-022-A,Containment deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of containment),hour-based deadline,BRC-27-022
+BRC-27-022-B,Containment deadline in days,Deadline expressed in days from a stated date. (in the context of containment),day-based deadline,BRC-27-022
+BRC-27-033,Containment consent requirement,Need for the individual's prior agreement before acting. (in the context of containment),opt-in|permission|authorisation,BRC-27
+BRC-27-044,Containment retention limit,Maximum period for which information may be kept. (in the context of containment),storage limitation|deletion|retention period,BRC-27
+BRC-27-055,Containment access right,Entitlement of an individual to see or obtain information held. (in the context of containment),right of access|copy of data|disclosure to individual,BRC-27
+BRC-27-066,Containment safeguard standard,Required technical or organisational protective measures. (in the context of containment),security measures|controls|protection standard,BRC-27
+BRC-27-077,Containment third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of containment),flow-down|processor obligations|contractual pass-through,BRC-27
+BRC-27-088,Containment cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of containment),international transfer|third-country transfer|data localisation,BRC-27
+BRC-27-099,Containment audit and testing,Periodic independent review or testing of effectiveness. (in the context of containment),independent review|effectiveness testing|assurance,BRC-27
+BRC-27-110,Containment escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of containment),senior management reporting|board reporting|escalation,BRC-27
+BRC-27-121,Containment documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of containment),written record|register|documented basis,BRC-27
+BRC-28,Forensic review,"Requirements, rights and rules concerning forensic review.",,BRC
+BRC-28-011,Forensic review threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of forensic review),trigger amount|materiality threshold|limit,BRC-28
+BRC-28-022,Forensic review notification deadline,"When a report, notice or response must be made. (in the context of forensic review)",reporting deadline|time limit|turnaround,BRC-28
+BRC-28-022-A,Forensic review deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of forensic review),hour-based deadline,BRC-28-022
+BRC-28-022-B,Forensic review deadline in days,Deadline expressed in days from a stated date. (in the context of forensic review),day-based deadline,BRC-28-022
+BRC-28-033,Forensic review consent requirement,Need for the individual's prior agreement before acting. (in the context of forensic review),opt-in|permission|authorisation,BRC-28
+BRC-28-044,Forensic review retention limit,Maximum period for which information may be kept. (in the context of forensic review),storage limitation|deletion|retention period,BRC-28
+BRC-28-055,Forensic review access right,Entitlement of an individual to see or obtain information held. (in the context of forensic review),right of access|copy of data|disclosure to individual,BRC-28
+BRC-28-066,Forensic review safeguard standard,Required technical or organisational protective measures. (in the context of forensic review),security measures|controls|protection standard,BRC-28
+BRC-28-077,Forensic review third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of forensic review),flow-down|processor obligations|contractual pass-through,BRC-28
+BRC-28-088,Forensic review cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of forensic review),international transfer|third-country transfer|data localisation,BRC-28
+BRC-28-099,Forensic review audit and testing,Periodic independent review or testing of effectiveness. (in the context of forensic review),independent review|effectiveness testing|assurance,BRC-28
+BRC-28-110,Forensic review escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of forensic review),senior management reporting|board reporting|escalation,BRC-28
+BRC-28-121,Forensic review documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of forensic review),written record|register|documented basis,BRC-28
+BRC-29,Remediation,"Requirements, rights and rules concerning remediation.",,BRC
+BRC-29-011,Remediation threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of remediation),trigger amount|materiality threshold|limit,BRC-29
+BRC-29-022,Remediation notification deadline,"When a report, notice or response must be made. (in the context of remediation)",reporting deadline|time limit|turnaround,BRC-29
+BRC-29-022-A,Remediation deadline in hours,Deadline expressed in hours from becoming aware of an event. (in the context of remediation),hour-based deadline,BRC-29-022
+BRC-29-022-B,Remediation deadline in days,Deadline expressed in days from a stated date. (in the context of remediation),day-based deadline,BRC-29-022
+BRC-29-033,Remediation consent requirement,Need for the individual's prior agreement before acting. (in the context of remediation),opt-in|permission|authorisation,BRC-29
+BRC-29-044,Remediation retention limit,Maximum period for which information may be kept. (in the context of remediation),storage limitation|deletion|retention period,BRC-29
+BRC-29-055,Remediation access right,Entitlement of an individual to see or obtain information held. (in the context of remediation),right of access|copy of data|disclosure to individual,BRC-29
+BRC-29-066,Remediation safeguard standard,Required technical or organisational protective measures. (in the context of remediation),security measures|controls|protection standard,BRC-29
+BRC-29-077,Remediation third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of remediation),flow-down|processor obligations|contractual pass-through,BRC-29
+BRC-29-088,Remediation cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of remediation),international transfer|third-country transfer|data localisation,BRC-29
+BRC-29-099,Remediation audit and testing,Periodic independent review or testing of effectiveness. (in the context of remediation),independent review|effectiveness testing|assurance,BRC-29
+BRC-29-110,Remediation escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of remediation),senior management reporting|board reporting|escalation,BRC-29
+BRC-29-121,Remediation documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of remediation),written record|register|documented basis,BRC-29
+OUT,Outsourcing and third parties,Provisions concerning outsourcing and third parties.,,
+OUT-30,Provider selection,"Requirements, rights and rules concerning provider selection.",,OUT
+OUT-30-011,Provider selection threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of provider selection),trigger amount|materiality threshold|limit,OUT-30
+OUT-30-022,Provider selection notification deadline,"When a report, notice or response must be made. (in the context of provider selection)",reporting deadline|time limit|turnaround,OUT-30
+OUT-30-033,Provider selection consent requirement,Need for the individual's prior agreement before acting. (in the context of provider selection),opt-in|permission|authorisation,OUT-30
+OUT-30-044,Provider selection retention limit,Maximum period for which information may be kept. (in the context of provider selection),storage limitation|deletion|retention period,OUT-30
+OUT-30-055,Provider selection access right,Entitlement of an individual to see or obtain information held. (in the context of provider selection),right of access|copy of data|disclosure to individual,OUT-30
+OUT-30-066,Provider selection safeguard standard,Required technical or organisational protective measures. (in the context of provider selection),security measures|controls|protection standard,OUT-30
+OUT-30-077,Provider selection third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of provider selection),flow-down|processor obligations|contractual pass-through,OUT-30
+OUT-30-088,Provider selection cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of provider selection),international transfer|third-country transfer|data localisation,OUT-30
+OUT-30-099,Provider selection audit and testing,Periodic independent review or testing of effectiveness. (in the context of provider selection),independent review|effectiveness testing|assurance,OUT-30
+OUT-30-110,Provider selection escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of provider selection),senior management reporting|board reporting|escalation,OUT-30
+OUT-30-121,Provider selection documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of provider selection),written record|register|documented basis,OUT-30
+OUT-31,Outsourcing agreements,"Requirements, rights and rules concerning outsourcing agreements.",,OUT
+OUT-31-011,Outsourcing agreements threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of outsourcing agreements),trigger amount|materiality threshold|limit,OUT-31
+OUT-31-022,Outsourcing agreements notification deadline,"When a report, notice or response must be made. (in the context of outsourcing agreements)",reporting deadline|time limit|turnaround,OUT-31
+OUT-31-033,Outsourcing agreements consent requirement,Need for the individual's prior agreement before acting. (in the context of outsourcing agreements),opt-in|permission|authorisation,OUT-31
+OUT-31-044,Outsourcing agreements retention limit,Maximum period for which information may be kept. (in the context of outsourcing agreements),storage limitation|deletion|retention period,OUT-31
+OUT-31-055,Outsourcing agreements access right,Entitlement of an individual to see or obtain information held. (in the context of outsourcing agreements),right of access|copy of data|disclosure to individual,OUT-31
+OUT-31-066,Outsourcing agreements safeguard standard,Required technical or organisational protective measures. (in the context of outsourcing agreements),security measures|controls|protection standard,OUT-31
+OUT-31-077,Outsourcing agreements third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of outsourcing agreements),flow-down|processor obligations|contractual pass-through,OUT-31
+OUT-31-088,Outsourcing agreements cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of outsourcing agreements),international transfer|third-country transfer|data localisation,OUT-31
+OUT-31-099,Outsourcing agreements audit and testing,Periodic independent review or testing of effectiveness. (in the context of outsourcing agreements),independent review|effectiveness testing|assurance,OUT-31
+OUT-31-110,Outsourcing agreements escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of outsourcing agreements),senior management reporting|board reporting|escalation,OUT-31
+OUT-31-121,Outsourcing agreements documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of outsourcing agreements),written record|register|documented basis,OUT-31
+OUT-32,Subcontracting,"Requirements, rights and rules concerning subcontracting.",,OUT
+OUT-32-011,Subcontracting threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of subcontracting),trigger amount|materiality threshold|limit,OUT-32
+OUT-32-022,Subcontracting notification deadline,"When a report, notice or response must be made. (in the context of subcontracting)",reporting deadline|time limit|turnaround,OUT-32
+OUT-32-033,Subcontracting consent requirement,Need for the individual's prior agreement before acting. (in the context of subcontracting),opt-in|permission|authorisation,OUT-32
+OUT-32-044,Subcontracting retention limit,Maximum period for which information may be kept. (in the context of subcontracting),storage limitation|deletion|retention period,OUT-32
+OUT-32-055,Subcontracting access right,Entitlement of an individual to see or obtain information held. (in the context of subcontracting),right of access|copy of data|disclosure to individual,OUT-32
+OUT-32-066,Subcontracting safeguard standard,Required technical or organisational protective measures. (in the context of subcontracting),security measures|controls|protection standard,OUT-32
+OUT-32-077,Subcontracting third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of subcontracting),flow-down|processor obligations|contractual pass-through,OUT-32
+OUT-32-088,Subcontracting cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of subcontracting),international transfer|third-country transfer|data localisation,OUT-32
+OUT-32-099,Subcontracting audit and testing,Periodic independent review or testing of effectiveness. (in the context of subcontracting),independent review|effectiveness testing|assurance,OUT-32
+OUT-32-110,Subcontracting escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of subcontracting),senior management reporting|board reporting|escalation,OUT-32
+OUT-32-121,Subcontracting documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of subcontracting),written record|register|documented basis,OUT-32
+OUT-33,Exit planning,"Requirements, rights and rules concerning exit planning.",,OUT
+OUT-33-011,Exit planning threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of exit planning),trigger amount|materiality threshold|limit,OUT-33
+OUT-33-022,Exit planning notification deadline,"When a report, notice or response must be made. (in the context of exit planning)",reporting deadline|time limit|turnaround,OUT-33
+OUT-33-033,Exit planning consent requirement,Need for the individual's prior agreement before acting. (in the context of exit planning),opt-in|permission|authorisation,OUT-33
+OUT-33-044,Exit planning retention limit,Maximum period for which information may be kept. (in the context of exit planning),storage limitation|deletion|retention period,OUT-33
+OUT-33-055,Exit planning access right,Entitlement of an individual to see or obtain information held. (in the context of exit planning),right of access|copy of data|disclosure to individual,OUT-33
+OUT-33-066,Exit planning safeguard standard,Required technical or organisational protective measures. (in the context of exit planning),security measures|controls|protection standard,OUT-33
+OUT-33-077,Exit planning third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of exit planning),flow-down|processor obligations|contractual pass-through,OUT-33
+OUT-33-088,Exit planning cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of exit planning),international transfer|third-country transfer|data localisation,OUT-33
+OUT-33-099,Exit planning audit and testing,Periodic independent review or testing of effectiveness. (in the context of exit planning),independent review|effectiveness testing|assurance,OUT-33
+OUT-33-110,Exit planning escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of exit planning),senior management reporting|board reporting|escalation,OUT-33
+OUT-33-121,Exit planning documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of exit planning),written record|register|documented basis,OUT-33
+OUT-34,Concentration risk,"Requirements, rights and rules concerning concentration risk.",,OUT
+OUT-34-011,Concentration risk threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of concentration risk),trigger amount|materiality threshold|limit,OUT-34
+OUT-34-022,Concentration risk notification deadline,"When a report, notice or response must be made. (in the context of concentration risk)",reporting deadline|time limit|turnaround,OUT-34
+OUT-34-033,Concentration risk consent requirement,Need for the individual's prior agreement before acting. (in the context of concentration risk),opt-in|permission|authorisation,OUT-34
+OUT-34-044,Concentration risk retention limit,Maximum period for which information may be kept. (in the context of concentration risk),storage limitation|deletion|retention period,OUT-34
+OUT-34-055,Concentration risk access right,Entitlement of an individual to see or obtain information held. (in the context of concentration risk),right of access|copy of data|disclosure to individual,OUT-34
+OUT-34-066,Concentration risk safeguard standard,Required technical or organisational protective measures. (in the context of concentration risk),security measures|controls|protection standard,OUT-34
+OUT-34-077,Concentration risk third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of concentration risk),flow-down|processor obligations|contractual pass-through,OUT-34
+OUT-34-088,Concentration risk cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of concentration risk),international transfer|third-country transfer|data localisation,OUT-34
+OUT-34-099,Concentration risk audit and testing,Periodic independent review or testing of effectiveness. (in the context of concentration risk),independent review|effectiveness testing|assurance,OUT-34
+OUT-34-110,Concentration risk escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of concentration risk),senior management reporting|board reporting|escalation,OUT-34
+OUT-34-121,Concentration risk documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of concentration risk),written record|register|documented basis,OUT-34
+CDD,Customer due diligence,Provisions concerning customer due diligence.,,
+CDD-35,Identity verification,"Requirements, rights and rules concerning identity verification.",,CDD
+CDD-35-011,Identity verification threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of identity verification),trigger amount|materiality threshold|limit,CDD-35
+CDD-35-022,Identity verification notification deadline,"When a report, notice or response must be made. (in the context of identity verification)",reporting deadline|time limit|turnaround,CDD-35
+CDD-35-033,Identity verification consent requirement,Need for the individual's prior agreement before acting. (in the context of identity verification),opt-in|permission|authorisation,CDD-35
+CDD-35-044,Identity verification retention limit,Maximum period for which information may be kept. (in the context of identity verification),storage limitation|deletion|retention period,CDD-35
+CDD-35-055,Identity verification access right,Entitlement of an individual to see or obtain information held. (in the context of identity verification),right of access|copy of data|disclosure to individual,CDD-35
+CDD-35-066,Identity verification safeguard standard,Required technical or organisational protective measures. (in the context of identity verification),security measures|controls|protection standard,CDD-35
+CDD-35-077,Identity verification third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of identity verification),flow-down|processor obligations|contractual pass-through,CDD-35
+CDD-35-088,Identity verification cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of identity verification),international transfer|third-country transfer|data localisation,CDD-35
+CDD-35-099,Identity verification audit and testing,Periodic independent review or testing of effectiveness. (in the context of identity verification),independent review|effectiveness testing|assurance,CDD-35
+CDD-35-110,Identity verification escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of identity verification),senior management reporting|board reporting|escalation,CDD-35
+CDD-35-121,Identity verification documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of identity verification),written record|register|documented basis,CDD-35
+CDD-36,Beneficial ownership,"Requirements, rights and rules concerning beneficial ownership.",,CDD
+CDD-36-011,Beneficial ownership threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of beneficial ownership),trigger amount|materiality threshold|limit,CDD-36
+CDD-36-022,Beneficial ownership notification deadline,"When a report, notice or response must be made. (in the context of beneficial ownership)",reporting deadline|time limit|turnaround,CDD-36
+CDD-36-033,Beneficial ownership consent requirement,Need for the individual's prior agreement before acting. (in the context of beneficial ownership),opt-in|permission|authorisation,CDD-36
+CDD-36-044,Beneficial ownership retention limit,Maximum period for which information may be kept. (in the context of beneficial ownership),storage limitation|deletion|retention period,CDD-36
+CDD-36-055,Beneficial ownership access right,Entitlement of an individual to see or obtain information held. (in the context of beneficial ownership),right of access|copy of data|disclosure to individual,CDD-36
+CDD-36-066,Beneficial ownership safeguard standard,Required technical or organisational protective measures. (in the context of beneficial ownership),security measures|controls|protection standard,CDD-36
+CDD-36-077,Beneficial ownership third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of beneficial ownership),flow-down|processor obligations|contractual pass-through,CDD-36
+CDD-36-088,Beneficial ownership cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of beneficial ownership),international transfer|third-country transfer|data localisation,CDD-36
+CDD-36-099,Beneficial ownership audit and testing,Periodic independent review or testing of effectiveness. (in the context of beneficial ownership),independent review|effectiveness testing|assurance,CDD-36
+CDD-36-110,Beneficial ownership escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of beneficial ownership),senior management reporting|board reporting|escalation,CDD-36
+CDD-36-121,Beneficial ownership documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of beneficial ownership),written record|register|documented basis,CDD-36
+CDD-37,Customer risk rating,"Requirements, rights and rules concerning customer risk rating.",,CDD
+CDD-37-011,Customer risk rating threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of customer risk rating),trigger amount|materiality threshold|limit,CDD-37
+CDD-37-022,Customer risk rating notification deadline,"When a report, notice or response must be made. (in the context of customer risk rating)",reporting deadline|time limit|turnaround,CDD-37
+CDD-37-033,Customer risk rating consent requirement,Need for the individual's prior agreement before acting. (in the context of customer risk rating),opt-in|permission|authorisation,CDD-37
+CDD-37-044,Customer risk rating retention limit,Maximum period for which information may be kept. (in the context of customer risk rating),storage limitation|deletion|retention period,CDD-37
+CDD-37-055,Customer risk rating access right,Entitlement of an individual to see or obtain information held. (in the context of customer risk rating),right of access|copy of data|disclosure to individual,CDD-37
+CDD-37-066,Customer risk rating safeguard standard,Required technical or organisational protective measures. (in the context of customer risk rating),security measures|controls|protection standard,CDD-37
+CDD-37-077,Customer risk rating third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of customer risk rating),flow-down|processor obligations|contractual pass-through,CDD-37
+CDD-37-088,Customer risk rating cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of customer risk rating),international transfer|third-country transfer|data localisation,CDD-37
+CDD-37-099,Customer risk rating audit and testing,Periodic independent review or testing of effectiveness. (in the context of customer risk rating),independent review|effectiveness testing|assurance,CDD-37
+CDD-37-110,Customer risk rating escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of customer risk rating),senior management reporting|board reporting|escalation,CDD-37
+CDD-37-121,Customer risk rating documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of customer risk rating),written record|register|documented basis,CDD-37
+CDD-38,Enhanced due diligence,"Requirements, rights and rules concerning enhanced due diligence.",,CDD
+CDD-38-011,Enhanced due diligence threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of enhanced due diligence),trigger amount|materiality threshold|limit,CDD-38
+CDD-38-022,Enhanced due diligence notification deadline,"When a report, notice or response must be made. (in the context of enhanced due diligence)",reporting deadline|time limit|turnaround,CDD-38
+CDD-38-033,Enhanced due diligence consent requirement,Need for the individual's prior agreement before acting. (in the context of enhanced due diligence),opt-in|permission|authorisation,CDD-38
+CDD-38-044,Enhanced due diligence retention limit,Maximum period for which information may be kept. (in the context of enhanced due diligence),storage limitation|deletion|retention period,CDD-38
+CDD-38-055,Enhanced due diligence access right,Entitlement of an individual to see or obtain information held. (in the context of enhanced due diligence),right of access|copy of data|disclosure to individual,CDD-38
+CDD-38-066,Enhanced due diligence safeguard standard,Required technical or organisational protective measures. (in the context of enhanced due diligence),security measures|controls|protection standard,CDD-38
+CDD-38-077,Enhanced due diligence third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of enhanced due diligence),flow-down|processor obligations|contractual pass-through,CDD-38
+CDD-38-088,Enhanced due diligence cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of enhanced due diligence),international transfer|third-country transfer|data localisation,CDD-38
+CDD-38-099,Enhanced due diligence audit and testing,Periodic independent review or testing of effectiveness. (in the context of enhanced due diligence),independent review|effectiveness testing|assurance,CDD-38
+CDD-38-110,Enhanced due diligence escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of enhanced due diligence),senior management reporting|board reporting|escalation,CDD-38
+CDD-38-121,Enhanced due diligence documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of enhanced due diligence),written record|register|documented basis,CDD-38
+CDD-39,Ongoing review,"Requirements, rights and rules concerning ongoing review.",,CDD
+CDD-39-011,Ongoing review threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of ongoing review),trigger amount|materiality threshold|limit,CDD-39
+CDD-39-022,Ongoing review notification deadline,"When a report, notice or response must be made. (in the context of ongoing review)",reporting deadline|time limit|turnaround,CDD-39
+CDD-39-033,Ongoing review consent requirement,Need for the individual's prior agreement before acting. (in the context of ongoing review),opt-in|permission|authorisation,CDD-39
+CDD-39-044,Ongoing review retention limit,Maximum period for which information may be kept. (in the context of ongoing review),storage limitation|deletion|retention period,CDD-39
+CDD-39-055,Ongoing review access right,Entitlement of an individual to see or obtain information held. (in the context of ongoing review),right of access|copy of data|disclosure to individual,CDD-39
+CDD-39-066,Ongoing review safeguard standard,Required technical or organisational protective measures. (in the context of ongoing review),security measures|controls|protection standard,CDD-39
+CDD-39-077,Ongoing review third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of ongoing review),flow-down|processor obligations|contractual pass-through,CDD-39
+CDD-39-088,Ongoing review cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of ongoing review),international transfer|third-country transfer|data localisation,CDD-39
+CDD-39-099,Ongoing review audit and testing,Periodic independent review or testing of effectiveness. (in the context of ongoing review),independent review|effectiveness testing|assurance,CDD-39
+CDD-39-110,Ongoing review escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of ongoing review),senior management reporting|board reporting|escalation,CDD-39
+GVN,Governance and accountability,Provisions concerning governance and accountability.,,
+GVN-40,Board oversight,"Requirements, rights and rules concerning board oversight.",,GVN
+GVN-40-011,Board oversight threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of board oversight),trigger amount|materiality threshold|limit,GVN-40
+GVN-40-022,Board oversight notification deadline,"When a report, notice or response must be made. (in the context of board oversight)",reporting deadline|time limit|turnaround,GVN-40
+GVN-40-033,Board oversight consent requirement,Need for the individual's prior agreement before acting. (in the context of board oversight),opt-in|permission|authorisation,GVN-40
+GVN-40-044,Board oversight retention limit,Maximum period for which information may be kept. (in the context of board oversight),storage limitation|deletion|retention period,GVN-40
+GVN-40-055,Board oversight access right,Entitlement of an individual to see or obtain information held. (in the context of board oversight),right of access|copy of data|disclosure to individual,GVN-40
+GVN-40-066,Board oversight safeguard standard,Required technical or organisational protective measures. (in the context of board oversight),security measures|controls|protection standard,GVN-40
+GVN-40-077,Board oversight third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of board oversight),flow-down|processor obligations|contractual pass-through,GVN-40
+GVN-40-088,Board oversight cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of board oversight),international transfer|third-country transfer|data localisation,GVN-40
+GVN-40-099,Board oversight audit and testing,Periodic independent review or testing of effectiveness. (in the context of board oversight),independent review|effectiveness testing|assurance,GVN-40
+GVN-40-110,Board oversight escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of board oversight),senior management reporting|board reporting|escalation,GVN-40
+GVN-40-121,Board oversight documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of board oversight),written record|register|documented basis,GVN-40
+GVN-41,Designated officer,"Requirements, rights and rules concerning designated officer.",,GVN
+GVN-41-011,Designated officer threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of designated officer),trigger amount|materiality threshold|limit,GVN-41
+GVN-41-022,Designated officer notification deadline,"When a report, notice or response must be made. (in the context of designated officer)",reporting deadline|time limit|turnaround,GVN-41
+GVN-41-033,Designated officer consent requirement,Need for the individual's prior agreement before acting. (in the context of designated officer),opt-in|permission|authorisation,GVN-41
+GVN-41-044,Designated officer retention limit,Maximum period for which information may be kept. (in the context of designated officer),storage limitation|deletion|retention period,GVN-41
+GVN-41-055,Designated officer access right,Entitlement of an individual to see or obtain information held. (in the context of designated officer),right of access|copy of data|disclosure to individual,GVN-41
+GVN-41-066,Designated officer safeguard standard,Required technical or organisational protective measures. (in the context of designated officer),security measures|controls|protection standard,GVN-41
+GVN-41-077,Designated officer third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of designated officer),flow-down|processor obligations|contractual pass-through,GVN-41
+GVN-41-088,Designated officer cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of designated officer),international transfer|third-country transfer|data localisation,GVN-41
+GVN-41-099,Designated officer audit and testing,Periodic independent review or testing of effectiveness. (in the context of designated officer),independent review|effectiveness testing|assurance,GVN-41
+GVN-41-110,Designated officer escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of designated officer),senior management reporting|board reporting|escalation,GVN-41
+GVN-41-121,Designated officer documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of designated officer),written record|register|documented basis,GVN-41
+GVN-42,Policies,"Requirements, rights and rules concerning policies.",,GVN
+GVN-42-011,Policies threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of policies),trigger amount|materiality threshold|limit,GVN-42
+GVN-42-022,Policies notification deadline,"When a report, notice or response must be made. (in the context of policies)",reporting deadline|time limit|turnaround,GVN-42
+GVN-42-033,Policies consent requirement,Need for the individual's prior agreement before acting. (in the context of policies),opt-in|permission|authorisation,GVN-42
+GVN-42-044,Policies retention limit,Maximum period for which information may be kept. (in the context of policies),storage limitation|deletion|retention period,GVN-42
+GVN-42-055,Policies access right,Entitlement of an individual to see or obtain information held. (in the context of policies),right of access|copy of data|disclosure to individual,GVN-42
+GVN-42-066,Policies safeguard standard,Required technical or organisational protective measures. (in the context of policies),security measures|controls|protection standard,GVN-42
+GVN-42-077,Policies third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of policies),flow-down|processor obligations|contractual pass-through,GVN-42
+GVN-42-088,Policies cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of policies),international transfer|third-country transfer|data localisation,GVN-42
+GVN-42-099,Policies audit and testing,Periodic independent review or testing of effectiveness. (in the context of policies),independent review|effectiveness testing|assurance,GVN-42
+GVN-42-110,Policies escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of policies),senior management reporting|board reporting|escalation,GVN-42
+GVN-42-121,Policies documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of policies),written record|register|documented basis,GVN-42
+GVN-43,Staff training,"Requirements, rights and rules concerning staff training.",,GVN
+GVN-43-011,Staff training threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of staff training),trigger amount|materiality threshold|limit,GVN-43
+GVN-43-022,Staff training notification deadline,"When a report, notice or response must be made. (in the context of staff training)",reporting deadline|time limit|turnaround,GVN-43
+GVN-43-033,Staff training consent requirement,Need for the individual's prior agreement before acting. (in the context of staff training),opt-in|permission|authorisation,GVN-43
+GVN-43-044,Staff training retention limit,Maximum period for which information may be kept. (in the context of staff training),storage limitation|deletion|retention period,GVN-43
+GVN-43-055,Staff training access right,Entitlement of an individual to see or obtain information held. (in the context of staff training),right of access|copy of data|disclosure to individual,GVN-43
+GVN-43-066,Staff training safeguard standard,Required technical or organisational protective measures. (in the context of staff training),security measures|controls|protection standard,GVN-43
+GVN-43-077,Staff training third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of staff training),flow-down|processor obligations|contractual pass-through,GVN-43
+GVN-43-088,Staff training cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of staff training),international transfer|third-country transfer|data localisation,GVN-43
+GVN-43-099,Staff training audit and testing,Periodic independent review or testing of effectiveness. (in the context of staff training),independent review|effectiveness testing|assurance,GVN-43
+GVN-43-110,Staff training escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of staff training),senior management reporting|board reporting|escalation,GVN-43
+GVN-43-121,Staff training documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of staff training),written record|register|documented basis,GVN-43
+GVN-44,Management information,"Requirements, rights and rules concerning management information.",,GVN
+GVN-44-011,Management information threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of management information),trigger amount|materiality threshold|limit,GVN-44
+GVN-44-022,Management information notification deadline,"When a report, notice or response must be made. (in the context of management information)",reporting deadline|time limit|turnaround,GVN-44
+GVN-44-033,Management information consent requirement,Need for the individual's prior agreement before acting. (in the context of management information),opt-in|permission|authorisation,GVN-44
+GVN-44-044,Management information retention limit,Maximum period for which information may be kept. (in the context of management information),storage limitation|deletion|retention period,GVN-44
+GVN-44-055,Management information access right,Entitlement of an individual to see or obtain information held. (in the context of management information),right of access|copy of data|disclosure to individual,GVN-44
+GVN-44-066,Management information safeguard standard,Required technical or organisational protective measures. (in the context of management information),security measures|controls|protection standard,GVN-44
+GVN-44-077,Management information third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of management information),flow-down|processor obligations|contractual pass-through,GVN-44
+GVN-44-088,Management information cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of management information),international transfer|third-country transfer|data localisation,GVN-44
+GVN-44-099,Management information audit and testing,Periodic independent review or testing of effectiveness. (in the context of management information),independent review|effectiveness testing|assurance,GVN-44
+GVN-44-110,Management information escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of management information),senior management reporting|board reporting|escalation,GVN-44
+GVN-44-121,Management information documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of management information),written record|register|documented basis,GVN-44
+REP,Regulatory reporting,Provisions concerning regulatory reporting.,,
+REP-45,Periodic returns,"Requirements, rights and rules concerning periodic returns.",,REP
+REP-45-011,Periodic returns threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of periodic returns),trigger amount|materiality threshold|limit,REP-45
+REP-45-022,Periodic returns notification deadline,"When a report, notice or response must be made. (in the context of periodic returns)",reporting deadline|time limit|turnaround,REP-45
+REP-45-033,Periodic returns consent requirement,Need for the individual's prior agreement before acting. (in the context of periodic returns),opt-in|permission|authorisation,REP-45
+REP-45-044,Periodic returns retention limit,Maximum period for which information may be kept. (in the context of periodic returns),storage limitation|deletion|retention period,REP-45
+REP-45-055,Periodic returns access right,Entitlement of an individual to see or obtain information held. (in the context of periodic returns),right of access|copy of data|disclosure to individual,REP-45
+REP-45-066,Periodic returns safeguard standard,Required technical or organisational protective measures. (in the context of periodic returns),security measures|controls|protection standard,REP-45
+REP-45-077,Periodic returns third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of periodic returns),flow-down|processor obligations|contractual pass-through,REP-45
+REP-45-088,Periodic returns cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of periodic returns),international transfer|third-country transfer|data localisation,REP-45
+REP-45-099,Periodic returns audit and testing,Periodic independent review or testing of effectiveness. (in the context of periodic returns),independent review|effectiveness testing|assurance,REP-45
+REP-45-110,Periodic returns escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of periodic returns),senior management reporting|board reporting|escalation,REP-45
+REP-45-121,Periodic returns documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of periodic returns),written record|register|documented basis,REP-45
+REP-46,Event reporting,"Requirements, rights and rules concerning event reporting.",,REP
+REP-46-011,Event reporting threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of event reporting),trigger amount|materiality threshold|limit,REP-46
+REP-46-022,Event reporting notification deadline,"When a report, notice or response must be made. (in the context of event reporting)",reporting deadline|time limit|turnaround,REP-46
+REP-46-033,Event reporting consent requirement,Need for the individual's prior agreement before acting. (in the context of event reporting),opt-in|permission|authorisation,REP-46
+REP-46-044,Event reporting retention limit,Maximum period for which information may be kept. (in the context of event reporting),storage limitation|deletion|retention period,REP-46
+REP-46-055,Event reporting access right,Entitlement of an individual to see or obtain information held. (in the context of event reporting),right of access|copy of data|disclosure to individual,REP-46
+REP-46-066,Event reporting safeguard standard,Required technical or organisational protective measures. (in the context of event reporting),security measures|controls|protection standard,REP-46
+REP-46-077,Event reporting third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of event reporting),flow-down|processor obligations|contractual pass-through,REP-46
+REP-46-088,Event reporting cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of event reporting),international transfer|third-country transfer|data localisation,REP-46
+REP-46-099,Event reporting audit and testing,Periodic independent review or testing of effectiveness. (in the context of event reporting),independent review|effectiveness testing|assurance,REP-46
+REP-46-110,Event reporting escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of event reporting),senior management reporting|board reporting|escalation,REP-46
+REP-46-121,Event reporting documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of event reporting),written record|register|documented basis,REP-46
+REP-47,Attestations,"Requirements, rights and rules concerning attestations.",,REP
+REP-47-011,Attestations threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of attestations),trigger amount|materiality threshold|limit,REP-47
+REP-47-022,Attestations notification deadline,"When a report, notice or response must be made. (in the context of attestations)",reporting deadline|time limit|turnaround,REP-47
+REP-47-033,Attestations consent requirement,Need for the individual's prior agreement before acting. (in the context of attestations),opt-in|permission|authorisation,REP-47
+REP-47-044,Attestations retention limit,Maximum period for which information may be kept. (in the context of attestations),storage limitation|deletion|retention period,REP-47
+REP-47-055,Attestations access right,Entitlement of an individual to see or obtain information held. (in the context of attestations),right of access|copy of data|disclosure to individual,REP-47
+REP-47-066,Attestations safeguard standard,Required technical or organisational protective measures. (in the context of attestations),security measures|controls|protection standard,REP-47
+REP-47-077,Attestations third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of attestations),flow-down|processor obligations|contractual pass-through,REP-47
+REP-47-088,Attestations cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of attestations),international transfer|third-country transfer|data localisation,REP-47
+REP-47-099,Attestations audit and testing,Periodic independent review or testing of effectiveness. (in the context of attestations),independent review|effectiveness testing|assurance,REP-47
+REP-47-110,Attestations escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of attestations),senior management reporting|board reporting|escalation,REP-47
+REP-47-121,Attestations documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of attestations),written record|register|documented basis,REP-47
+REP-48,Data quality,"Requirements, rights and rules concerning data quality.",,REP
+REP-48-011,Data quality threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of data quality),trigger amount|materiality threshold|limit,REP-48
+REP-48-022,Data quality notification deadline,"When a report, notice or response must be made. (in the context of data quality)",reporting deadline|time limit|turnaround,REP-48
+REP-48-033,Data quality consent requirement,Need for the individual's prior agreement before acting. (in the context of data quality),opt-in|permission|authorisation,REP-48
+REP-48-044,Data quality retention limit,Maximum period for which information may be kept. (in the context of data quality),storage limitation|deletion|retention period,REP-48
+REP-48-055,Data quality access right,Entitlement of an individual to see or obtain information held. (in the context of data quality),right of access|copy of data|disclosure to individual,REP-48
+REP-48-066,Data quality safeguard standard,Required technical or organisational protective measures. (in the context of data quality),security measures|controls|protection standard,REP-48
+REP-48-077,Data quality third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of data quality),flow-down|processor obligations|contractual pass-through,REP-48
+REP-48-088,Data quality cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of data quality),international transfer|third-country transfer|data localisation,REP-48
+REP-48-099,Data quality audit and testing,Periodic independent review or testing of effectiveness. (in the context of data quality),independent review|effectiveness testing|assurance,REP-48
+REP-48-110,Data quality escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of data quality),senior management reporting|board reporting|escalation,REP-48
+REP-48-121,Data quality documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of data quality),written record|register|documented basis,REP-48
+REP-49,Regulator requests,"Requirements, rights and rules concerning regulator requests.",,REP
+REP-49-011,Regulator requests threshold trigger,Quantitative threshold or trigger that brings the obligation into effect. (in the context of regulator requests),trigger amount|materiality threshold|limit,REP-49
+REP-49-022,Regulator requests notification deadline,"When a report, notice or response must be made. (in the context of regulator requests)",reporting deadline|time limit|turnaround,REP-49
+REP-49-033,Regulator requests consent requirement,Need for the individual's prior agreement before acting. (in the context of regulator requests),opt-in|permission|authorisation,REP-49
+REP-49-044,Regulator requests retention limit,Maximum period for which information may be kept. (in the context of regulator requests),storage limitation|deletion|retention period,REP-49
+REP-49-055,Regulator requests access right,Entitlement of an individual to see or obtain information held. (in the context of regulator requests),right of access|copy of data|disclosure to individual,REP-49
+REP-49-066,Regulator requests safeguard standard,Required technical or organisational protective measures. (in the context of regulator requests),security measures|controls|protection standard,REP-49
+REP-49-077,Regulator requests third-party flow-down,Requirement to impose obligations on processors or subcontractors. (in the context of regulator requests),flow-down|processor obligations|contractual pass-through,REP-49
+REP-49-088,Regulator requests cross-border restriction,Restrictions on transferring data or activity to other jurisdictions. (in the context of regulator requests),international transfer|third-country transfer|data localisation,REP-49
+REP-49-099,Regulator requests audit and testing,Periodic independent review or testing of effectiveness. (in the context of regulator requests),independent review|effectiveness testing|assurance,REP-49
+REP-49-110,Regulator requests escalation requirement,Obligation to escalate matters to senior management or the board. (in the context of regulator requests),senior management reporting|board reporting|escalation,REP-49
+REP-49-121,Regulator requests documentation requirement,Obligation to keep a written record of decisions or activities. (in the context of regulator requests),written record|register|documented basis,REP-49

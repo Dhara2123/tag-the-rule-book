@@ -1,0 +1,56 @@
+term_id,preferred_label,description,alt_labels,broader_id
+10,Scoring,"How points, goals and results are counted.",,
+10-01,Goal or try scored,"When a goal, try, touchdown or basket counts as scored.",goal|try|touchdown|basket scored,10
+10-02,Points value,How many points or runs a particular score is worth.,points|worth|runs|three-pointer,10
+10-03,Winning a game or match,"How a game, set or match is won, including draws.",winner|won|draw|result,10
+10-03-01,Tie-break,Method used to separate teams or players who are level.,tie-break|penalty shoot-out|super over|decider,10-03
+20,Time and duration,Rules about how long play lasts and when it pauses.,,
+20-01,Match length,"How long a match, half, quarter or period lasts.",duration|halves|quarters|periods|minutes,20
+20-02,Interval,"Scheduled break between halves, quarters, sets or ends.",half-time|interval|break|change of ends,20
+20-03,Extra time,Additional playing time when the score is level.,overtime|extra time|extra period,20
+20-04,Timeout,Pause in play requested by a team or coach.,time-out|timeout|team timeout,20
+20-05,Shot or serve clock,"Limit on how long a team or player may take to shoot, serve or bowl.",shot clock|serve clock|seconds to shoot|time violation,20
+20-06,Stoppage time,Time added on for stoppages such as injuries and substitutions.,added time|injury time|stoppages,20
+30,Fouls and misconduct,Offences committed by players during play.,,
+30-01,Illegal contact,"Physical fouls such as tripping, pushing, holding, charging or dangerous tackles.",trip|push|hold|tackle|charging,30
+30-02,Handling offence,Deliberately touching the ball with the hand or arm where that is not allowed.,handball|handles the ball|hand or arm,30
+30-03,Unsporting behaviour,"Dissent, abuse, faking a foul, damaging equipment in anger or other unsporting conduct.",dissent|diving|simulation|abuse|unsportsmanlike,30
+30-04,Position offence,"Being in an illegal position, such as offside or staying too long in a restricted area.",offside|out of position|three seconds,30
+40,Sanctions,"Penalties imposed on players, coaches or clubs.",,
+40-01,Caution,"Formal warning given to a player, such as a yellow card.",yellow card|booking|warning|cautioned,40
+40-02,Sending-off,Player ordered to leave the field for the rest of the match.,red card|sent off|ejection|disqualified,40
+40-03,Temporary suspension,Player removed from play for a fixed time before returning.,sin bin|temporary suspension|minutes off,40
+40-04,Match ban,Suspension of a player from future matches.,suspended|ban|banned for,40
+40-05,Fine,"Money penalty imposed on a player, coach or club.",fined|financial penalty,40
+40-06,Foul limit,Number of fouls after which a player must leave or the team is penalised.,personal fouls|fouled out|team fouls,40
+50,Restarts and set pieces,How play starts and restarts.,,
+50-01,Start of play,"How the match or a period begins, such as a kick-off or jump ball.",kick-off|tip-off|jump ball|start of play,50
+50-02,Free kick,Kick awarded to the opposing team after an offence.,direct free kick|indirect free kick,50
+50-03,Penalty,"Penalty kick, penalty shot or penalty stroke awarded for a serious offence.",penalty kick|spot kick|penalty stroke,50
+50-04,Free throw,Unopposed shot awarded in basketball after certain fouls.,free throws|foul shot,50
+50-05,Throw-in and out of play,How play restarts when the ball leaves the field over a side line.,throw-in|lineout|out of bounds|touch line,50
+50-06,Corner and goal kick,Restarts when the ball goes out over the goal line.,corner kick|goal kick,50
+60,Players and teams,Rules about who plays and how teams are made up.,,
+60-01,Team size,Number of players allowed on the field or in a squad.,number of players|eleven players|minimum players|squad size,60
+60-02,Substitutions,Replacing players during a match.,substitute|replacement|change of player,60
+60-02-01,Substitution limit,Maximum number of substitutions a team may make.,maximum substitutes|number of substitutions,60-02
+60-02-02,Concussion substitute,Extra or like-for-like replacement for a player with a head injury.,concussion replacement|concussion substitute,60-02
+60-03,Captain,Role and duties of the team captain.,captain|skipper,60
+60-04,Eligibility,"Who may play, such as age, registration or nationality rules.",eligible|registered|age limit|nationality,60
+70,Equipment,"Rules about the ball, clothing and gear.",,
+70-01,Ball specification,"Size, weight, shape and pressure of the ball.",ball size|circumference|weight of the ball|inflation,70
+70-02,Kit and uniform,"Shirts, numbers and colours players must wear.",jersey|shirt|numbers|colours|uniform,70
+70-03,Protective equipment,"Mandatory safety gear such as shin guards, helmets or mouthguards.",shin guards|helmet|mouthguard|pads,70
+70-04,"Racket, bat and stick","Rules for the size and shape of rackets, bats and sticks.",racket|bat|stick,70
+80,Field of play,The playing area and its fixtures.,,
+80-01,Field dimensions,"Length, width and size of the pitch or court.",length|width|metres|size of the court,80
+80-02,Markings,"Lines, areas and circles marked on the playing surface.",lines|penalty area|three-point line|crease,80
+80-03,"Goals, baskets and nets","Goalposts, crossbar, basket ring and net, and their height.",goalposts|crossbar|basket|ring|net height,80
+90,Officials,"Referees, umpires and how decisions are made.",,
+90-01,Referee authority,"Powers of the referee or umpire, whose decisions are final.",referee|umpire|decision is final,90
+90-02,Video review,Use of video or electronic replays to check or overturn decisions.,VAR|video assistant referee|television match official|replay|third umpire,90
+90-03,Player challenge,"Request by a player, captain or team for a decision to be reviewed.",challenge|appeal|review request|DRS,90
+100,Safety and welfare,Protecting players and stopping play when unsafe.,,
+100-01,Injury and concussion,"Handling injured players, including head injuries and concussion checks.",injury|concussion|head injury|medical,100
+100-02,Weather and conditions,"Suspending or abandoning play because of rain, lightning, heat or bad light.",rain|lightning|bad light|heat,100
+100-03,Anti-doping,Prohibited substances and drug testing.,doping|prohibited substance|drug test,100

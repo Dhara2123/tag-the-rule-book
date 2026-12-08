@@ -1,0 +1,21 @@
+{"provision_id": "ho-sp-000", "kind": "single", "abstain": false, "tags": [{"term_id": "SCO.RES", "evidence": "wins a game by winning four points with a margin of at least two points"}], "new_terms": []}
+{"provision_id": "ho-sp-001", "kind": "single", "abstain": false, "tags": [{"term_id": "SCO.RES.TIE", "evidence": "a tie-break game is played to decide the set"}], "new_terms": []}
+{"provision_id": "ho-sp-002", "kind": "single", "abstain": false, "tags": [{"term_id": "TIM.CLK", "evidence": "must serve within 25 seconds"}], "new_terms": []}
+{"provision_id": "ho-sp-003", "kind": "single", "abstain": false, "tags": [{"term_id": "TIM.BRK", "evidence": "a 90-second break at each change of ends"}], "new_terms": []}
+{"provision_id": "ho-sp-004", "kind": "single", "abstain": false, "tags": [{"term_id": "OFF.CHL", "evidence": "three unsuccessful challenges per set"}], "new_terms": []}
+{"provision_id": "ho-sp-005", "kind": "multi", "abstain": false, "tags": [{"term_id": "FOU.UNS", "evidence": "breaks a racket in anger"}, {"term_id": "SAN.CAU", "evidence": "receives a code violation warning"}, {"term_id": "SAN.FIN", "evidence": "may be fined"}], "new_terms": []}
+{"provision_id": "ho-sp-006", "kind": "single", "abstain": false, "tags": [{"term_id": "EQP.RAC", "evidence": "The racket frame must not exceed 73.7 cm in overall length"}], "new_terms": []}
+{"provision_id": "ho-sp-007", "kind": "single", "abstain": false, "tags": [{"term_id": "SAF.WEA", "evidence": "Play is suspended when rain makes the court unsafe"}], "new_terms": []}
+{"provision_id": "ho-sp-008", "kind": "single", "abstain": false, "tags": [{"term_id": "OFF.AUT", "evidence": "decision on a point of law is final"}], "new_terms": []}
+{"provision_id": "ho-sp-009", "kind": "new_novel", "abstain": false, "tags": [], "new_terms": [{"parent_id": "OFF", "label_hint": "Ball persons", "evidence": "Ball persons must stand still at the back of the court"}]}
+{"provision_id": "ho-sp-010", "kind": "multi", "abstain": false, "tags": [{"term_id": "PLY.NUM", "evidence": "Each side consists of eleven players"}, {"term_id": "PLY.CAP", "evidence": "one of whom shall be captain"}], "new_terms": []}
+{"provision_id": "ho-sp-011", "kind": "single", "abstain": false, "tags": [{"term_id": "SCO.VAL", "evidence": "scores six runs"}], "new_terms": []}
+{"provision_id": "ho-sp-012", "kind": "single", "abstain": false, "tags": [{"term_id": "SCO.RES.TIE", "evidence": "a super over is played to decide the winner"}], "new_terms": []}
+{"provision_id": "ho-sp-013", "kind": "single", "abstain": false, "tags": [{"term_id": "SAF.WEA", "evidence": "suspend play if the light becomes dangerous"}], "new_terms": []}
+{"provision_id": "ho-sp-014", "kind": "single", "abstain": false, "tags": [{"term_id": "EQP.PRO", "evidence": "must wear a helmet"}], "new_terms": []}
+{"provision_id": "ho-sp-015", "kind": "single", "abstain": false, "tags": [{"term_id": "EQP.RAC", "evidence": "The bat shall not be more than 108 mm wide"}], "new_terms": []}
+{"provision_id": "ho-sp-016", "kind": "single", "abstain": false, "tags": [{"term_id": "PLY.SUB.CON", "evidence": "replace a player who suffers a concussion with a like-for-like substitute"}], "new_terms": []}
+{"provision_id": "ho-sp-017", "kind": "multi", "abstain": false, "tags": [{"term_id": "OFF.CHL", "evidence": "ask for an on-field decision to be reviewed"}, {"term_id": "OFF.VID", "evidence": "the third umpire using the Decision Review System"}], "new_terms": []}
+{"provision_id": "ho-sp-018", "kind": "multi", "abstain": false, "tags": [{"term_id": "SAF.DOP", "evidence": "used a prohibited substance"}, {"term_id": "SAN.BAN", "evidence": "banned for up to four years"}], "new_terms": []}
+{"provision_id": "ho-sp-019", "kind": "new_novel", "abstain": false, "tags": [], "new_terms": [{"parent_id": "SAF", "label_hint": "Pitch invasion", "evidence": "Spectators who run onto the field will be removed by stewards"}]}
+{"provision_id": "ho-sp-020", "kind": "abstain", "abstain": true, "tags": [], "new_terms": []}

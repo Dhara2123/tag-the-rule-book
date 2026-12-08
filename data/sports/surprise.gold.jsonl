@@ -1,0 +1,19 @@
+{"provision_id": "sur-sp-000", "kind": "single", "abstain": false, "tags": [{"term_id": "10-01", "evidence": "A try is scored"}], "new_terms": []}
+{"provision_id": "sur-sp-001", "kind": "single", "abstain": false, "tags": [{"term_id": "10-02", "evidence": "A try is worth five points"}], "new_terms": []}
+{"provision_id": "sur-sp-002", "kind": "single", "abstain": false, "tags": [{"term_id": "20-01", "evidence": "A match lasts 80 minutes"}], "new_terms": []}
+{"provision_id": "sur-sp-003", "kind": "single", "abstain": false, "tags": [{"term_id": "30-01", "evidence": "A tackle above the line of the shoulders"}], "new_terms": []}
+{"provision_id": "sur-sp-004", "kind": "multi", "abstain": false, "tags": [{"term_id": "40-01", "evidence": "shown a yellow card"}, {"term_id": "40-03", "evidence": "sent to the sin bin for ten minutes"}], "new_terms": []}
+{"provision_id": "sur-sp-005", "kind": "single", "abstain": false, "tags": [{"term_id": "50-05", "evidence": "play restarts with a lineout"}], "new_terms": []}
+{"provision_id": "sur-sp-006", "kind": "single", "abstain": false, "tags": [{"term_id": "90-02", "evidence": "The television match official may be consulted"}], "new_terms": []}
+{"provision_id": "sur-sp-007", "kind": "single", "abstain": false, "tags": [{"term_id": "70-03", "evidence": "must wear a mouthguard"}], "new_terms": []}
+{"provision_id": "sur-sp-008", "kind": "single", "abstain": false, "tags": [{"term_id": "100-01", "evidence": "must leave the field for a head injury assessment"}], "new_terms": []}
+{"provision_id": "sur-sp-009", "kind": "single", "abstain": false, "tags": [{"term_id": "50-03", "evidence": "A penalty stroke is awarded"}], "new_terms": []}
+{"provision_id": "sur-sp-010", "kind": "single", "abstain": false, "tags": [{"term_id": "60-01", "evidence": "no more than eleven players on the field"}], "new_terms": []}
+{"provision_id": "sur-sp-011", "kind": "single", "abstain": false, "tags": [{"term_id": "70-04", "evidence": "Sticks must have a flat face"}], "new_terms": []}
+{"provision_id": "sur-sp-012", "kind": "single", "abstain": false, "tags": [{"term_id": "40-03", "evidence": "suspends a player for two minutes"}], "new_terms": []}
+{"provision_id": "sur-sp-013", "kind": "single", "abstain": false, "tags": [{"term_id": "10-03", "evidence": "won by the first team to score 25 points"}], "new_terms": []}
+{"provision_id": "sur-sp-014", "kind": "single", "abstain": false, "tags": [{"term_id": "20-04", "evidence": "request a maximum of two timeouts per set"}], "new_terms": []}
+{"provision_id": "sur-sp-015", "kind": "single", "abstain": false, "tags": [{"term_id": "80-03", "evidence": "The net is placed 2.43 metres high"}], "new_terms": []}
+{"provision_id": "sur-sp-016", "kind": "single", "abstain": false, "tags": [{"term_id": "70-02", "evidence": "wear numbered shirts of the same colour"}], "new_terms": []}
+{"provision_id": "sur-sp-017", "kind": "new_novel", "abstain": false, "tags": [], "new_terms": [{"parent_id": "60", "label_hint": "Coaching zone", "evidence": "must remain within the designated coaching zone"}]}
+{"provision_id": "sur-sp-018", "kind": "abstain", "abstain": true, "tags": [], "new_terms": []}

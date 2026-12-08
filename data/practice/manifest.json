@@ -1,0 +1,24 @@
+{
+  "splits": {
+    "dev": {
+      "provisions": "dev.provisions.jsonl",
+      "gold": "dev.gold.jsonl",
+      "taxonomy": "dev.taxonomy.csv"
+    },
+    "surprise": {
+      "provisions": "surprise.provisions.jsonl",
+      "gold": "surprise.gold.jsonl",
+      "taxonomy": "surprise.taxonomy.csv"
+    },
+    "heldout": {
+      "provisions": "heldout.provisions.jsonl",
+      "gold": "heldout.gold.jsonl",
+      "taxonomy": "heldout.taxonomy.csv"
+    },
+    "surprise_animals": {
+      "provisions": "surprise_animals.provisions.jsonl",
+      "gold": "surprise_animals.gold.jsonl",
+      "taxonomy": "surprise_animals.taxonomy.csv"
+    }
+  }
+}

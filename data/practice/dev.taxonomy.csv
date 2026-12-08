@@ -1,0 +1,58 @@
+id,label,definition,parent_id
+HYG,Food hygiene and safety,"Rules that keep food safe to eat while it is stored, prepared and served",
+HYG.TEMP,Temperature control,"Temperature rules for storing, cooking and holding food",HYG
+HYG.TEMP.COLD,Cold storage temperature,"Maximum temperatures for chilled and frozen food in storage, transport and display",HYG.TEMP
+HYG.TEMP.HOT,Hot holding temperature,"Minimum temperatures for cooked food held hot, displayed or kept for service",HYG.TEMP
+HYG.TEMP.COOK,Cooking core temperature,Minimum core temperatures that food must reach during cooking to be safe,HYG.TEMP
+HYG.CROSS,Cross-contamination prevention,Keeping raw and ready-to-eat food apart to stop bacteria spreading (for allergens see ALG.CONTROL),HYG
+HYG.HAND,Handwashing and personal hygiene,When and how food handlers must wash hands and keep themselves clean,HYG
+HYG.CLEAN,Cleaning and disinfection,"Cleaning and disinfecting surfaces, utensils and equipment",HYG
+HYG.PEST,Pest control,Keeping pests out of food premises and dealing with infestations,HYG
+HYG.WATER,Water supply quality,"Quality of water used for drinking, washing food or cleaning equipment",HYG
+HYG.WASTE,Food waste handling,Storage and removal of food waste and rubbish,HYG
+ALG,Allergens,Rules on food allergens in restaurants and packaged food,
+ALG.DECL,Allergen declaration,"Duty to state which allergens a dish or product contains, on a menu or label",ALG
+ALG.INFO,Allergen information on request,Duty to give allergen information to customers who ask,ALG
+ALG.CONTROL,Allergen cross-contact controls,"Practical steps that stop allergens spreading between dishes, such as separate utensils and surfaces",ALG
+LBL,Labelling and menus,What must or must not appear on food labels and menus,
+LBL.INGR,Ingredient list,Listing the ingredients of packaged food,LBL
+LBL.NUTR,Nutrition information,Showing calories or nutrients on labels and menus,LBL
+LBL.ORIGIN,Country of origin labelling,Showing where food or its main ingredient comes from,LBL
+LBL.DATE,Date marking,"Use-by and best-before dates, and rules on selling food past them",LBL
+LBL.CLAIM,Descriptive claims,"Rules on words used to sell food, such as handmade, traditional, organic or authentic",LBL
+LBL.LANG,Label language,Language in which mandatory label information must be written,LBL
+CUI,Cuisine and product designations,"Protection of named foods, recipes and dietary claims",
+CUI.GI,Geographical indication,Names reserved for foods made in a defined region,CUI
+CUI.TRAD,Traditional recipe designation,Protection of registered traditional recipes and the use of the word traditional,CUI
+CUI.ORG,Organic standard,Standards a food must meet to be sold as organic,CUI
+CUI.CERT,Dietary certification,"Certificates needed to advertise halal, kosher, vegetarian or similar dishes",CUI
+SUP,Supply chain and sourcing,Where food comes from and how it is tracked,
+SUP.TRACE,Traceability,Being able to identify suppliers and customers for each product,SUP
+SUP.APPR,Approved supplier requirement,Buying certain foods only from authority-approved suppliers,SUP
+SUP.RECALL,Product withdrawal and recall,Removing unsafe food from sale and notifying the authority,SUP
+SUP.IMPORT,Import controls,"Border checks, certificates and permitted entry points for imported food",SUP
+LIC,Registration and premises,Permission to operate a food business and what premises must be like,
+LIC.REG,Food business registration,Registering a food business with the authority before opening,LIC
+LIC.RENEW,Licence duration and renewal,How long a licence lasts and how it is renewed,LIC
+LIC.PREM,Premises layout and equipment,"Structure, fittings, sinks and equipment that premises must have",LIC
+LIC.STREET,Mobile and street food vendors,Permits and trading zones for mobile food traders,LIC
+TRN,Training and staffing,"Training, supervision and fitness to work of food staff",
+TRN.CERT,Food handler certification,Training or certificates that food handlers must hold,TRN
+TRN.SUP,Supervisor requirement,A trained supervisor or manager who must be present or responsible,TRN
+TRN.ILL,Illness and exclusion from work,When ill staff must stay away from food handling,TRN
+INS,Inspection and enforcement,Powers and procedures used to check and enforce compliance,
+INS.ACCESS,Inspector access and powers,"Right of officers to enter premises, inspect food and records and take samples",INS
+INS.GRADE,Hygiene rating display,Issuing and displaying hygiene ratings after inspections,INS
+INS.NOTICE,Improvement notice,Formal written orders requiring a business to fix a breach,INS
+INS.APPEAL,Appeal rights,"Right to challenge a notice, decision or penalty",INS
+PEN,Penalties,Consequences for breaking the rules,
+PEN.FINE,Fine,Monetary penalty for an offence,PEN
+PEN.CLOSE,Closure order,Power to order premises to stop trading,PEN
+PEN.REV,Licence suspension or revocation,Power to suspend or cancel a licence or registration,PEN
+REC,Records and documentation,Duties to keep and show records,
+REC.TEMP,Temperature log keeping,The duty to measure and write down temperatures in a log (not the temperature limits themselves),REC
+REC.HACCP,Food safety plan documentation,Keeping a written HACCP-based food safety plan and reviewing it,REC
+REC.KEEP,Record retention,"How long invoices, supplier and other records must be kept",REC
+DEF,Definitions and scope,Meaning of terms and what the rules cover,
+DEF.TERMS,Definitions,Provisions that define words used in the rules,DEF
+DEF.EXEMPT,Exemptions,Cases or groups the rules do not apply to,DEF

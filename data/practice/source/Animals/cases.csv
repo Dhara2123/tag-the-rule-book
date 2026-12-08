@@ -1,0 +1,17 @@
+provision_id,case_type
+P01,single
+P02,single
+P03,single
+P04,single
+P05,single
+P06,single
+P07,multi
+P08,multi
+P09,new-term
+P10,new-term
+P11,context
+P12,abstain
+P13,no-tag
+P14,multi
+P15,single
+P16,single

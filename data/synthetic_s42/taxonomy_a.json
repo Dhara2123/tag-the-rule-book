@@ -1,0 +1,3232 @@
+{
+ "name": "consumer-credit-demo",
+ "terms": [
+  {
+   "id": "OBL",
+   "label": "Obligations of creditors",
+   "definition": "Provisions concerning obligations of creditors.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "OBL.DISC",
+   "label": "Disclosure",
+   "definition": "Requirements, rights and rules concerning disclosure.",
+   "synonyms": [],
+   "parent_id": "OBL"
+  },
+  {
+   "id": "OBL.DISC.TIMING",
+   "label": "Disclosure timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of disclosure)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "OBL.DISC"
+  },
+  {
+   "id": "OBL.DISC.TIMING.BDAY",
+   "label": "Disclosure business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of disclosure)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "OBL.DISC.TIMING"
+  },
+  {
+   "id": "OBL.DISC.TIMING.CDAY",
+   "label": "Disclosure calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of disclosure)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "OBL.DISC.TIMING"
+  },
+  {
+   "id": "OBL.DISC.TIMING.PRIOR",
+   "label": "Disclosure advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of disclosure)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "OBL.DISC.TIMING"
+  },
+  {
+   "id": "OBL.DISC.CONTENT",
+   "label": "Disclosure content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of disclosure)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "OBL.DISC"
+  },
+  {
+   "id": "OBL.DISC.FORM",
+   "label": "Disclosure form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of disclosure)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "OBL.DISC"
+  },
+  {
+   "id": "OBL.DISC.DELIVERY",
+   "label": "Disclosure delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of disclosure)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "OBL.DISC"
+  },
+  {
+   "id": "OBL.DISC.EXCPT",
+   "label": "Disclosure exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of disclosure)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "OBL.DISC"
+  },
+  {
+   "id": "OBL.DISC.RETEN",
+   "label": "Disclosure retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of disclosure)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "OBL.DISC"
+  },
+  {
+   "id": "OBL.DISC.FEES",
+   "label": "Disclosure fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of disclosure)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "OBL.DISC"
+  },
+  {
+   "id": "OBL.DISC.CONSENT",
+   "label": "Disclosure consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of disclosure)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "OBL.DISC"
+  },
+  {
+   "id": "OBL.NOTC",
+   "label": "Notice",
+   "definition": "Requirements, rights and rules concerning notice.",
+   "synonyms": [],
+   "parent_id": "OBL"
+  },
+  {
+   "id": "OBL.NOTC.TIMING",
+   "label": "Notice timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of notice)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "OBL.NOTC"
+  },
+  {
+   "id": "OBL.NOTC.TIMING.BDAY",
+   "label": "Notice business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of notice)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "OBL.NOTC.TIMING"
+  },
+  {
+   "id": "OBL.NOTC.TIMING.CDAY",
+   "label": "Notice calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of notice)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "OBL.NOTC.TIMING"
+  },
+  {
+   "id": "OBL.NOTC.TIMING.PRIOR",
+   "label": "Notice advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of notice)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "OBL.NOTC.TIMING"
+  },
+  {
+   "id": "OBL.NOTC.CONTENT",
+   "label": "Notice content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of notice)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "OBL.NOTC"
+  },
+  {
+   "id": "OBL.NOTC.FORM",
+   "label": "Notice form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of notice)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "OBL.NOTC"
+  },
+  {
+   "id": "OBL.NOTC.DELIVERY",
+   "label": "Notice delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of notice)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "OBL.NOTC"
+  },
+  {
+   "id": "OBL.NOTC.EXCPT",
+   "label": "Notice exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of notice)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "OBL.NOTC"
+  },
+  {
+   "id": "OBL.NOTC.RETEN",
+   "label": "Notice retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of notice)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "OBL.NOTC"
+  },
+  {
+   "id": "OBL.NOTC.FEES",
+   "label": "Notice fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of notice)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "OBL.NOTC"
+  },
+  {
+   "id": "OBL.NOTC.CONSENT",
+   "label": "Notice consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of notice)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "OBL.NOTC"
+  },
+  {
+   "id": "OBL.UNDW",
+   "label": "Underwriting",
+   "definition": "Requirements, rights and rules concerning underwriting.",
+   "synonyms": [],
+   "parent_id": "OBL"
+  },
+  {
+   "id": "OBL.UNDW.TIMING",
+   "label": "Underwriting timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of underwriting)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "OBL.UNDW"
+  },
+  {
+   "id": "OBL.UNDW.TIMING.BDAY",
+   "label": "Underwriting business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of underwriting)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "OBL.UNDW.TIMING"
+  },
+  {
+   "id": "OBL.UNDW.TIMING.CDAY",
+   "label": "Underwriting calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of underwriting)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "OBL.UNDW.TIMING"
+  },
+  {
+   "id": "OBL.UNDW.TIMING.PRIOR",
+   "label": "Underwriting advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of underwriting)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "OBL.UNDW.TIMING"
+  },
+  {
+   "id": "OBL.UNDW.CONTENT",
+   "label": "Underwriting content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of underwriting)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "OBL.UNDW"
+  },
+  {
+   "id": "OBL.UNDW.FORM",
+   "label": "Underwriting form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of underwriting)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "OBL.UNDW"
+  },
+  {
+   "id": "OBL.UNDW.DELIVERY",
+   "label": "Underwriting delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of underwriting)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "OBL.UNDW"
+  },
+  {
+   "id": "OBL.UNDW.EXCPT",
+   "label": "Underwriting exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of underwriting)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "OBL.UNDW"
+  },
+  {
+   "id": "OBL.UNDW.RETEN",
+   "label": "Underwriting retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of underwriting)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "OBL.UNDW"
+  },
+  {
+   "id": "OBL.UNDW.FEES",
+   "label": "Underwriting fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of underwriting)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "OBL.UNDW"
+  },
+  {
+   "id": "OBL.UNDW.CONSENT",
+   "label": "Underwriting consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of underwriting)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "OBL.UNDW"
+  },
+  {
+   "id": "OBL.SERV",
+   "label": "Servicing",
+   "definition": "Requirements, rights and rules concerning servicing.",
+   "synonyms": [],
+   "parent_id": "OBL"
+  },
+  {
+   "id": "OBL.SERV.TIMING",
+   "label": "Servicing timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of servicing)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "OBL.SERV"
+  },
+  {
+   "id": "OBL.SERV.TIMING.BDAY",
+   "label": "Servicing business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of servicing)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "OBL.SERV.TIMING"
+  },
+  {
+   "id": "OBL.SERV.TIMING.CDAY",
+   "label": "Servicing calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of servicing)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "OBL.SERV.TIMING"
+  },
+  {
+   "id": "OBL.SERV.TIMING.PRIOR",
+   "label": "Servicing advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of servicing)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "OBL.SERV.TIMING"
+  },
+  {
+   "id": "OBL.SERV.CONTENT",
+   "label": "Servicing content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of servicing)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "OBL.SERV"
+  },
+  {
+   "id": "OBL.SERV.FORM",
+   "label": "Servicing form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of servicing)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "OBL.SERV"
+  },
+  {
+   "id": "OBL.SERV.DELIVERY",
+   "label": "Servicing delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of servicing)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "OBL.SERV"
+  },
+  {
+   "id": "OBL.SERV.EXCPT",
+   "label": "Servicing exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of servicing)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "OBL.SERV"
+  },
+  {
+   "id": "OBL.SERV.RETEN",
+   "label": "Servicing retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of servicing)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "OBL.SERV"
+  },
+  {
+   "id": "OBL.SERV.FEES",
+   "label": "Servicing fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of servicing)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "OBL.SERV"
+  },
+  {
+   "id": "OBL.SERV.CONSENT",
+   "label": "Servicing consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of servicing)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "OBL.SERV"
+  },
+  {
+   "id": "OBL.REPT",
+   "label": "Reporting",
+   "definition": "Requirements, rights and rules concerning reporting.",
+   "synonyms": [],
+   "parent_id": "OBL"
+  },
+  {
+   "id": "OBL.REPT.TIMING",
+   "label": "Reporting timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of reporting)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "OBL.REPT"
+  },
+  {
+   "id": "OBL.REPT.TIMING.BDAY",
+   "label": "Reporting business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of reporting)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "OBL.REPT.TIMING"
+  },
+  {
+   "id": "OBL.REPT.TIMING.CDAY",
+   "label": "Reporting calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of reporting)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "OBL.REPT.TIMING"
+  },
+  {
+   "id": "OBL.REPT.TIMING.PRIOR",
+   "label": "Reporting advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of reporting)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "OBL.REPT.TIMING"
+  },
+  {
+   "id": "OBL.REPT.CONTENT",
+   "label": "Reporting content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of reporting)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "OBL.REPT"
+  },
+  {
+   "id": "OBL.REPT.FORM",
+   "label": "Reporting form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of reporting)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "OBL.REPT"
+  },
+  {
+   "id": "OBL.REPT.DELIVERY",
+   "label": "Reporting delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of reporting)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "OBL.REPT"
+  },
+  {
+   "id": "OBL.REPT.EXCPT",
+   "label": "Reporting exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of reporting)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "OBL.REPT"
+  },
+  {
+   "id": "OBL.REPT.RETEN",
+   "label": "Reporting retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of reporting)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "OBL.REPT"
+  },
+  {
+   "id": "OBL.REPT.FEES",
+   "label": "Reporting fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of reporting)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "OBL.REPT"
+  },
+  {
+   "id": "OBL.REPT.CONSENT",
+   "label": "Reporting consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of reporting)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "OBL.REPT"
+  },
+  {
+   "id": "PRH",
+   "label": "Prohibited practices",
+   "definition": "Provisions concerning prohibited practices.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "PRH.STER",
+   "label": "Steering",
+   "definition": "Requirements, rights and rules concerning steering.",
+   "synonyms": [],
+   "parent_id": "PRH"
+  },
+  {
+   "id": "PRH.STER.TIMING",
+   "label": "Steering timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of steering)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "PRH.STER"
+  },
+  {
+   "id": "PRH.STER.TIMING.BDAY",
+   "label": "Steering business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of steering)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "PRH.STER.TIMING"
+  },
+  {
+   "id": "PRH.STER.TIMING.CDAY",
+   "label": "Steering calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of steering)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "PRH.STER.TIMING"
+  },
+  {
+   "id": "PRH.STER.TIMING.PRIOR",
+   "label": "Steering advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of steering)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "PRH.STER.TIMING"
+  },
+  {
+   "id": "PRH.STER.CONTENT",
+   "label": "Steering content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of steering)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "PRH.STER"
+  },
+  {
+   "id": "PRH.STER.FORM",
+   "label": "Steering form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of steering)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "PRH.STER"
+  },
+  {
+   "id": "PRH.STER.DELIVERY",
+   "label": "Steering delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of steering)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "PRH.STER"
+  },
+  {
+   "id": "PRH.STER.EXCPT",
+   "label": "Steering exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of steering)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "PRH.STER"
+  },
+  {
+   "id": "PRH.STER.RETEN",
+   "label": "Steering retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of steering)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "PRH.STER"
+  },
+  {
+   "id": "PRH.STER.FEES",
+   "label": "Steering fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of steering)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "PRH.STER"
+  },
+  {
+   "id": "PRH.STER.CONSENT",
+   "label": "Steering consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of steering)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "PRH.STER"
+  },
+  {
+   "id": "PRH.DISK",
+   "label": "Discrimination",
+   "definition": "Requirements, rights and rules concerning discrimination.",
+   "synonyms": [],
+   "parent_id": "PRH"
+  },
+  {
+   "id": "PRH.DISK.TIMING",
+   "label": "Discrimination timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of discrimination)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "PRH.DISK"
+  },
+  {
+   "id": "PRH.DISK.TIMING.BDAY",
+   "label": "Discrimination business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of discrimination)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "PRH.DISK.TIMING"
+  },
+  {
+   "id": "PRH.DISK.TIMING.CDAY",
+   "label": "Discrimination calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of discrimination)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "PRH.DISK.TIMING"
+  },
+  {
+   "id": "PRH.DISK.TIMING.PRIOR",
+   "label": "Discrimination advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of discrimination)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "PRH.DISK.TIMING"
+  },
+  {
+   "id": "PRH.DISK.CONTENT",
+   "label": "Discrimination content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of discrimination)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "PRH.DISK"
+  },
+  {
+   "id": "PRH.DISK.FORM",
+   "label": "Discrimination form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of discrimination)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "PRH.DISK"
+  },
+  {
+   "id": "PRH.DISK.DELIVERY",
+   "label": "Discrimination delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of discrimination)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "PRH.DISK"
+  },
+  {
+   "id": "PRH.DISK.EXCPT",
+   "label": "Discrimination exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of discrimination)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "PRH.DISK"
+  },
+  {
+   "id": "PRH.DISK.RETEN",
+   "label": "Discrimination retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of discrimination)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "PRH.DISK"
+  },
+  {
+   "id": "PRH.DISK.FEES",
+   "label": "Discrimination fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of discrimination)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "PRH.DISK"
+  },
+  {
+   "id": "PRH.DISK.CONSENT",
+   "label": "Discrimination consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of discrimination)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "PRH.DISK"
+  },
+  {
+   "id": "PRH.ABUS",
+   "label": "Abusive practices",
+   "definition": "Requirements, rights and rules concerning abusive practices.",
+   "synonyms": [],
+   "parent_id": "PRH"
+  },
+  {
+   "id": "PRH.ABUS.TIMING",
+   "label": "Abusive practices timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of abusive practices)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "PRH.ABUS"
+  },
+  {
+   "id": "PRH.ABUS.TIMING.BDAY",
+   "label": "Abusive practices business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of abusive practices)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "PRH.ABUS.TIMING"
+  },
+  {
+   "id": "PRH.ABUS.TIMING.CDAY",
+   "label": "Abusive practices calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of abusive practices)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "PRH.ABUS.TIMING"
+  },
+  {
+   "id": "PRH.ABUS.TIMING.PRIOR",
+   "label": "Abusive practices advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of abusive practices)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "PRH.ABUS.TIMING"
+  },
+  {
+   "id": "PRH.ABUS.CONTENT",
+   "label": "Abusive practices content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of abusive practices)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "PRH.ABUS"
+  },
+  {
+   "id": "PRH.ABUS.FORM",
+   "label": "Abusive practices form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of abusive practices)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "PRH.ABUS"
+  },
+  {
+   "id": "PRH.ABUS.DELIVERY",
+   "label": "Abusive practices delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of abusive practices)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "PRH.ABUS"
+  },
+  {
+   "id": "PRH.ABUS.EXCPT",
+   "label": "Abusive practices exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of abusive practices)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "PRH.ABUS"
+  },
+  {
+   "id": "PRH.ABUS.RETEN",
+   "label": "Abusive practices retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of abusive practices)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "PRH.ABUS"
+  },
+  {
+   "id": "PRH.ABUS.FEES",
+   "label": "Abusive practices fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of abusive practices)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "PRH.ABUS"
+  },
+  {
+   "id": "PRH.ABUS.CONSENT",
+   "label": "Abusive practices consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of abusive practices)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "PRH.ABUS"
+  },
+  {
+   "id": "PRH.KICK",
+   "label": "Kickbacks",
+   "definition": "Requirements, rights and rules concerning kickbacks.",
+   "synonyms": [],
+   "parent_id": "PRH"
+  },
+  {
+   "id": "PRH.KICK.TIMING",
+   "label": "Kickbacks timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of kickbacks)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "PRH.KICK"
+  },
+  {
+   "id": "PRH.KICK.TIMING.BDAY",
+   "label": "Kickbacks business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of kickbacks)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "PRH.KICK.TIMING"
+  },
+  {
+   "id": "PRH.KICK.TIMING.CDAY",
+   "label": "Kickbacks calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of kickbacks)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "PRH.KICK.TIMING"
+  },
+  {
+   "id": "PRH.KICK.TIMING.PRIOR",
+   "label": "Kickbacks advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of kickbacks)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "PRH.KICK.TIMING"
+  },
+  {
+   "id": "PRH.KICK.CONTENT",
+   "label": "Kickbacks content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of kickbacks)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "PRH.KICK"
+  },
+  {
+   "id": "PRH.KICK.FORM",
+   "label": "Kickbacks form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of kickbacks)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "PRH.KICK"
+  },
+  {
+   "id": "PRH.KICK.DELIVERY",
+   "label": "Kickbacks delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of kickbacks)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "PRH.KICK"
+  },
+  {
+   "id": "PRH.KICK.EXCPT",
+   "label": "Kickbacks exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of kickbacks)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "PRH.KICK"
+  },
+  {
+   "id": "PRH.KICK.RETEN",
+   "label": "Kickbacks retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of kickbacks)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "PRH.KICK"
+  },
+  {
+   "id": "PRH.KICK.FEES",
+   "label": "Kickbacks fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of kickbacks)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "PRH.KICK"
+  },
+  {
+   "id": "PRH.KICK.CONSENT",
+   "label": "Kickbacks consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of kickbacks)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "PRH.KICK"
+  },
+  {
+   "id": "PRH.PREP",
+   "label": "Prepayment penalties",
+   "definition": "Requirements, rights and rules concerning prepayment penalties.",
+   "synonyms": [],
+   "parent_id": "PRH"
+  },
+  {
+   "id": "PRH.PREP.TIMING",
+   "label": "Prepayment penalties timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of prepayment penalties)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "PRH.PREP"
+  },
+  {
+   "id": "PRH.PREP.TIMING.BDAY",
+   "label": "Prepayment penalties business-day deadline",
+   "definition": "Deadline expressed in business days after a triggering event. (in the context of prepayment penalties)",
+   "synonyms": [
+    "business day deadline",
+    "working days"
+   ],
+   "parent_id": "PRH.PREP.TIMING"
+  },
+  {
+   "id": "PRH.PREP.TIMING.CDAY",
+   "label": "Prepayment penalties calendar-day deadline",
+   "definition": "Deadline expressed in calendar days after a triggering event. (in the context of prepayment penalties)",
+   "synonyms": [
+    "calendar day deadline",
+    "days after event"
+   ],
+   "parent_id": "PRH.PREP.TIMING"
+  },
+  {
+   "id": "PRH.PREP.TIMING.PRIOR",
+   "label": "Prepayment penalties advance-timing requirement",
+   "definition": "Action required before a specified event or milestone. (in the context of prepayment penalties)",
+   "synonyms": [
+    "prior to",
+    "in advance of"
+   ],
+   "parent_id": "PRH.PREP.TIMING"
+  },
+  {
+   "id": "PRH.PREP.CONTENT",
+   "label": "Prepayment penalties content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of prepayment penalties)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "PRH.PREP"
+  },
+  {
+   "id": "PRH.PREP.FORM",
+   "label": "Prepayment penalties form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of prepayment penalties)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "PRH.PREP"
+  },
+  {
+   "id": "PRH.PREP.DELIVERY",
+   "label": "Prepayment penalties delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of prepayment penalties)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "PRH.PREP"
+  },
+  {
+   "id": "PRH.PREP.EXCPT",
+   "label": "Prepayment penalties exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of prepayment penalties)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "PRH.PREP"
+  },
+  {
+   "id": "PRH.PREP.RETEN",
+   "label": "Prepayment penalties retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of prepayment penalties)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "PRH.PREP"
+  },
+  {
+   "id": "PRH.PREP.FEES",
+   "label": "Prepayment penalties fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of prepayment penalties)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "PRH.PREP"
+  },
+  {
+   "id": "PRH.PREP.CONSENT",
+   "label": "Prepayment penalties consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of prepayment penalties)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "PRH.PREP"
+  },
+  {
+   "id": "RGT",
+   "label": "Consumer rights",
+   "definition": "Provisions concerning consumer rights.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "RGT.RESC",
+   "label": "Rescission",
+   "definition": "Requirements, rights and rules concerning rescission.",
+   "synonyms": [],
+   "parent_id": "RGT"
+  },
+  {
+   "id": "RGT.RESC.TIMING",
+   "label": "Rescission timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of rescission)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "RGT.RESC"
+  },
+  {
+   "id": "RGT.RESC.CONTENT",
+   "label": "Rescission content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of rescission)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "RGT.RESC"
+  },
+  {
+   "id": "RGT.RESC.FORM",
+   "label": "Rescission form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of rescission)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "RGT.RESC"
+  },
+  {
+   "id": "RGT.RESC.DELIVERY",
+   "label": "Rescission delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of rescission)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "RGT.RESC"
+  },
+  {
+   "id": "RGT.RESC.EXCPT",
+   "label": "Rescission exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of rescission)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "RGT.RESC"
+  },
+  {
+   "id": "RGT.RESC.RETEN",
+   "label": "Rescission retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of rescission)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "RGT.RESC"
+  },
+  {
+   "id": "RGT.RESC.CONSENT",
+   "label": "Rescission consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of rescission)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "RGT.RESC"
+  },
+  {
+   "id": "RGT.DISP",
+   "label": "Disputes",
+   "definition": "Requirements, rights and rules concerning disputes.",
+   "synonyms": [],
+   "parent_id": "RGT"
+  },
+  {
+   "id": "RGT.DISP.TIMING",
+   "label": "Disputes timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of disputes)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "RGT.DISP"
+  },
+  {
+   "id": "RGT.DISP.CONTENT",
+   "label": "Disputes content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of disputes)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "RGT.DISP"
+  },
+  {
+   "id": "RGT.DISP.FORM",
+   "label": "Disputes form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of disputes)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "RGT.DISP"
+  },
+  {
+   "id": "RGT.DISP.DELIVERY",
+   "label": "Disputes delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of disputes)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "RGT.DISP"
+  },
+  {
+   "id": "RGT.DISP.EXCPT",
+   "label": "Disputes exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of disputes)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "RGT.DISP"
+  },
+  {
+   "id": "RGT.DISP.RETEN",
+   "label": "Disputes retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of disputes)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "RGT.DISP"
+  },
+  {
+   "id": "RGT.DISP.FEES",
+   "label": "Disputes fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of disputes)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "RGT.DISP"
+  },
+  {
+   "id": "RGT.DISP.CONSENT",
+   "label": "Disputes consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of disputes)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "RGT.DISP"
+  },
+  {
+   "id": "RGT.ACCS",
+   "label": "Access to information",
+   "definition": "Requirements, rights and rules concerning access to information.",
+   "synonyms": [],
+   "parent_id": "RGT"
+  },
+  {
+   "id": "RGT.ACCS.TIMING",
+   "label": "Access to information timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of access to information)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "RGT.ACCS"
+  },
+  {
+   "id": "RGT.ACCS.CONTENT",
+   "label": "Access to information content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of access to information)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "RGT.ACCS"
+  },
+  {
+   "id": "RGT.ACCS.FORM",
+   "label": "Access to information form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of access to information)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "RGT.ACCS"
+  },
+  {
+   "id": "RGT.ACCS.DELIVERY",
+   "label": "Access to information delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of access to information)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "RGT.ACCS"
+  },
+  {
+   "id": "RGT.ACCS.EXCPT",
+   "label": "Access to information exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of access to information)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "RGT.ACCS"
+  },
+  {
+   "id": "RGT.ACCS.RETEN",
+   "label": "Access to information retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of access to information)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "RGT.ACCS"
+  },
+  {
+   "id": "RGT.ACCS.FEES",
+   "label": "Access to information fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of access to information)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "RGT.ACCS"
+  },
+  {
+   "id": "RGT.ACCS.CONSENT",
+   "label": "Access to information consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of access to information)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "RGT.ACCS"
+  },
+  {
+   "id": "RGT.CANC",
+   "label": "Cancellation",
+   "definition": "Requirements, rights and rules concerning cancellation.",
+   "synonyms": [],
+   "parent_id": "RGT"
+  },
+  {
+   "id": "RGT.CANC.TIMING",
+   "label": "Cancellation timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of cancellation)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "RGT.CANC"
+  },
+  {
+   "id": "RGT.CANC.CONTENT",
+   "label": "Cancellation content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of cancellation)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "RGT.CANC"
+  },
+  {
+   "id": "RGT.CANC.FORM",
+   "label": "Cancellation form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of cancellation)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "RGT.CANC"
+  },
+  {
+   "id": "RGT.CANC.DELIVERY",
+   "label": "Cancellation delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of cancellation)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "RGT.CANC"
+  },
+  {
+   "id": "RGT.CANC.EXCPT",
+   "label": "Cancellation exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of cancellation)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "RGT.CANC"
+  },
+  {
+   "id": "RGT.CANC.RETEN",
+   "label": "Cancellation retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of cancellation)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "RGT.CANC"
+  },
+  {
+   "id": "RGT.CANC.FEES",
+   "label": "Cancellation fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of cancellation)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "RGT.CANC"
+  },
+  {
+   "id": "RGT.CANC.CONSENT",
+   "label": "Cancellation consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of cancellation)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "RGT.CANC"
+  },
+  {
+   "id": "RGT.CORR",
+   "label": "Error correction",
+   "definition": "Requirements, rights and rules concerning error correction.",
+   "synonyms": [],
+   "parent_id": "RGT"
+  },
+  {
+   "id": "RGT.CORR.TIMING",
+   "label": "Error correction timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of error correction)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "RGT.CORR"
+  },
+  {
+   "id": "RGT.CORR.CONTENT",
+   "label": "Error correction content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of error correction)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "RGT.CORR"
+  },
+  {
+   "id": "RGT.CORR.FORM",
+   "label": "Error correction form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of error correction)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "RGT.CORR"
+  },
+  {
+   "id": "RGT.CORR.DELIVERY",
+   "label": "Error correction delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of error correction)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "RGT.CORR"
+  },
+  {
+   "id": "RGT.CORR.EXCPT",
+   "label": "Error correction exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of error correction)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "RGT.CORR"
+  },
+  {
+   "id": "RGT.CORR.RETEN",
+   "label": "Error correction retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of error correction)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "RGT.CORR"
+  },
+  {
+   "id": "RGT.CORR.CONSENT",
+   "label": "Error correction consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of error correction)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "RGT.CORR"
+  },
+  {
+   "id": "GOV",
+   "label": "Governance and controls",
+   "definition": "Provisions concerning governance and controls.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "GOV.COMP",
+   "label": "Compliance program",
+   "definition": "Requirements, rights and rules concerning compliance program.",
+   "synonyms": [],
+   "parent_id": "GOV"
+  },
+  {
+   "id": "GOV.COMP.TIMING",
+   "label": "Compliance program timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of compliance program)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "GOV.COMP"
+  },
+  {
+   "id": "GOV.COMP.CONTENT",
+   "label": "Compliance program content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of compliance program)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "GOV.COMP"
+  },
+  {
+   "id": "GOV.COMP.FORM",
+   "label": "Compliance program form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of compliance program)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "GOV.COMP"
+  },
+  {
+   "id": "GOV.COMP.DELIVERY",
+   "label": "Compliance program delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of compliance program)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "GOV.COMP"
+  },
+  {
+   "id": "GOV.COMP.EXCPT",
+   "label": "Compliance program exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of compliance program)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "GOV.COMP"
+  },
+  {
+   "id": "GOV.COMP.RETEN",
+   "label": "Compliance program retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of compliance program)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "GOV.COMP"
+  },
+  {
+   "id": "GOV.COMP.FEES",
+   "label": "Compliance program fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of compliance program)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "GOV.COMP"
+  },
+  {
+   "id": "GOV.COMP.CONSENT",
+   "label": "Compliance program consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of compliance program)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "GOV.COMP"
+  },
+  {
+   "id": "GOV.TRNG",
+   "label": "Training",
+   "definition": "Requirements, rights and rules concerning training.",
+   "synonyms": [],
+   "parent_id": "GOV"
+  },
+  {
+   "id": "GOV.TRNG.TIMING",
+   "label": "Training timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of training)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "GOV.TRNG"
+  },
+  {
+   "id": "GOV.TRNG.CONTENT",
+   "label": "Training content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of training)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "GOV.TRNG"
+  },
+  {
+   "id": "GOV.TRNG.FORM",
+   "label": "Training form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of training)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "GOV.TRNG"
+  },
+  {
+   "id": "GOV.TRNG.DELIVERY",
+   "label": "Training delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of training)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "GOV.TRNG"
+  },
+  {
+   "id": "GOV.TRNG.EXCPT",
+   "label": "Training exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of training)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "GOV.TRNG"
+  },
+  {
+   "id": "GOV.TRNG.RETEN",
+   "label": "Training retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of training)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "GOV.TRNG"
+  },
+  {
+   "id": "GOV.TRNG.FEES",
+   "label": "Training fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of training)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "GOV.TRNG"
+  },
+  {
+   "id": "GOV.TRNG.CONSENT",
+   "label": "Training consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of training)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "GOV.TRNG"
+  },
+  {
+   "id": "GOV.VEND",
+   "label": "Vendor oversight",
+   "definition": "Requirements, rights and rules concerning vendor oversight.",
+   "synonyms": [],
+   "parent_id": "GOV"
+  },
+  {
+   "id": "GOV.VEND.TIMING",
+   "label": "Vendor oversight timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of vendor oversight)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "GOV.VEND"
+  },
+  {
+   "id": "GOV.VEND.CONTENT",
+   "label": "Vendor oversight content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of vendor oversight)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "GOV.VEND"
+  },
+  {
+   "id": "GOV.VEND.FORM",
+   "label": "Vendor oversight form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of vendor oversight)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "GOV.VEND"
+  },
+  {
+   "id": "GOV.VEND.DELIVERY",
+   "label": "Vendor oversight delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of vendor oversight)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "GOV.VEND"
+  },
+  {
+   "id": "GOV.VEND.EXCPT",
+   "label": "Vendor oversight exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of vendor oversight)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "GOV.VEND"
+  },
+  {
+   "id": "GOV.VEND.RETEN",
+   "label": "Vendor oversight retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of vendor oversight)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "GOV.VEND"
+  },
+  {
+   "id": "GOV.VEND.FEES",
+   "label": "Vendor oversight fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of vendor oversight)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "GOV.VEND"
+  },
+  {
+   "id": "GOV.VEND.CONSENT",
+   "label": "Vendor oversight consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of vendor oversight)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "GOV.VEND"
+  },
+  {
+   "id": "GOV.RECD",
+   "label": "Recordkeeping",
+   "definition": "Requirements, rights and rules concerning recordkeeping.",
+   "synonyms": [],
+   "parent_id": "GOV"
+  },
+  {
+   "id": "GOV.RECD.TIMING",
+   "label": "Recordkeeping timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of recordkeeping)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "GOV.RECD"
+  },
+  {
+   "id": "GOV.RECD.CONTENT",
+   "label": "Recordkeeping content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of recordkeeping)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "GOV.RECD"
+  },
+  {
+   "id": "GOV.RECD.FORM",
+   "label": "Recordkeeping form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of recordkeeping)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "GOV.RECD"
+  },
+  {
+   "id": "GOV.RECD.DELIVERY",
+   "label": "Recordkeeping delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of recordkeeping)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "GOV.RECD"
+  },
+  {
+   "id": "GOV.RECD.EXCPT",
+   "label": "Recordkeeping exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of recordkeeping)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "GOV.RECD"
+  },
+  {
+   "id": "GOV.RECD.RETEN",
+   "label": "Recordkeeping retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of recordkeeping)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "GOV.RECD"
+  },
+  {
+   "id": "GOV.RECD.FEES",
+   "label": "Recordkeeping fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of recordkeeping)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "GOV.RECD"
+  },
+  {
+   "id": "GOV.RECD.CONSENT",
+   "label": "Recordkeeping consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of recordkeeping)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "GOV.RECD"
+  },
+  {
+   "id": "GOV.AUDT",
+   "label": "Audit",
+   "definition": "Requirements, rights and rules concerning audit.",
+   "synonyms": [],
+   "parent_id": "GOV"
+  },
+  {
+   "id": "GOV.AUDT.TIMING",
+   "label": "Audit timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of audit)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "GOV.AUDT"
+  },
+  {
+   "id": "GOV.AUDT.CONTENT",
+   "label": "Audit content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of audit)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "GOV.AUDT"
+  },
+  {
+   "id": "GOV.AUDT.FORM",
+   "label": "Audit form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of audit)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "GOV.AUDT"
+  },
+  {
+   "id": "GOV.AUDT.DELIVERY",
+   "label": "Audit delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of audit)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "GOV.AUDT"
+  },
+  {
+   "id": "GOV.AUDT.EXCPT",
+   "label": "Audit exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of audit)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "GOV.AUDT"
+  },
+  {
+   "id": "GOV.AUDT.RETEN",
+   "label": "Audit retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of audit)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "GOV.AUDT"
+  },
+  {
+   "id": "GOV.AUDT.CONSENT",
+   "label": "Audit consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of audit)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "GOV.AUDT"
+  },
+  {
+   "id": "ENF",
+   "label": "Enforcement and liability",
+   "definition": "Provisions concerning enforcement and liability.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "ENF.PENL",
+   "label": "Penalties",
+   "definition": "Requirements, rights and rules concerning penalties.",
+   "synonyms": [],
+   "parent_id": "ENF"
+  },
+  {
+   "id": "ENF.PENL.TIMING",
+   "label": "Penalties timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of penalties)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "ENF.PENL"
+  },
+  {
+   "id": "ENF.PENL.CONTENT",
+   "label": "Penalties content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of penalties)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "ENF.PENL"
+  },
+  {
+   "id": "ENF.PENL.FORM",
+   "label": "Penalties form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of penalties)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "ENF.PENL"
+  },
+  {
+   "id": "ENF.PENL.DELIVERY",
+   "label": "Penalties delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of penalties)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "ENF.PENL"
+  },
+  {
+   "id": "ENF.PENL.EXCPT",
+   "label": "Penalties exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of penalties)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "ENF.PENL"
+  },
+  {
+   "id": "ENF.PENL.RETEN",
+   "label": "Penalties retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of penalties)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "ENF.PENL"
+  },
+  {
+   "id": "ENF.PENL.FEES",
+   "label": "Penalties fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of penalties)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "ENF.PENL"
+  },
+  {
+   "id": "ENF.PENL.CONSENT",
+   "label": "Penalties consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of penalties)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "ENF.PENL"
+  },
+  {
+   "id": "ENF.REME",
+   "label": "Remedies",
+   "definition": "Requirements, rights and rules concerning remedies.",
+   "synonyms": [],
+   "parent_id": "ENF"
+  },
+  {
+   "id": "ENF.REME.TIMING",
+   "label": "Remedies timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of remedies)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "ENF.REME"
+  },
+  {
+   "id": "ENF.REME.CONTENT",
+   "label": "Remedies content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of remedies)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "ENF.REME"
+  },
+  {
+   "id": "ENF.REME.FORM",
+   "label": "Remedies form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of remedies)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "ENF.REME"
+  },
+  {
+   "id": "ENF.REME.DELIVERY",
+   "label": "Remedies delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of remedies)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "ENF.REME"
+  },
+  {
+   "id": "ENF.REME.EXCPT",
+   "label": "Remedies exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of remedies)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "ENF.REME"
+  },
+  {
+   "id": "ENF.REME.RETEN",
+   "label": "Remedies retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of remedies)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "ENF.REME"
+  },
+  {
+   "id": "ENF.REME.FEES",
+   "label": "Remedies fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of remedies)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "ENF.REME"
+  },
+  {
+   "id": "ENF.REME.CONSENT",
+   "label": "Remedies consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of remedies)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "ENF.REME"
+  },
+  {
+   "id": "ENF.INSP",
+   "label": "Inspection",
+   "definition": "Requirements, rights and rules concerning inspection.",
+   "synonyms": [],
+   "parent_id": "ENF"
+  },
+  {
+   "id": "ENF.INSP.TIMING",
+   "label": "Inspection timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of inspection)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "ENF.INSP"
+  },
+  {
+   "id": "ENF.INSP.CONTENT",
+   "label": "Inspection content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of inspection)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "ENF.INSP"
+  },
+  {
+   "id": "ENF.INSP.FORM",
+   "label": "Inspection form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of inspection)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "ENF.INSP"
+  },
+  {
+   "id": "ENF.INSP.DELIVERY",
+   "label": "Inspection delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of inspection)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "ENF.INSP"
+  },
+  {
+   "id": "ENF.INSP.EXCPT",
+   "label": "Inspection exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of inspection)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "ENF.INSP"
+  },
+  {
+   "id": "ENF.INSP.RETEN",
+   "label": "Inspection retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of inspection)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "ENF.INSP"
+  },
+  {
+   "id": "ENF.INSP.CONSENT",
+   "label": "Inspection consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of inspection)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "ENF.INSP"
+  },
+  {
+   "id": "ENF.SUPV",
+   "label": "Supervision",
+   "definition": "Requirements, rights and rules concerning supervision.",
+   "synonyms": [],
+   "parent_id": "ENF"
+  },
+  {
+   "id": "ENF.SUPV.TIMING",
+   "label": "Supervision timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of supervision)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "ENF.SUPV"
+  },
+  {
+   "id": "ENF.SUPV.CONTENT",
+   "label": "Supervision content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of supervision)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "ENF.SUPV"
+  },
+  {
+   "id": "ENF.SUPV.FORM",
+   "label": "Supervision form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of supervision)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "ENF.SUPV"
+  },
+  {
+   "id": "ENF.SUPV.DELIVERY",
+   "label": "Supervision delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of supervision)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "ENF.SUPV"
+  },
+  {
+   "id": "ENF.SUPV.EXCPT",
+   "label": "Supervision exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of supervision)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "ENF.SUPV"
+  },
+  {
+   "id": "ENF.SUPV.RETEN",
+   "label": "Supervision retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of supervision)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "ENF.SUPV"
+  },
+  {
+   "id": "ENF.SUPV.FEES",
+   "label": "Supervision fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of supervision)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "ENF.SUPV"
+  },
+  {
+   "id": "ENF.SUPV.CONSENT",
+   "label": "Supervision consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of supervision)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "ENF.SUPV"
+  },
+  {
+   "id": "ENF.LIAB",
+   "label": "Assignee liability",
+   "definition": "Requirements, rights and rules concerning assignee liability.",
+   "synonyms": [],
+   "parent_id": "ENF"
+  },
+  {
+   "id": "ENF.LIAB.TIMING",
+   "label": "Assignee liability timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of assignee liability)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "ENF.LIAB"
+  },
+  {
+   "id": "ENF.LIAB.CONTENT",
+   "label": "Assignee liability content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of assignee liability)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "ENF.LIAB"
+  },
+  {
+   "id": "ENF.LIAB.FORM",
+   "label": "Assignee liability form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of assignee liability)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "ENF.LIAB"
+  },
+  {
+   "id": "ENF.LIAB.DELIVERY",
+   "label": "Assignee liability delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of assignee liability)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "ENF.LIAB"
+  },
+  {
+   "id": "ENF.LIAB.EXCPT",
+   "label": "Assignee liability exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of assignee liability)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "ENF.LIAB"
+  },
+  {
+   "id": "ENF.LIAB.RETEN",
+   "label": "Assignee liability retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of assignee liability)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "ENF.LIAB"
+  },
+  {
+   "id": "ENF.LIAB.FEES",
+   "label": "Assignee liability fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of assignee liability)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "ENF.LIAB"
+  },
+  {
+   "id": "ENF.LIAB.CONSENT",
+   "label": "Assignee liability consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of assignee liability)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "ENF.LIAB"
+  },
+  {
+   "id": "MKT",
+   "label": "Marketing and advertising",
+   "definition": "Provisions concerning marketing and advertising.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "MKT.ADVT",
+   "label": "Advertising",
+   "definition": "Requirements, rights and rules concerning advertising.",
+   "synonyms": [],
+   "parent_id": "MKT"
+  },
+  {
+   "id": "MKT.ADVT.TIMING",
+   "label": "Advertising timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of advertising)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "MKT.ADVT"
+  },
+  {
+   "id": "MKT.ADVT.CONTENT",
+   "label": "Advertising content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of advertising)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "MKT.ADVT"
+  },
+  {
+   "id": "MKT.ADVT.FORM",
+   "label": "Advertising form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of advertising)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "MKT.ADVT"
+  },
+  {
+   "id": "MKT.ADVT.DELIVERY",
+   "label": "Advertising delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of advertising)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "MKT.ADVT"
+  },
+  {
+   "id": "MKT.ADVT.EXCPT",
+   "label": "Advertising exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of advertising)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "MKT.ADVT"
+  },
+  {
+   "id": "MKT.ADVT.RETEN",
+   "label": "Advertising retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of advertising)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "MKT.ADVT"
+  },
+  {
+   "id": "MKT.ADVT.FEES",
+   "label": "Advertising fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of advertising)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "MKT.ADVT"
+  },
+  {
+   "id": "MKT.ADVT.CONSENT",
+   "label": "Advertising consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of advertising)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "MKT.ADVT"
+  },
+  {
+   "id": "MKT.SOLC",
+   "label": "Solicitation",
+   "definition": "Requirements, rights and rules concerning solicitation.",
+   "synonyms": [],
+   "parent_id": "MKT"
+  },
+  {
+   "id": "MKT.SOLC.TIMING",
+   "label": "Solicitation timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of solicitation)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "MKT.SOLC"
+  },
+  {
+   "id": "MKT.SOLC.CONTENT",
+   "label": "Solicitation content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of solicitation)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "MKT.SOLC"
+  },
+  {
+   "id": "MKT.SOLC.FORM",
+   "label": "Solicitation form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of solicitation)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "MKT.SOLC"
+  },
+  {
+   "id": "MKT.SOLC.DELIVERY",
+   "label": "Solicitation delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of solicitation)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "MKT.SOLC"
+  },
+  {
+   "id": "MKT.SOLC.EXCPT",
+   "label": "Solicitation exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of solicitation)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "MKT.SOLC"
+  },
+  {
+   "id": "MKT.SOLC.RETEN",
+   "label": "Solicitation retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of solicitation)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "MKT.SOLC"
+  },
+  {
+   "id": "MKT.SOLC.CONSENT",
+   "label": "Solicitation consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of solicitation)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "MKT.SOLC"
+  },
+  {
+   "id": "MKT.PROM",
+   "label": "Promotional rates",
+   "definition": "Requirements, rights and rules concerning promotional rates.",
+   "synonyms": [],
+   "parent_id": "MKT"
+  },
+  {
+   "id": "MKT.PROM.TIMING",
+   "label": "Promotional rates timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of promotional rates)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "MKT.PROM"
+  },
+  {
+   "id": "MKT.PROM.CONTENT",
+   "label": "Promotional rates content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of promotional rates)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "MKT.PROM"
+  },
+  {
+   "id": "MKT.PROM.FORM",
+   "label": "Promotional rates form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of promotional rates)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "MKT.PROM"
+  },
+  {
+   "id": "MKT.PROM.DELIVERY",
+   "label": "Promotional rates delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of promotional rates)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "MKT.PROM"
+  },
+  {
+   "id": "MKT.PROM.EXCPT",
+   "label": "Promotional rates exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of promotional rates)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "MKT.PROM"
+  },
+  {
+   "id": "MKT.PROM.RETEN",
+   "label": "Promotional rates retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of promotional rates)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "MKT.PROM"
+  },
+  {
+   "id": "MKT.PROM.FEES",
+   "label": "Promotional rates fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of promotional rates)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "MKT.PROM"
+  },
+  {
+   "id": "MKT.PROM.CONSENT",
+   "label": "Promotional rates consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of promotional rates)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "MKT.PROM"
+  },
+  {
+   "id": "MKT.TRIG",
+   "label": "Trigger terms",
+   "definition": "Requirements, rights and rules concerning trigger terms.",
+   "synonyms": [],
+   "parent_id": "MKT"
+  },
+  {
+   "id": "MKT.TRIG.TIMING",
+   "label": "Trigger terms timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of trigger terms)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "MKT.TRIG"
+  },
+  {
+   "id": "MKT.TRIG.CONTENT",
+   "label": "Trigger terms content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of trigger terms)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "MKT.TRIG"
+  },
+  {
+   "id": "MKT.TRIG.FORM",
+   "label": "Trigger terms form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of trigger terms)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "MKT.TRIG"
+  },
+  {
+   "id": "MKT.TRIG.DELIVERY",
+   "label": "Trigger terms delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of trigger terms)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "MKT.TRIG"
+  },
+  {
+   "id": "MKT.TRIG.EXCPT",
+   "label": "Trigger terms exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of trigger terms)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "MKT.TRIG"
+  },
+  {
+   "id": "MKT.TRIG.RETEN",
+   "label": "Trigger terms retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of trigger terms)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "MKT.TRIG"
+  },
+  {
+   "id": "MKT.TRIG.FEES",
+   "label": "Trigger terms fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of trigger terms)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "MKT.TRIG"
+  },
+  {
+   "id": "MKT.TRIG.CONSENT",
+   "label": "Trigger terms consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of trigger terms)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "MKT.TRIG"
+  },
+  {
+   "id": "MKT.ENDR",
+   "label": "Endorsements",
+   "definition": "Requirements, rights and rules concerning endorsements.",
+   "synonyms": [],
+   "parent_id": "MKT"
+  },
+  {
+   "id": "MKT.ENDR.TIMING",
+   "label": "Endorsements timing requirement",
+   "definition": "Requirement fixing when or by what deadline an action must be taken. (in the context of endorsements)",
+   "synonyms": [
+    "deadline",
+    "time limit",
+    "when to act",
+    "time period"
+   ],
+   "parent_id": "MKT.ENDR"
+  },
+  {
+   "id": "MKT.ENDR.CONTENT",
+   "label": "Endorsements content requirement",
+   "definition": "Requirement specifying the information or elements a communication or record must contain. (in the context of endorsements)",
+   "synonyms": [
+    "required contents",
+    "required information",
+    "must include"
+   ],
+   "parent_id": "MKT.ENDR"
+  },
+  {
+   "id": "MKT.ENDR.FORM",
+   "label": "Endorsements form and format requirement",
+   "definition": "Requirement governing the form, format, clarity or presentation of a communication. (in the context of endorsements)",
+   "synonyms": [
+    "format",
+    "presentation",
+    "plain language",
+    "conspicuous"
+   ],
+   "parent_id": "MKT.ENDR"
+  },
+  {
+   "id": "MKT.ENDR.DELIVERY",
+   "label": "Endorsements delivery method requirement",
+   "definition": "Requirement concerning the channel or method by which something must be delivered. (in the context of endorsements)",
+   "synonyms": [
+    "method of delivery",
+    "means of delivery",
+    "transmission channel"
+   ],
+   "parent_id": "MKT.ENDR"
+  },
+  {
+   "id": "MKT.ENDR.EXCPT",
+   "label": "Endorsements exception",
+   "definition": "Circumstances in which the requirement does not apply or may be waived. (in the context of endorsements)",
+   "synonyms": [
+    "exemption",
+    "carve-out",
+    "waiver",
+    "does not apply"
+   ],
+   "parent_id": "MKT.ENDR"
+  },
+  {
+   "id": "MKT.ENDR.RETEN",
+   "label": "Endorsements retention requirement",
+   "definition": "Requirement to keep records or evidence for a minimum period. (in the context of endorsements)",
+   "synonyms": [
+    "record retention",
+    "keep records",
+    "preservation period"
+   ],
+   "parent_id": "MKT.ENDR"
+  },
+  {
+   "id": "MKT.ENDR.FEES",
+   "label": "Endorsements fee limitation",
+   "definition": "Limits on charges, fees or amounts that may be imposed on the consumer. (in the context of endorsements)",
+   "synonyms": [
+    "fee cap",
+    "charge limit",
+    "permitted fees"
+   ],
+   "parent_id": "MKT.ENDR"
+  },
+  {
+   "id": "MKT.ENDR.CONSENT",
+   "label": "Endorsements consent requirement",
+   "definition": "Requirement to obtain the consumer's agreement or authorization before acting. (in the context of endorsements)",
+   "synonyms": [
+    "authorization",
+    "opt-in",
+    "agreement of the consumer"
+   ],
+   "parent_id": "MKT.ENDR"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+id,label,definition,parent_id
+WEL,Animal welfare,Standards for the physical and mental wellbeing of animals in human care,
+WEL.HOUSING,Housing and shelter requirement,"Shelter, space and environmental conditions an animal must be given",WEL
+WEL.FEED,Feeding and water requirement,Food and drinking water that must be provided to animals,WEL
+WEL.VET,Veterinary care requirement,Access to veterinary examination and treatment,WEL
+WEL.EUTH,Euthanasia requirement,Conditions and methods for humane killing of an animal,WEL
+WEL.TRANS,Transport requirement,Conditions animals must be kept in while being moved,WEL
+LIC,Licensing and registration,"Permission to keep, breed, sell or exhibit animals",
+LIC.APPLY,Licence application,How and when to apply for a licence and what the application must contain,LIC
+LIC.RENEW,Licence renewal and duration,How long a licence lasts and how it is renewed,LIC
+LIC.SUSP,Licence suspension and revocation,"Powers to suspend, withdraw or cancel a licence",LIC
+BRD,Breeding and sale,Rules on breeding animals and selling or transferring them,
+BRD.LIMIT,Breeding limit,Limits on how often or how many animals may be bred,BRD
+BRD.SALE,Sale and rehoming requirement,"Conditions for selling, giving away or rehoming an animal",BRD
+BRD.AGE,Minimum age for sale or transfer,Youngest age at which an animal may be sold or transferred,BRD
+WLD,Wildlife protection,"Protection of wild animals, birds and their habitats",
+WLD.CAPT,Capture and possession restriction,"Limits on capturing, keeping or killing wild animals",WLD
+WLD.HAB,Habitat protection,Protection of the places where wild animals live or breed,WLD
+WLD.IMP,Import and export of species,Controls on bringing animals or animal products across borders,WLD
+WLD.PROT,Protected species listing,Lists of species that receive special legal protection,WLD
+INS,Inspection and enforcement,Powers and procedures used to check and enforce compliance,
+INS.ACCESS,Inspector access and powers,"Rights of inspectors to enter premises, examine animals and records",INS
+INS.NOTICE,Enforcement notice,Formal written orders requiring a person to fix a breach,INS
+INS.APPEAL,Appeal rights,"Right to challenge a decision, notice or penalty",INS
+PEN,Penalties,Consequences for breaking the rules,
+PEN.FINE,Fine,Monetary penalty for an offence,PEN
+PEN.BAN,Ownership ban,Court or authority order banning a person from keeping animals,PEN
+PEN.IMPR,Imprisonment,Prison sentences for serious offences,PEN
+REC,Records and reporting,Duties to keep records and to report events to an authority,
+REC.KEEP,Record retention,What records must be kept and for how long,REC
+REC.REPORT,Incident reporting,"Duty to report events such as deaths, escapes or injuries",REC
+DEF,Definitions and scope,Meaning of terms and who or what the rules cover,
+DEF.TERMS,Definitions,Provisions that define words used in the rules,DEF
+DEF.EXEMPT,Exemptions,Cases or groups the rules do not apply to,DEF

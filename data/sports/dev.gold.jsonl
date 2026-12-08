@@ -1,0 +1,37 @@
+{"provision_id": "dev-sp-000", "kind": "single", "abstain": false, "tags": [{"term_id": "TIM.LEN", "evidence": "two equal halves of 45 minutes"}], "new_terms": []}
+{"provision_id": "dev-sp-001", "kind": "single", "abstain": false, "tags": [{"term_id": "TIM.BRK", "evidence": "an interval at half-time, not exceeding 15 minutes"}], "new_terms": []}
+{"provision_id": "dev-sp-002", "kind": "single", "abstain": false, "tags": [{"term_id": "TIM.STP", "evidence": "adds on time lost through substitutions, injuries and other stoppages"}], "new_terms": []}
+{"provision_id": "dev-sp-003", "kind": "single", "abstain": false, "tags": [{"term_id": "SCO.GOAL", "evidence": "A goal is scored when the whole of the ball passes over the goal line"}], "new_terms": []}
+{"provision_id": "dev-sp-004", "kind": "single", "abstain": false, "tags": [{"term_id": "SCO.RES.TIE", "evidence": "the winner is decided by a penalty shoot-out"}], "new_terms": []}
+{"provision_id": "dev-sp-005", "kind": "single", "abstain": false, "tags": [{"term_id": "PLY.NUM", "evidence": "fewer than seven players"}], "new_terms": []}
+{"provision_id": "dev-sp-006", "kind": "single", "abstain": false, "tags": [{"term_id": "PLY.SUB.LIM", "evidence": "a maximum of five substitutes"}], "new_terms": []}
+{"provision_id": "dev-sp-007", "kind": "multi", "abstain": false, "tags": [{"term_id": "RST.FK", "evidence": "A direct free kick is awarded"}, {"term_id": "FOU.CON", "evidence": "trips or pushes an opponent"}], "new_terms": []}
+{"provision_id": "dev-sp-008", "kind": "multi", "abstain": false, "tags": [{"term_id": "FOU.HAN", "evidence": "deliberately handles the ball"}, {"term_id": "SAN.SND", "evidence": "is sent off"}], "new_terms": []}
+{"provision_id": "dev-sp-009", "kind": "multi", "abstain": false, "tags": [{"term_id": "SAN.CAU", "evidence": "shown a yellow card"}, {"term_id": "FOU.UNS", "evidence": "persistent dissent towards the referee"}], "new_terms": []}
+{"provision_id": "dev-sp-010", "kind": "multi", "abstain": false, "tags": [{"term_id": "SAN.SND", "evidence": "A player who is sent off may not take further part in the match"}, {"term_id": "SAN.BAN", "evidence": "an automatic one-match ban"}], "new_terms": []}
+{"provision_id": "dev-sp-011", "kind": "single", "abstain": false, "tags": [{"term_id": "RST.PEN", "evidence": "A penalty kick is awarded"}], "new_terms": []}
+{"provision_id": "dev-sp-012", "kind": "single", "abstain": false, "tags": [{"term_id": "FOU.POS", "evidence": "is in an offside position"}], "new_terms": []}
+{"provision_id": "dev-sp-013", "kind": "single", "abstain": false, "tags": [{"term_id": "RST.TI", "evidence": "play restarts with a throw-in"}], "new_terms": []}
+{"provision_id": "dev-sp-014", "kind": "single", "abstain": false, "tags": [{"term_id": "EQP.PRO", "evidence": "must wear shin guards"}], "new_terms": []}
+{"provision_id": "dev-sp-015", "kind": "new_novel", "abstain": false, "tags": [], "new_terms": [{"parent_id": "EQP", "label_hint": "Jewellery ban", "evidence": "must not wear any kind of jewellery"}]}
+{"provision_id": "dev-sp-016", "kind": "single", "abstain": false, "tags": [{"term_id": "EQP.BAL", "evidence": "a circumference of between 68 cm and 70 cm"}], "new_terms": []}
+{"provision_id": "dev-sp-017", "kind": "single", "abstain": false, "tags": [{"term_id": "OFF.AUT", "evidence": "decisions of the referee on facts connected with play are final"}], "new_terms": []}
+{"provision_id": "dev-sp-018", "kind": "single", "abstain": false, "tags": [{"term_id": "OFF.VID", "evidence": "The video assistant referee may assist the referee"}], "new_terms": []}
+{"provision_id": "dev-sp-019", "kind": "new_novel", "abstain": false, "tags": [], "new_terms": [{"parent_id": "RST", "label_hint": "Coin toss", "evidence": "the team that wins the toss decides which goal to attack"}]}
+{"provision_id": "dev-sp-020", "kind": "single", "abstain": false, "tags": [{"term_id": "SAF.INJ", "evidence": "suffers a suspected concussion"}], "new_terms": []}
+{"provision_id": "dev-sp-021", "kind": "abstain", "abstain": true, "tags": [], "new_terms": []}
+{"provision_id": "dev-sp-022", "kind": "single", "abstain": false, "tags": [{"term_id": "TIM.LEN", "evidence": "four quarters of 10 minutes each"}], "new_terms": []}
+{"provision_id": "dev-sp-023", "kind": "single", "abstain": false, "tags": [{"term_id": "TIM.OT", "evidence": "an overtime period of five minutes"}], "new_terms": []}
+{"provision_id": "dev-sp-024", "kind": "single", "abstain": false, "tags": [{"term_id": "TIM.OUT", "evidence": "entitled to two timeouts in the first half"}], "new_terms": []}
+{"provision_id": "dev-sp-025", "kind": "single", "abstain": false, "tags": [{"term_id": "RST.KO", "evidence": "begins with a jump ball"}], "new_terms": []}
+{"provision_id": "dev-sp-026", "kind": "single", "abstain": false, "tags": [{"term_id": "SCO.VAL", "evidence": "counts three points"}], "new_terms": []}
+{"provision_id": "dev-sp-027", "kind": "single", "abstain": false, "tags": [{"term_id": "TIM.CLK", "evidence": "attempt a shot within 24 seconds"}], "new_terms": []}
+{"provision_id": "dev-sp-028", "kind": "single", "abstain": false, "tags": [{"term_id": "FOU.POS", "evidence": "must not remain in the opponents' restricted area for more than three consecutive seconds"}], "new_terms": []}
+{"provision_id": "dev-sp-029", "kind": "single", "abstain": false, "tags": [{"term_id": "SAN.FOU", "evidence": "A player who commits five fouls must leave the game"}], "new_terms": []}
+{"provision_id": "dev-sp-030", "kind": "single", "abstain": false, "tags": [{"term_id": "RST.FT", "evidence": "is awarded two free throws"}], "new_terms": []}
+{"provision_id": "dev-sp-031", "kind": "multi", "abstain": false, "tags": [{"term_id": "FOU.UNS", "evidence": "fakes being fouled"}, {"term_id": "SAN.CAU", "evidence": "will receive a warning"}], "new_terms": []}
+{"provision_id": "dev-sp-032", "kind": "single", "abstain": false, "tags": [{"term_id": "PLY.NUM", "evidence": "five of whom are on the court at any time"}], "new_terms": []}
+{"provision_id": "dev-sp-033", "kind": "single", "abstain": false, "tags": [{"term_id": "EQP.KIT", "evidence": "wear shirts with numbers clearly visible"}], "new_terms": []}
+{"provision_id": "dev-sp-034", "kind": "single", "abstain": false, "tags": [{"term_id": "FLD.DIM", "evidence": "28 metres in length and 15 metres in width"}], "new_terms": []}
+{"provision_id": "dev-sp-035", "kind": "single", "abstain": false, "tags": [{"term_id": "FLD.GOA", "evidence": "The ring of the basket is placed 3.05 metres above the floor"}], "new_terms": []}
+{"provision_id": "dev-sp-036", "kind": "abstain", "abstain": true, "tags": [], "new_terms": []}

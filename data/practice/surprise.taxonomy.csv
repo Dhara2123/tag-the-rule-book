@@ -1,0 +1,56 @@
+code,name,description,parent_code
+FSR-01,Food hygiene and safety,"Rules that keep food safe to eat while it is stored, prepared and served",
+FSR-01-01,Temperature control,"Temperature rules for storing, cooking and holding food",FSR-01
+FSR-01-01-01,Cold storage temperature,"Maximum temperatures for chilled and frozen food in storage, transport and display",FSR-01-01
+FSR-01-01-02,Hot holding temperature,"Minimum temperatures for cooked food held hot, displayed or kept for service",FSR-01-01
+FSR-01-01-03,Cooking core temperature,Minimum core temperatures that food must reach during cooking to be safe,FSR-01-01
+FSR-01-02,Cross-contamination prevention,Keeping raw and ready-to-eat food apart to stop bacteria spreading (for allergens see ALG.CONTROL),FSR-01
+FSR-01-03,Handwashing and personal hygiene,When and how food handlers must wash hands and keep themselves clean,FSR-01
+FSR-01-04,Cleaning and disinfection,"Cleaning and disinfecting surfaces, utensils and equipment",FSR-01
+FSR-01-06,Water supply quality,"Quality of water used for drinking, washing food or cleaning equipment",FSR-01
+FSR-01-07,Food waste handling,Storage and removal of food waste and rubbish,FSR-01
+FSR-02,Allergens,Rules on food allergens in restaurants and packaged food,
+FSR-02-01,Allergen declaration,"Duty to state which allergens a dish or product contains, on a menu or label",FSR-02
+FSR-02-02,Allergen information on request,Duty to give allergen information to customers who ask,FSR-02
+FSR-02-03,Allergen cross-contact controls,"Practical steps that stop allergens spreading between dishes, such as separate utensils and surfaces",FSR-02
+FSR-03,Labelling and menus,What must or must not appear on food labels and menus,
+FSR-03-01,Ingredient list,Listing the ingredients of packaged food,FSR-03
+FSR-03-02,Nutrition information,Showing calories or nutrients on labels and menus,FSR-03
+FSR-03-03,Country of origin labelling,Showing where food or its main ingredient comes from,FSR-03
+FSR-03-04,Date marking,"Use-by and best-before dates, and rules on selling food past them",FSR-03
+FSR-03-05,Descriptive claims,"Rules on words used to sell food, such as handmade, traditional, organic or authentic",FSR-03
+FSR-04,Cuisine and product designations,"Protection of named foods, recipes and dietary claims",
+FSR-04-01,Geographical indication,Names reserved for foods made in a defined region,FSR-04
+FSR-04-02,Traditional recipe designation,Protection of registered traditional recipes and the use of the word traditional,FSR-04
+FSR-04-03,Organic standard,Standards a food must meet to be sold as organic,FSR-04
+FSR-04-04,Dietary certification,"Certificates needed to advertise halal, kosher, vegetarian or similar dishes",FSR-04
+FSR-05,Supply chain and sourcing,Where food comes from and how it is tracked,
+FSR-05-01,Traceability,Being able to identify suppliers and customers for each product,FSR-05
+FSR-05-02,Approved supplier requirement,Buying certain foods only from authority-approved suppliers,FSR-05
+FSR-05-03,Product withdrawal and recall,Removing unsafe food from sale and notifying the authority,FSR-05
+FSR-05-04,Import controls,"Border checks, certificates and permitted entry points for imported food",FSR-05
+FSR-06,Registration and premises,Permission to operate a food business and what premises must be like,
+FSR-06-01,Food business registration,Registering a food business with the authority before opening,FSR-06
+FSR-06-02,Licence duration and renewal,How long a licence lasts and how it is renewed,FSR-06
+FSR-06-03,Premises layout and equipment,"Structure, fittings, sinks and equipment that premises must have",FSR-06
+FSR-06-04,Mobile and street food vendors,Permits and trading zones for mobile food traders,FSR-06
+FSR-07,Training and staffing,"Training, supervision and fitness to work of food staff",
+FSR-07-01,Food handler certification,Training or certificates that food handlers must hold,FSR-07
+FSR-07-02,Supervisor requirement,A trained supervisor or manager who must be present or responsible,FSR-07
+FSR-07-03,Illness and exclusion from work,When ill staff must stay away from food handling,FSR-07
+FSR-08,Inspection and enforcement,Powers and procedures used to check and enforce compliance,
+FSR-08-01,Inspector access and powers,"Right of officers to enter premises, inspect food and records and take samples",FSR-08
+FSR-08-02,Hygiene rating display,Issuing and displaying hygiene ratings after inspections,FSR-08
+FSR-08-03,Improvement notice,Formal written orders requiring a business to fix a breach,FSR-08
+FSR-08-04,Appeal rights,"Right to challenge a notice, decision or penalty",FSR-08
+FSR-09,Penalties,Consequences for breaking the rules,
+FSR-09-01,Fine,Monetary penalty for an offence,FSR-09
+FSR-09-02,Closure order,Power to order premises to stop trading,FSR-09
+FSR-09-03,Licence suspension or revocation,Power to suspend or cancel a licence or registration,FSR-09
+FSR-10,Records and documentation,Duties to keep and show records,
+FSR-10-01,Temperature log keeping,The duty to measure and write down temperatures in a log (not the temperature limits themselves),FSR-10
+FSR-10-02,Food safety plan documentation,Keeping a written HACCP-based food safety plan and reviewing it,FSR-10
+FSR-10-03,Record retention,"How long invoices, supplier and other records must be kept",FSR-10
+FSR-11,Definitions and scope,Meaning of terms and what the rules cover,
+FSR-11-01,Definitions,Provisions that define words used in the rules,FSR-11
+FSR-11-02,Exemptions,Cases or groups the rules do not apply to,FSR-11

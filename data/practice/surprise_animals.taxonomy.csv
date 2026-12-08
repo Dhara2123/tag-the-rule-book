@@ -1,0 +1,32 @@
+code,name,description,parent_code
+ACW-01,Animal welfare,Standards for the physical and mental wellbeing of animals in human care,
+ACW-01-01,Housing and shelter requirement,"Shelter, space and environmental conditions an animal must be given",ACW-01
+ACW-01-02,Feeding and water requirement,Food and drinking water that must be provided to animals,ACW-01
+ACW-01-03,Veterinary care requirement,Access to veterinary examination and treatment,ACW-01
+ACW-01-04,Euthanasia requirement,Conditions and methods for humane killing of an animal,ACW-01
+ACW-02,Licensing and registration,"Permission to keep, breed, sell or exhibit animals",
+ACW-02-01,Licence application,How and when to apply for a licence and what the application must contain,ACW-02
+ACW-02-02,Licence renewal and duration,How long a licence lasts and how it is renewed,ACW-02
+ACW-02-03,Licence suspension and revocation,"Powers to suspend, withdraw or cancel a licence",ACW-02
+ACW-03,Breeding and sale,Rules on breeding animals and selling or transferring them,
+ACW-03-01,Breeding limit,Limits on how often or how many animals may be bred,ACW-03
+ACW-03-02,Sale and rehoming requirement,"Conditions for selling, giving away or rehoming an animal",ACW-03
+ACW-03-03,Minimum age for sale or transfer,Youngest age at which an animal may be sold or transferred,ACW-03
+ACW-04,Wildlife protection,"Protection of wild animals, birds and their habitats",
+ACW-04-01,Capture and possession restriction,"Limits on capturing, keeping or killing wild animals",ACW-04
+ACW-04-02,Habitat protection,Protection of the places where wild animals live or breed,ACW-04
+ACW-04-03,Import and export of species,Controls on bringing animals or animal products across borders,ACW-04
+ACW-04-04,Protected species listing,Lists of species that receive special legal protection,ACW-04
+ACW-05,Inspection and enforcement,Powers and procedures used to check and enforce compliance,
+ACW-05-01,Inspector access and powers,"Rights of inspectors to enter premises, examine animals and records",ACW-05
+ACW-05-02,Enforcement notice,Formal written orders requiring a person to fix a breach,ACW-05
+ACW-05-03,Appeal rights,"Right to challenge a decision, notice or penalty",ACW-05
+ACW-06,Penalties,Consequences for breaking the rules,
+ACW-06-01,Fine,Monetary penalty for an offence,ACW-06
+ACW-06-02,Ownership ban,Court or authority order banning a person from keeping animals,ACW-06
+ACW-06-03,Imprisonment,Prison sentences for serious offences,ACW-06
+ACW-07,Records and reporting,Duties to keep records and to report events to an authority,
+ACW-07-01,Record retention,What records must be kept and for how long,ACW-07
+ACW-08,Definitions and scope,Meaning of terms and who or what the rules cover,
+ACW-08-01,Definitions,Provisions that define words used in the rules,ACW-08
+ACW-08-02,Exemptions,Cases or groups the rules do not apply to,ACW-08

@@ -1,0 +1,594 @@
+{
+ "name": "sports-rules",
+ "terms": [
+  {
+   "id": "SCO",
+   "label": "Scoring",
+   "definition": "How points, goals and results are counted.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "SCO.GOAL",
+   "label": "Goal or try scored",
+   "definition": "When a goal, try, touchdown or basket counts as scored.",
+   "synonyms": [
+    "goal",
+    "try",
+    "touchdown",
+    "basket scored"
+   ],
+   "parent_id": "SCO"
+  },
+  {
+   "id": "SCO.VAL",
+   "label": "Points value",
+   "definition": "How many points or runs a particular score is worth.",
+   "synonyms": [
+    "points",
+    "worth",
+    "runs",
+    "three-pointer"
+   ],
+   "parent_id": "SCO"
+  },
+  {
+   "id": "SCO.RES",
+   "label": "Winning a game or match",
+   "definition": "How a game, set or match is won, including draws.",
+   "synonyms": [
+    "winner",
+    "won",
+    "draw",
+    "result"
+   ],
+   "parent_id": "SCO"
+  },
+  {
+   "id": "SCO.RES.TIE",
+   "label": "Tie-break",
+   "definition": "Method used to separate teams or players who are level.",
+   "synonyms": [
+    "tie-break",
+    "penalty shoot-out",
+    "super over",
+    "decider"
+   ],
+   "parent_id": "SCO.RES"
+  },
+  {
+   "id": "TIM",
+   "label": "Time and duration",
+   "definition": "Rules about how long play lasts and when it pauses.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "TIM.LEN",
+   "label": "Match length",
+   "definition": "How long a match, half, quarter or period lasts.",
+   "synonyms": [
+    "duration",
+    "halves",
+    "quarters",
+    "periods",
+    "minutes"
+   ],
+   "parent_id": "TIM"
+  },
+  {
+   "id": "TIM.BRK",
+   "label": "Interval",
+   "definition": "Scheduled break between halves, quarters, sets or ends.",
+   "synonyms": [
+    "half-time",
+    "interval",
+    "break",
+    "change of ends"
+   ],
+   "parent_id": "TIM"
+  },
+  {
+   "id": "TIM.OT",
+   "label": "Extra time",
+   "definition": "Additional playing time when the score is level.",
+   "synonyms": [
+    "overtime",
+    "extra time",
+    "extra period"
+   ],
+   "parent_id": "TIM"
+  },
+  {
+   "id": "TIM.OUT",
+   "label": "Timeout",
+   "definition": "Pause in play requested by a team or coach.",
+   "synonyms": [
+    "time-out",
+    "timeout",
+    "team timeout"
+   ],
+   "parent_id": "TIM"
+  },
+  {
+   "id": "TIM.CLK",
+   "label": "Shot or serve clock",
+   "definition": "Limit on how long a team or player may take to shoot, serve or bowl.",
+   "synonyms": [
+    "shot clock",
+    "serve clock",
+    "seconds to shoot",
+    "time violation"
+   ],
+   "parent_id": "TIM"
+  },
+  {
+   "id": "TIM.STP",
+   "label": "Stoppage time",
+   "definition": "Time added on for stoppages such as injuries and substitutions.",
+   "synonyms": [
+    "added time",
+    "injury time",
+    "stoppages"
+   ],
+   "parent_id": "TIM"
+  },
+  {
+   "id": "FOU",
+   "label": "Fouls and misconduct",
+   "definition": "Offences committed by players during play.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "FOU.CON",
+   "label": "Illegal contact",
+   "definition": "Physical fouls such as tripping, pushing, holding, charging or dangerous tackles.",
+   "synonyms": [
+    "trip",
+    "push",
+    "hold",
+    "tackle",
+    "charging"
+   ],
+   "parent_id": "FOU"
+  },
+  {
+   "id": "FOU.HAN",
+   "label": "Handling offence",
+   "definition": "Deliberately touching the ball with the hand or arm where that is not allowed.",
+   "synonyms": [
+    "handball",
+    "handles the ball",
+    "hand or arm"
+   ],
+   "parent_id": "FOU"
+  },
+  {
+   "id": "FOU.UNS",
+   "label": "Unsporting behaviour",
+   "definition": "Dissent, abuse, faking a foul, damaging equipment in anger or other unsporting conduct.",
+   "synonyms": [
+    "dissent",
+    "diving",
+    "simulation",
+    "abuse",
+    "unsportsmanlike"
+   ],
+   "parent_id": "FOU"
+  },
+  {
+   "id": "FOU.POS",
+   "label": "Position offence",
+   "definition": "Being in an illegal position, such as offside or staying too long in a restricted area.",
+   "synonyms": [
+    "offside",
+    "out of position",
+    "three seconds"
+   ],
+   "parent_id": "FOU"
+  },
+  {
+   "id": "SAN",
+   "label": "Sanctions",
+   "definition": "Penalties imposed on players, coaches or clubs.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "SAN.CAU",
+   "label": "Caution",
+   "definition": "Formal warning given to a player, such as a yellow card.",
+   "synonyms": [
+    "yellow card",
+    "booking",
+    "warning",
+    "cautioned"
+   ],
+   "parent_id": "SAN"
+  },
+  {
+   "id": "SAN.SND",
+   "label": "Sending-off",
+   "definition": "Player ordered to leave the field for the rest of the match.",
+   "synonyms": [
+    "red card",
+    "sent off",
+    "ejection",
+    "disqualified"
+   ],
+   "parent_id": "SAN"
+  },
+  {
+   "id": "SAN.TMP",
+   "label": "Temporary suspension",
+   "definition": "Player removed from play for a fixed time before returning.",
+   "synonyms": [
+    "sin bin",
+    "temporary suspension",
+    "minutes off"
+   ],
+   "parent_id": "SAN"
+  },
+  {
+   "id": "SAN.BAN",
+   "label": "Match ban",
+   "definition": "Suspension of a player from future matches.",
+   "synonyms": [
+    "suspended",
+    "ban",
+    "banned for"
+   ],
+   "parent_id": "SAN"
+  },
+  {
+   "id": "SAN.FIN",
+   "label": "Fine",
+   "definition": "Money penalty imposed on a player, coach or club.",
+   "synonyms": [
+    "fined",
+    "financial penalty"
+   ],
+   "parent_id": "SAN"
+  },
+  {
+   "id": "SAN.FOU",
+   "label": "Foul limit",
+   "definition": "Number of fouls after which a player must leave or the team is penalised.",
+   "synonyms": [
+    "personal fouls",
+    "fouled out",
+    "team fouls"
+   ],
+   "parent_id": "SAN"
+  },
+  {
+   "id": "RST",
+   "label": "Restarts and set pieces",
+   "definition": "How play starts and restarts.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "RST.KO",
+   "label": "Start of play",
+   "definition": "How the match or a period begins, such as a kick-off or jump ball.",
+   "synonyms": [
+    "kick-off",
+    "tip-off",
+    "jump ball",
+    "start of play"
+   ],
+   "parent_id": "RST"
+  },
+  {
+   "id": "RST.FK",
+   "label": "Free kick",
+   "definition": "Kick awarded to the opposing team after an offence.",
+   "synonyms": [
+    "direct free kick",
+    "indirect free kick"
+   ],
+   "parent_id": "RST"
+  },
+  {
+   "id": "RST.PEN",
+   "label": "Penalty",
+   "definition": "Penalty kick, penalty shot or penalty stroke awarded for a serious offence.",
+   "synonyms": [
+    "penalty kick",
+    "spot kick",
+    "penalty stroke"
+   ],
+   "parent_id": "RST"
+  },
+  {
+   "id": "RST.FT",
+   "label": "Free throw",
+   "definition": "Unopposed shot awarded in basketball after certain fouls.",
+   "synonyms": [
+    "free throws",
+    "foul shot"
+   ],
+   "parent_id": "RST"
+  },
+  {
+   "id": "RST.TI",
+   "label": "Throw-in and out of play",
+   "definition": "How play restarts when the ball leaves the field over a side line.",
+   "synonyms": [
+    "throw-in",
+    "lineout",
+    "out of bounds",
+    "touch line"
+   ],
+   "parent_id": "RST"
+  },
+  {
+   "id": "RST.CK",
+   "label": "Corner and goal kick",
+   "definition": "Restarts when the ball goes out over the goal line.",
+   "synonyms": [
+    "corner kick",
+    "goal kick"
+   ],
+   "parent_id": "RST"
+  },
+  {
+   "id": "PLY",
+   "label": "Players and teams",
+   "definition": "Rules about who plays and how teams are made up.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "PLY.NUM",
+   "label": "Team size",
+   "definition": "Number of players allowed on the field or in a squad.",
+   "synonyms": [
+    "number of players",
+    "eleven players",
+    "minimum players",
+    "squad size"
+   ],
+   "parent_id": "PLY"
+  },
+  {
+   "id": "PLY.SUB",
+   "label": "Substitutions",
+   "definition": "Replacing players during a match.",
+   "synonyms": [
+    "substitute",
+    "replacement",
+    "change of player"
+   ],
+   "parent_id": "PLY"
+  },
+  {
+   "id": "PLY.SUB.LIM",
+   "label": "Substitution limit",
+   "definition": "Maximum number of substitutions a team may make.",
+   "synonyms": [
+    "maximum substitutes",
+    "number of substitutions"
+   ],
+   "parent_id": "PLY.SUB"
+  },
+  {
+   "id": "PLY.SUB.CON",
+   "label": "Concussion substitute",
+   "definition": "Extra or like-for-like replacement for a player with a head injury.",
+   "synonyms": [
+    "concussion replacement",
+    "concussion substitute"
+   ],
+   "parent_id": "PLY.SUB"
+  },
+  {
+   "id": "PLY.CAP",
+   "label": "Captain",
+   "definition": "Role and duties of the team captain.",
+   "synonyms": [
+    "captain",
+    "skipper"
+   ],
+   "parent_id": "PLY"
+  },
+  {
+   "id": "PLY.ELI",
+   "label": "Eligibility",
+   "definition": "Who may play, such as age, registration or nationality rules.",
+   "synonyms": [
+    "eligible",
+    "registered",
+    "age limit",
+    "nationality"
+   ],
+   "parent_id": "PLY"
+  },
+  {
+   "id": "EQP",
+   "label": "Equipment",
+   "definition": "Rules about the ball, clothing and gear.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "EQP.BAL",
+   "label": "Ball specification",
+   "definition": "Size, weight, shape and pressure of the ball.",
+   "synonyms": [
+    "ball size",
+    "circumference",
+    "weight of the ball",
+    "inflation"
+   ],
+   "parent_id": "EQP"
+  },
+  {
+   "id": "EQP.KIT",
+   "label": "Kit and uniform",
+   "definition": "Shirts, numbers and colours players must wear.",
+   "synonyms": [
+    "jersey",
+    "shirt",
+    "numbers",
+    "colours",
+    "uniform"
+   ],
+   "parent_id": "EQP"
+  },
+  {
+   "id": "EQP.PRO",
+   "label": "Protective equipment",
+   "definition": "Mandatory safety gear such as shin guards, helmets or mouthguards.",
+   "synonyms": [
+    "shin guards",
+    "helmet",
+    "mouthguard",
+    "pads"
+   ],
+   "parent_id": "EQP"
+  },
+  {
+   "id": "EQP.RAC",
+   "label": "Racket, bat and stick",
+   "definition": "Rules for the size and shape of rackets, bats and sticks.",
+   "synonyms": [
+    "racket",
+    "bat",
+    "stick"
+   ],
+   "parent_id": "EQP"
+  },
+  {
+   "id": "FLD",
+   "label": "Field of play",
+   "definition": "The playing area and its fixtures.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "FLD.DIM",
+   "label": "Field dimensions",
+   "definition": "Length, width and size of the pitch or court.",
+   "synonyms": [
+    "length",
+    "width",
+    "metres",
+    "size of the court"
+   ],
+   "parent_id": "FLD"
+  },
+  {
+   "id": "FLD.MRK",
+   "label": "Markings",
+   "definition": "Lines, areas and circles marked on the playing surface.",
+   "synonyms": [
+    "lines",
+    "penalty area",
+    "three-point line",
+    "crease"
+   ],
+   "parent_id": "FLD"
+  },
+  {
+   "id": "FLD.GOA",
+   "label": "Goals, baskets and nets",
+   "definition": "Goalposts, crossbar, basket ring and net, and their height.",
+   "synonyms": [
+    "goalposts",
+    "crossbar",
+    "basket",
+    "ring",
+    "net height"
+   ],
+   "parent_id": "FLD"
+  },
+  {
+   "id": "OFF",
+   "label": "Officials",
+   "definition": "Referees, umpires and how decisions are made.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "OFF.AUT",
+   "label": "Referee authority",
+   "definition": "Powers of the referee or umpire, whose decisions are final.",
+   "synonyms": [
+    "referee",
+    "umpire",
+    "decision is final"
+   ],
+   "parent_id": "OFF"
+  },
+  {
+   "id": "OFF.VID",
+   "label": "Video review",
+   "definition": "Use of video or electronic replays to check or overturn decisions.",
+   "synonyms": [
+    "VAR",
+    "video assistant referee",
+    "television match official",
+    "replay",
+    "third umpire"
+   ],
+   "parent_id": "OFF"
+  },
+  {
+   "id": "OFF.CHL",
+   "label": "Player challenge",
+   "definition": "Request by a player, captain or team for a decision to be reviewed.",
+   "synonyms": [
+    "challenge",
+    "appeal",
+    "review request",
+    "DRS"
+   ],
+   "parent_id": "OFF"
+  },
+  {
+   "id": "SAF",
+   "label": "Safety and welfare",
+   "definition": "Protecting players and stopping play when unsafe.",
+   "synonyms": [],
+   "parent_id": null
+  },
+  {
+   "id": "SAF.INJ",
+   "label": "Injury and concussion",
+   "definition": "Handling injured players, including head injuries and concussion checks.",
+   "synonyms": [
+    "injury",
+    "concussion",
+    "head injury",
+    "medical"
+   ],
+   "parent_id": "SAF"
+  },
+  {
+   "id": "SAF.WEA",
+   "label": "Weather and conditions",
+   "definition": "Suspending or abandoning play because of rain, lightning, heat or bad light.",
+   "synonyms": [
+    "rain",
+    "lightning",
+    "bad light",
+    "heat"
+   ],
+   "parent_id": "SAF"
+  },
+  {
+   "id": "SAF.DOP",
+   "label": "Anti-doping",
+   "definition": "Prohibited substances and drug testing.",
+   "synonyms": [
+    "doping",
+    "prohibited substance",
+    "drug test"
+   ],
+   "parent_id": "SAF"
+  }
+ ]
+}

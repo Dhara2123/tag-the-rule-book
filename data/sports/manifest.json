@@ -1,0 +1,19 @@
+{
+  "splits": {
+    "dev": {
+      "provisions": "dev.provisions.jsonl",
+      "gold": "dev.gold.jsonl",
+      "taxonomy": "sports_taxonomy.json"
+    },
+    "heldout": {
+      "provisions": "heldout.provisions.jsonl",
+      "gold": "heldout.gold.jsonl",
+      "taxonomy": "sports_taxonomy.json"
+    },
+    "surprise": {
+      "provisions": "surprise.provisions.jsonl",
+      "gold": "surprise.gold.jsonl",
+      "taxonomy": "sports_taxonomy.csv"
+    }
+  }
+}
