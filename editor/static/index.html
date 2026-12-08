@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tag the Rulebook - Editor console</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --mute:#667085; --line:#e4e7ec; --brand:#2f5bea;
+          --ok:#12805c; --bad:#c4320a; --warn:#b54708; --new:#7a2ebd; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; align-items:center; gap:16px; padding:10px 18px; background:#101828; color:#fff; flex-wrap:wrap; }
+  header h1 { font-size:16px; margin:0; font-weight:600; }
+  header .meta { color:#c7cdd8; font-size:12px; }
+  header .spacer { flex:1; }
+  .chip { display:inline-block; padding:2px 8px; border-radius:10px; font-size:12px; background:#eef2ff; color:#3538cd; margin-right:4px; }
+  header .chip { background:#1d2939; color:#e4e7ec; }
+  button { font:inherit; border:1px solid var(--line); background:#fff; border-radius:6px; padding:5px 10px; cursor:pointer; }
+  button:hover { border-color:#98a2b3; }
+  button.primary { background:var(--brand); border-color:var(--brand); color:#fff; }
+  button.ok { color:var(--ok); } button.bad { color:var(--bad); }
+  button.on.ok { background:#ecfdf3; border-color:var(--ok); } button.on.bad { background:#fef3f2; border-color:var(--bad); }
+  header button { background:#1d2939; color:#fff; border-color:#344054; }
+  nav { display:flex; gap:4px; padding:8px 18px 0; border-bottom:1px solid var(--line); background:#fff; }
+  nav button { border:none; border-bottom:2px solid transparent; border-radius:0; padding:8px 12px; }
+  nav button.active { border-bottom-color:var(--brand); color:var(--brand); font-weight:600; }
+  .tab { display:none; } .tab.active { display:block; }
+  .review { display:grid; grid-template-columns:330px 1fr; height:calc(100vh - 96px); }
+  .side { border-right:1px solid var(--line); background:#fff; display:flex; flex-direction:column; min-height:0; }
+  .filters { padding:10px; border-bottom:1px solid var(--line); display:flex; flex-wrap:wrap; gap:4px; }
+  .filters button { padding:2px 8px; font-size:12px; border-radius:10px; }
+  .filters button.active { background:#101828; color:#fff; border-color:#101828; }
+  .filters input { width:100%; margin-top:6px; padding:5px 8px; border:1px solid var(--line); border-radius:6px; }
+  .list { overflow:auto; flex:1; }
+  .row { padding:8px 12px; border-bottom:1px solid #f2f4f7; cursor:pointer; }
+  .row:hover { background:#f9fafb; } .row.cur { background:#eef4ff; }
+  .row .pid { font-weight:600; font-size:12px; } .row .snip { color:var(--mute); font-size:12px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .b { font-size:11px; padding:1px 6px; border-radius:8px; margin-left:6px; }
+  .b-abstain { background:#fef3f2; color:var(--bad);} .b-new_term { background:#f4ebff; color:var(--new);} .b-low_conf { background:#fffaeb; color:var(--warn);}
+  .b-auto_accept { background:#ecfdf3; color:var(--ok);} .b-no_tags { background:#f2f4f7; color:var(--mute);} .b-done { background:#101828; color:#fff; }
+  .main { overflow:auto; padding:18px 22px 60px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:14px; }
+  .crumb { color:var(--mute); font-size:12px; margin-bottom:6px; }
+  .prov { font-size:16px; line-height:1.65; white-space:pre-wrap; }
+  .prev { color:var(--mute); font-size:12px; margin-top:8px; }
+  mark { border-radius:3px; padding:0 1px; }
+  .c0 { background:#d1e9ff; } .c1 { background:#d3f8df; } .c2 { background:#fdead7; } .c3 { background:#fbe8ff; } .c4 { background:#fef7c3; }
+  .cn { background:none; border-bottom:2px dashed var(--new); }
+  .tag { display:grid; grid-template-columns:10px 1fr auto; gap:10px; padding:10px 0; border-top:1px solid #f2f4f7; }
+  .tag:first-of-type { border-top:none; }
+  .sw { width:10px; border-radius:3px; }
+  .tag .id { font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12px; color:var(--mute); }
+  .tag .label { font-weight:600; } .tag .path, .tag .def { color:var(--mute); font-size:12px; }
+  .tag .ev { font-size:13px; margin-top:4px; } .tag.rejected { opacity:.5; } .tag.rejected .label { text-decoration:line-through; }
+  .bar { height:6px; width:120px; background:#f2f4f7; border-radius:3px; display:inline-block; vertical-align:middle; margin-right:6px; }
+  .bar > i { display:block; height:100%; border-radius:3px; }
+  .acts { display:flex; gap:6px; align-items:flex-start; }
+  h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--mute); }
+  .reason { color:var(--bad); }
+  .newterm input, .newterm textarea { width:100%; padding:5px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; }
+  .newterm label { font-size:12px; color:var(--mute); display:block; margin-top:6px; }
+  .search { position:fixed; right:24px; top:110px; width:430px; max-height:70vh; overflow:auto; background:#fff; border:1px solid #98a2b3;
+            border-radius:10px; box-shadow:0 12px 32px rgba(16,24,40,.18); padding:12px; display:none; z-index:10; }
+  .search input { width:100%; padding:7px 9px; border:1px solid var(--line); border-radius:6px; }
+  .hit { padding:7px 4px; border-bottom:1px solid #f2f4f7; cursor:pointer; } .hit:hover { background:#f9fafb; }
+  .footer { display:flex; gap:8px; align-items:center; position:sticky; bottom:0; background:var(--bg); padding:10px 0; }
+  .hint { color:var(--mute); font-size:12px; }
+  table { border-collapse:collapse; width:100%; background:#fff; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; font-size:13px; }
+  th { background:#f9fafb; font-weight:600; }
+  .pad { padding:18px 22px; }
+  .try textarea, .try input { width:100%; padding:7px 9px; border:1px solid var(--line); border-radius:6px; font:inherit; }
+  .try label { display:block; font-size:12px; color:var(--mute); margin:8px 0 3px; }
+  pre { background:#101828; color:#e4e7ec; padding:12px; border-radius:8px; overflow:auto; font-size:12px; }
+  .toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:#101828; color:#fff; padding:8px 14px; border-radius:8px; display:none; z-index:20; }
+  .toast.err { background:var(--bad); }
+  details.sl > summary { cursor:pointer; list-style:none; } details.sl > summary::-webkit-details-marker { display:none; }
+  details.sl > summary h3 { display:inline; } details.sl > summary::before { content:"▸ "; color:var(--mute); } details.sl[open] > summary::before { content:"▾ "; }
+  .steps { margin:10px 0; padding-left:20px; } .steps li { margin:4px 0; }
+  .qw { display:inline-block; padding:1px 7px; border-radius:9px; background:#f2f4f7; margin:2px 3px 2px 0; font-size:12px; }
+  .qw.h { background:#eef4ff; } .qw.p { background:#f9fafb; color:var(--mute); }
+  .src { font-size:11px; padding:1px 7px; border-radius:8px; white-space:nowrap; }
+  .s-hit { background:#d1e9ff; color:#1849a9; } .s-feedback { background:#fdead7; color:#93370d; } .s-parent { background:#d3f8df; color:#085d3a; }
+  .s-sibling { background:#fef7c3; color:#854a0e; } .s-child { background:#fbe8ff; color:#6f1877; } .s-precedent { background:#101828; color:#fff; }
+  .slrow { cursor:pointer; } .slrow:hover td { background:#f9fafb; } .slrow.sel td { background:#eef4ff; }
+  .slrow.chosen td:first-child { box-shadow:inset 3px 0 0 var(--ok); }
+  .mw { display:inline-block; font-size:12px; margin:1px 6px 1px 0; } .mw small { color:var(--mute); }
+  .sbar { height:5px; width:70px; background:#f2f4f7; border-radius:3px; display:block; margin-top:4px; } .sbar > i { display:block; height:100%; background:var(--brand); border-radius:3px; }
+  .slprev { font-size:14px; line-height:1.6; background:#f9fafb; border:1px solid var(--line); border-radius:8px; padding:8px 10px; margin:8px 0; }
+  .slprev mark { background:#fef08a; }
+  .warnbox { background:#fffaeb; border:1px solid #fedf89; border-radius:8px; padding:8px 10px; margin:8px 0; color:#7a2e0e; font-size:13px; }
+  kbd { border:1px solid var(--line); border-bottom-width:2px; border-radius:4px; padding:0 4px; font-size:11px; background:#fff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tag the Rulebook &middot; Editor console</h1>
+  <span class="meta" id="taxmeta"></span>
+  <span class="spacer"></span>
+  <span id="stats"></span>
+  <button id="bulk" title="Accept every unreviewed provision whose tags are all high-confidence">Accept all high-confidence</button>
+  <button id="export">Export reviewed tags</button>
+</header>
+<nav>
+  <button data-tab="review" class="active">Review queue</button>
+  <button data-tab="gaps">Taxonomy gaps</button>
+  <button data-tab="try">Try a provision</button>
+</nav>
+
+<section class="tab active" id="tab-review">
+  <div class="review">
+    <aside class="side">
+      <div class="filters" id="filters"></div>
+      <div class="list" id="list"></div>
+    </aside>
+    <main class="main" id="main"></main>
+  </div>
+</section>
+
+<section class="tab pad" id="tab-gaps"></section>
+
+<section class="tab pad try" id="tab-try">
+  <div class="card">
+    <h3>Tag one provision live</h3>
+    <div class="hint" id="livehint"></div>
+    <label>Provision text</label>
+    <textarea id="t-text" rows="5">The creditor shall deliver or place in the mail the loan estimate not later than the third business day after the creditor receives the consumer's written application.</textarea>
+    <label>Heading path (A &gt; B &gt; C)</label>
+    <input id="t-head" value="Regulation Z &gt; Subpart E &gt; 1026.19 Certain mortgage transactions">
+    <label>Previous provision (optional)</label>
+    <input id="t-prev" value="">
+    <label>Document ID (one document = one session)</label>
+    <input id="t-doc" value="try">
+    <div style="margin-top:10px"><button class="primary" id="t-go">Tag it</button> <span class="hint">The result is added to the review queue.</span></div>
+  </div>
+  <div id="t-out"></div>
+</section>
+
+<div class="search" id="search">
+  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px">
+    <b id="s-title">Find a term</b><button id="s-close">Close</button>
+  </div>
+  <input id="s-q" placeholder="Search by label, words or term ID">
+  <div id="s-res"></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const BUCKETS = {all:"All", unreviewed:"To review", abstain:"Abstained", new_term:"New term", low_conf:"Low confidence", auto_accept:"High confidence", reviewed:"Reviewed"};
+const BLABEL = {abstain:"abstain", new_term:"new term", low_conf:"low conf", auto_accept:"high conf", no_tags:"no tags"};
+const PRIORITY = {abstain:0, new_term:1, low_conf:2, no_tags:3, auto_accept:4};
+let S = {data:null, filter:"unreviewed", q:"", cur:null, work:{}, terms:{}, search:null, opened:{}};
+
+async function api(path, body) {
+  const r = await fetch(path, body === undefined ? {} : {method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify(body)});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+function toast(msg, err) { const t = $("#toast"); t.textContent = msg; t.className = "toast" + (err ? " err" : ""); t.style.display = "block"; clearTimeout(t._h); t._h = setTimeout(() => t.style.display = "none", 2600); }
+
+async function load(keepCur) {
+  S.data = await api("/api/state");
+  S.short = {};
+  Object.assign(S.terms, S.data.terms);
+  const tx = S.data.taxonomy;
+  $("#taxmeta").textContent = `${tx.name} (${tx.terms} terms) - model: ${S.data.live}`;
+  $("#livehint").textContent = `Live model: ${S.data.live}. Editor decisions saved so far are used as precedents.`;
+  renderStats(); renderFilters(); renderList();
+  if (!keepCur || !S.cur) S.cur = visible()[0]?.key || null;
+  renderMain();
+}
+function items() { return S.data ? S.data.items : []; }
+function byKey(k) { return items().find(i => i.key === k); }
+function visible() {
+  let xs = items().filter(i => {
+    const f = S.filter;
+    if (f === "all") return true;
+    if (f === "reviewed") return !!i.decision;
+    if (f === "unreviewed") return !i.decision;
+    return i.bucket === f;
+  });
+  if (S.q) { const q = S.q.toLowerCase(); xs = xs.filter(i => (i.text + " " + i.provision_id).toLowerCase().includes(q)); }
+  return xs.sort((a, b) => (!!a.decision - !!b.decision) || (PRIORITY[a.bucket] - PRIORITY[b.bucket]));
+}
+function renderStats() {
+  const st = S.data.stats, ar = st.acceptance_rate;
+  $("#stats").innerHTML = `<span class="chip">reviewed ${st.reviewed}/${st.total}</span>` +
+    `<span class="chip">model tags accepted ${ar == null ? "-" : Math.round(ar * 100) + "%"}</span>` +
+    `<span class="chip" title="Provisions whose tags are all at or above the threshold, with no new terms">` +
+      `bulk-acceptable ${st.bulk_acceptable} (${Math.round(st.bulk_share * 100)}%) at &ge;${st.auto_accept_threshold}</span>` +
+    (st.avg_review_seconds == null ? "" :
+      `<span class="chip" title="Average time per manual review, times the provisions that can skip review">` +
+      `${st.avg_review_seconds}s per review, ~${st.minutes_saved} min saved</span>`) +
+    `<span class="chip">${st.tokens.toLocaleString()} tokens, $${st.cost_usd.toFixed(4)}</span>` +
+    `<span class="chip">editor memory ${st.memory_size}</span>`;
+  $("#bulk").textContent = `Accept all ≥ ${st.auto_accept_threshold}`;
+}
+function renderFilters() {
+  const counts = {all: items().length, reviewed: items().filter(i => i.decision).length};
+  counts.unreviewed = counts.all - counts.reviewed;
+  for (const i of items()) counts[i.bucket] = (counts[i.bucket] || 0) + 1;
+  $("#filters").innerHTML = Object.entries(BUCKETS).map(([k, v]) =>
+    `<button data-f="${k}" class="${S.filter === k ? "active" : ""}">${v} ${counts[k] || 0}</button>`).join("") +
+    `<input id="fq" placeholder="Filter by text or ID" value="${esc(S.q)}">`;
+  $("#filters").querySelectorAll("button").forEach(b => b.onclick = () => { S.filter = b.dataset.f; renderFilters(); renderList(); });
+  $("#fq").oninput = e => { S.q = e.target.value; renderList(); };
+}
+function renderList() {
+  $("#list").innerHTML = visible().map(i => `<div class="row ${i.key === S.cur ? "cur" : ""}" data-k="${esc(i.key)}">
+      <div class="pid">${esc(i.provision_id)}<span class="b b-${i.bucket}">${BLABEL[i.bucket]}</span>${i.decision ? '<span class="b b-done">reviewed</span>' : ""}</div>
+      <div class="snip">${esc(i.text)}</div></div>`).join("") || `<div class="pad hint">Nothing here. Use "Try a provision" or pick another filter.</div>`;
+  $("#list").querySelectorAll(".row").forEach(r => r.onclick = () => { S.cur = r.dataset.k; renderList(); renderMain(); });
+}
+
+function working(it) {
+  if (S.work[it.key]) return S.work[it.key];
+  const d = it.decision;
+  let w;
+  if (d) {
+    const modelIds = new Set(it.result.tags.map(t => t.term_id));
+    w = { tags: d.final_tags.map(t => ({...t, confidence: (it.result.tags.find(x => x.term_id === t.term_id) || {}).confidence, status: "accepted", origin: modelIds.has(t.term_id) ? "model" : "editor"})),
+          news: d.approved_new_terms.map(n => ({...n, status: "approved"})), note: d.note || "",
+          actions: (d.actions || []).filter(a => a.action === "added" || a.action === "replaced") };
+    for (const t of it.result.tags) if (d.rejected_tags.includes(t.term_id)) w.tags.push({...t, status: "rejected", origin: "model"});
+  } else {
+    w = { tags: it.result.tags.map(t => ({...t, status: "pending", origin: "model"})),
+          news: it.result.new_terms.map(n => ({...n, status: "pending"})), note: "", actions: [] };
+  }
+  w.opened = Date.now();
+  return S.work[it.key] = w;
+}
+async function ensureTerms(ids) {
+  const miss = ids.filter(i => i && !S.terms[i]);
+  await Promise.all(miss.map(async i => { try { S.terms[i] = await api("/api/term?id=" + encodeURIComponent(i)); } catch (e) {} }));
+}
+function highlight(text, spans) {
+  const owner = new Array(text.length).fill(null);
+  spans.forEach(sp => { if (!sp.ev) return; const at = text.indexOf(sp.ev); if (at < 0) return;
+    for (let i = at; i < at + sp.ev.length; i++) if (owner[i] === null) owner[i] = sp.cls; });
+  let out = "", cur = null, buf = "";
+  const flush = () => { if (buf) out += cur ? `<mark class="${cur}">${esc(buf)}</mark>` : esc(buf); buf = ""; };
+  for (let i = 0; i < text.length; i++) { if (owner[i] !== cur) { flush(); cur = owner[i]; } buf += text[i]; }
+  flush(); return out;
+}
+function confColor(c) { return c >= 0.8 ? "#12805c" : c >= 0.6 ? "#2f5bea" : c >= 0.45 ? "#b54708" : "#c4320a"; }
+
+async function renderMain() {
+  const it = byKey(S.cur);
+  if (!it) { $("#main").innerHTML = `<div class="hint">Select a provision on the left.</div>`; return; }
+  const w = working(it);
+  await ensureTerms([...w.tags.map(t => t.term_id), ...w.news.map(n => n.parent_id)]);
+  const spans = w.tags.map((t, i) => ({ev: t.status === "rejected" ? "" : t.evidence, cls: "c" + (i % 5)}))
+    .concat(w.news.filter(n => n.status !== "rejected").map(n => ({ev: n.evidence, cls: "cn"})));
+  const ab = it.result.abstain;
+  const tagHtml = w.tags.map((t, i) => {
+    const tm = S.terms[t.term_id] || {label: "?", path: [], definition: ""};
+    const c = t.confidence;
+    return `<div class="tag ${t.status}">
+      <div class="sw c${i % 5}"></div>
+      <div><div><span class="label">${esc(tm.label)}</span> <span class="id">${esc(t.term_id)}</span>
+          ${t.origin === "editor" ? '<span class="chip">added by editor</span>' : ""}${t.replaced_from ? `<span class="chip">replaced ${esc(t.replaced_from)}</span>` : ""}</div>
+        <div class="path">${esc((tm.path || []).slice(0, -1).join(" > "))}</div>
+        <div class="def">${esc(tm.definition)}</div>
+        <div class="ev">"${esc(t.evidence)}"</div>
+        ${c != null ? `<div class="hint"><span class="bar"><i style="width:${Math.round(c * 100)}%;background:${confColor(c)}"></i></span>confidence ${c.toFixed(2)}</div>` : ""}</div>
+      <div class="acts">
+        <button class="ok ${t.status === "accepted" ? "on" : ""}" data-a="acc" data-i="${i}" title="Accept (${i + 1})">Accept</button>
+        <button class="bad ${t.status === "rejected" ? "on" : ""}" data-a="rej" data-i="${i}" title="Reject">Reject</button>
+        <button data-a="rep" data-i="${i}" title="Replace with another term">Replace</button></div></div>`;
+  }).join("");
+  const newHtml = w.news.map((n, i) => {
+    const p = S.terms[n.parent_id] || {label: "?", path: []};
+    return `<div class="card newterm" style="border-color:${n.status === "approved" ? "var(--ok)" : n.status === "rejected" ? "var(--bad)" : "var(--new)"}">
+      <h3 style="color:var(--new)">New term proposal ${n.status !== "pending" ? "- " + n.status : ""}</h3>
+      <label>Label</label><input data-n="${i}" data-f="label" value="${esc(n.label)}">
+      <label>Parent</label><div><span class="id">${esc(n.parent_id)}</span> ${esc((p.path || []).join(" > "))}</div>
+      <label>Rationale</label><textarea data-n="${i}" data-f="rationale" rows="2">${esc(n.rationale)}</textarea>
+      <label>Evidence</label><div class="ev">"${esc(n.evidence)}"</div>
+      <div style="margin-top:8px" class="acts"><button class="ok ${n.status === "approved" ? "on" : ""}" data-na="app" data-i="${i}">Approve</button>
+        <button class="bad ${n.status === "rejected" ? "on" : ""}" data-na="rej" data-i="${i}">Reject</button></div></div>`;
+  }).join("");
+  $("#main").innerHTML = `
+    <div class="card">
+      <div class="crumb">${esc(it.doc_id)} &middot; ${esc(it.provision_id)} &middot; ${esc(it.heading_path.join(" > ") || "(no heading)")}</div>
+      <div class="prov" id="provtext">${highlight(it.text, spans)}</div>
+      ${it.previous_provision ? `<div class="prev"><b>Previous provision:</b> ${esc(it.previous_provision.slice(-300))}</div>` : ""}
+      ${it.usage ? `<div class="hint" style="margin-top:8px">${it.usage.llm_calls} model call(s), ${it.usage.input_tokens} in / ${it.usage.output_tokens} out tokens, $${(it.usage.cost_usd || 0).toFixed(5)}</div>` : ""}
+      ${it.precedents && it.precedents.length ? `<div class="hint">Used editor precedents: ${it.precedents.map(esc).join(", ")}</div>` : ""}
+    </div>
+    ${ab.abstained ? `<div class="card"><h3>Agent abstained</h3><div class="reason">${esc(ab.reason)}</div>
+        <div class="hint" style="margin-top:6px">Closest taxonomy terms (no model call):</div><div id="cands"></div></div>` : ""}
+    <div class="card"><h3>Tags</h3>${tagHtml || '<div class="hint">No tags. Select words in the provision and press "Add tag from selection", or pick a candidate above.</div>'}
+      <div style="margin-top:10px"><button id="addsel">Add tag from selection</button> <span class="hint">Select the evidence words in the provision first.</span></div></div>
+    ${newHtml}
+    <details class="card sl" id="sl" ${S.slOpen ? "open" : ""}><summary><h3>How the shortlist was built</h3>
+      <span class="hint"> &middot; which taxonomy terms the AI could choose from, and why each one was offered</span></summary>
+      <div id="slbody"><div class="hint">Loading...</div></div></details>
+    <div class="card"><h3>Note for the record (optional)</h3><input id="note" style="width:100%;padding:6px 8px;border:1px solid var(--line);border-radius:6px" value="${esc(w.note)}"></div>
+    <div class="footer"><button class="primary" id="save">Save and next</button><button id="accall">Accept all and next</button>
+      <span class="hint"><kbd>j</kbd>/<kbd>k</kbd> move &middot; <kbd>a</kbd> accept all and next &middot; <kbd>Enter</kbd> save &middot; <kbd>1</kbd>-<kbd>9</kbd> toggle tag &middot; Pending items are accepted on save</span></div>`;
+  $("#main").querySelectorAll("[data-a]").forEach(b => b.onclick = () => tagAction(it, +b.dataset.i, b.dataset.a));
+  $("#main").querySelectorAll("[data-na]").forEach(b => b.onclick = () => { const n = w.news[+b.dataset.i]; n.status = b.dataset.na === "app" ? (n.status === "approved" ? "pending" : "approved") : (n.status === "rejected" ? "pending" : "rejected"); renderMain(); });
+  $("#main").querySelectorAll("[data-n]").forEach(el => el.oninput = () => { w.news[+el.dataset.n][el.dataset.f] = el.value; });
+  $("#note").oninput = e => { w.note = e.target.value; };
+  $("#save").onclick = () => save(it, false);
+  $("#accall").onclick = () => save(it, true);
+  $("#sl").ontoggle = () => { S.slOpen = $("#sl").open; if (S.slOpen) renderShortlist(it); };
+  if (S.slOpen) renderShortlist(it);
+  $("#addsel").onclick = () => {
+    const sel = window.getSelection(); const txt = sel ? sel.toString().trim() : "";
+    if (!txt || !it.text.includes(txt)) { toast("Select words inside the provision text first", true); return; }
+    openSearch({mode: "add", key: it.key, evidence: txt}, txt);
+  };
+  if (ab.abstained) {
+    const cs = await api("/api/candidates?key=" + encodeURIComponent(it.key));
+    $("#cands").innerHTML = cs.map(c => `<div class="hit" data-id="${esc(c.id)}"><b>${esc(c.label)}</b> <span class="id">${esc(c.id)}</span><div class="hint">${esc(c.path.slice(0, -1).join(" > "))}</div></div>`).join("");
+    $("#cands").querySelectorAll(".hit").forEach(h => h.onclick = () => {
+      const sel = window.getSelection(); const txt = sel ? sel.toString().trim() : "";
+      const ev = txt && it.text.includes(txt) ? txt : it.text;
+      S.terms[h.dataset.id] = cs.find(c => c.id === h.dataset.id);
+      w.tags.push({term_id: h.dataset.id, evidence: ev, confidence: null, status: "accepted", origin: "editor"});
+      w.actions.push({term_id: h.dataset.id, action: "added"});
+      if (ev === it.text) toast("Added with the whole provision as evidence; select words first to narrow it");
+      renderMain();
+    });
+  }
+}
+const SRC = {hit: "word match", feedback: "second search", parent: "parent", sibling: "sibling", child: "child", precedent: "editor precedent"};
+const FIELD = {label: "name", synonyms: "other words", definition: "description", "parent path": "parent path"};
+const PART = {provision: "", heading: " (heading)", previous: " (previous provision)"};
+const srcOf = c => c.found_by === "feedback" ? "feedback" : c.source;
+function slWhy(c, byId) {
+  const via = c.via && byId[c.via] ? `#${byId[c.via].rank} ` : "";
+  const top = c.words.slice(0, 3).map(w => `"${w.word}"`).join(", ");
+  switch (srcOf(c)) {
+    case "hit": return c.found_by === "meaning" ? "Close in meaning to the provision (embeddings), even without shared words."
+      : !c.words.length ? "Shares no words with the provision; it ranked here only on the score inherited from its parent."
+      : `Shares words with the provision: ${top}${c.found_by === "keywords+meaning" ? ", and is also close in meaning" : ""}.`;
+    case "feedback": return `Added by a second search${c.feedback_words.length ? ` using words common among the top matches (${c.feedback_words.slice(0, 5).join(", ")})` : " (none of the extra words appear in this term; it came in on the provision's own words and its parent's score)"}. In the first search it ranked below the top ${S.short && S.short[S.cur] ? S.short[S.cur].settings.top_k : 30}.`;
+    case "parent": return `Broader term above ${via}${c.via_label}. Offered so the AI can fall back to the general term if no specific one fits.`;
+    case "sibling": return `Same parent as ${via}${c.via_label}. Offered so the AI can compare close alternatives.`;
+    case "child": return `Narrower term under ${via}${c.via_label}. Offered so the AI can pick the most specific term.`;
+    case "precedent": return `Editors accepted this term on a similar, already-reviewed provision (${c.via}).`;
+  }
+  return "";
+}
+function wordMarks(text, words) {
+  if (!words.length) return esc(text);
+  const re = new RegExp("\\b(" + words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")\\w*", "gi");
+  let out = "", last = 0, m;
+  while ((m = re.exec(text))) { out += esc(text.slice(last, m.index)) + `<mark>${esc(m[0])}</mark>`; last = m.index + m[0].length; }
+  return out + esc(text.slice(last));
+}
+async function renderShortlist(it) {
+  S.short = S.short || {};
+  let r = S.short[it.key];
+  if (!r) {
+    try { r = S.short[it.key] = await api("/api/shortlist?key=" + encodeURIComponent(it.key)); }
+    catch (e) { $("#slbody").innerHTML = `<div class="reason">${esc(e.message)}</div>`; return; }
+  }
+  if (S.cur !== it.key || !$("#slbody")) return;
+  const cs = r.candidates, byId = Object.fromEntries(cs.map(c => [c.term_id, c]));
+  const n = k => r.counts[k] || 0, max = Math.max(...cs.map(c => c.score), 1e-9);
+  const chosen = cs.filter(c => c.chosen);
+  const f = S.slFilter || "all";
+  const show = cs.filter(c => f === "all" || (f === "chosen" ? c.chosen || c.editor_kept : srcOf(c) === f));
+  const qws = r.query_words.slice(0, 24).map(w => `<span class="qw ${w.weight < 0.5 ? "p" : w.weight < 1 ? "h" : ""}" title="weight ${w.weight}">${esc(w.word)}</span>`).join("");
+  const chips = [["all", `All ${cs.length}`], ["chosen", "AI chose / editor kept"], ...Object.keys(SRC).filter(k => n(k)).map(k => [k, `${SRC[k]} ${n(k)}`])]
+    .map(([k, l]) => `<button data-slf="${k}" class="${f === k ? "active" : ""}" style="padding:2px 8px;font-size:12px;border-radius:10px;${f === k ? "background:#101828;color:#fff" : ""}">${esc(l)}</button>`).join(" ");
+  $("#slbody").innerHTML = `
+    <ol class="steps">
+      <li><b>Read the provision.</b> Filler words such as "the" and "shall" were dropped and endings trimmed. These words were searched
+        (darker = counts more; heading words count 0.6&times;, previous-provision words 0.15&times;):<div>${qws}</div></li>
+      <li><b>Word search</b> scored all <b>${r.taxonomy.terms}</b> terms in <i>${esc(r.taxonomy.name)}</i>. Rare words count more; a word found in a term's
+        name counts more than one in its description; a term also inherits part of its parent's score. The top <b>${n("hit")}</b> were kept${r.settings.embeddings ? ", merged with a meaning-based (embedding) search" : ""}.</li>
+      <li><b>Second search</b> added <b>${n("feedback")}</b> term(s) using words that are common among the top matches, for terms worded differently from the provision.</li>
+      <li><b>Family members</b> were added so the AI can choose the right level: <b>${n("parent")}</b> parent(s), <b>${n("sibling")}</b> sibling(s), <b>${n("child")}</b> child term(s).</li>
+      <li><b>Editor precedents:</b> ${r.precedents.length ? r.precedents.map(p => `${esc(p.provision_id)} (similarity ${p.similarity}, accepted ${p.accepted.map(esc).join(", ") || "-"})`).join("; ") + ` added <b>${n("precedent")}</b> term(s)` : r.settings.editor_memory ? "no similar reviewed provision found" : "off"}.</li>
+      <li><b>Capped at ${r.settings.max_candidates}.</b> The AI saw these <b>${cs.length}</b> terms (not the whole taxonomy) and chose
+        ${chosen.length ? chosen.map(c => `<b>${esc(c.label)}</b> (#${c.rank})`).join(", ") : "none"}.</li>
+    </ol>
+    ${r.missing.length ? `<div class="warnbox"><b>Not in the shortlist:</b> ${r.missing.map(m => `${esc(m.label)} <span class="id">${esc(m.term_id)}</span> (${esc(m.why)})`).join("; ")}.
+      The search missed this term, so the AI could not choose it. Its wording may need more synonyms.</div>` : ""}
+    <div class="hint">Recomputed now with the current settings and editor memory (this provision's own review is left out). No model call.</div>
+    <div class="slprev" id="slprev">${esc(it.text)}</div>
+    <div class="hint" style="margin-bottom:6px">Click a row to highlight the words that matched it.</div>
+    <div style="margin-bottom:8px">${chips}</div>
+    <table><tr><th>#</th><th>Term</th><th>How it got on the list</th><th>Matching words <span class="hint">(where in the term &middot; score)</span></th><th>Score</th><th>Outcome</th></tr>
+    ${show.map(c => `<tr class="slrow ${c.chosen ? "chosen" : ""}" data-t="${esc(c.term_id)}">
+      <td>${c.rank}</td>
+      <td><b>${esc(c.label)}</b> <span class="id">${esc(c.term_id)}</span><div class="hint">${esc(c.path.join(" > "))}</div></td>
+      <td><span class="src s-${srcOf(c)}">${SRC[srcOf(c)]}</span><div class="hint" style="margin-top:3px">${esc(slWhy(c, byId))}</div></td>
+      <td>${c.words.slice(0, 6).map(w => `<span class="mw"><b>${esc(w.word)}</b>${esc(PART[w.from[0]] || "")} <small>${w.fields.map(x => FIELD[x] || x).join(", ")} &middot; ${w.score.toFixed(1)}</small></span>`).join("") || '<span class="hint">none</span>'}
+        ${c.parent_bonus > 0 ? `<div class="hint">+${c.parent_bonus.toFixed(1)} inherited from its parent</div>` : ""}</td>
+      <td>${(c.score / max * 100).toFixed(0)}<span class="sbar"><i style="width:${Math.round(c.score / max * 100)}%"></i></span></td>
+      <td>${c.chosen ? '<span class="chip" style="background:#ecfdf3;color:var(--ok)">AI chose</span>' : ""}${c.editor_kept ? '<span class="chip">editor kept</span>' : ""}
+        ${c.editor_rejected ? '<span class="chip" style="background:#fef3f2;color:var(--bad)">capped: editors rejected</span>' : ""}</td></tr>`).join("")}
+    </table>
+    <div class="hint" style="margin-top:6px">Score is relative to the top candidate (100). Family members get a share of the score of the term that brought them in.</div>`;
+  $("#slbody").querySelectorAll("[data-slf]").forEach(b => b.onclick = () => { S.slFilter = b.dataset.slf; renderShortlist(it); });
+  $("#slbody").querySelectorAll(".slrow").forEach(row => row.onclick = () => {
+    $("#slbody").querySelectorAll(".slrow").forEach(x => x.classList.toggle("sel", x === row));
+    const c = byId[row.dataset.t];
+    $("#slprev").innerHTML = wordMarks(it.text, c.words.filter(w => w.from.includes("provision")).map(w => w.word));
+  });
+}
+function tagAction(it, i, a) {
+  const w = working(it), t = w.tags[i];
+  if (a === "acc") t.status = t.status === "accepted" ? "pending" : "accepted";
+  if (a === "rej") t.status = t.status === "rejected" ? "pending" : "rejected";
+  if (a === "rep") { openSearch({mode: "replace", key: it.key, index: i}, (S.terms[t.term_id] || {}).label || ""); return; }
+  renderMain();
+}
+function openSearch(ctx, q) {
+  S.search = ctx; $("#search").style.display = "block";
+  $("#s-title").textContent = ctx.mode === "replace" ? "Replace with" : "Tag the selected words with";
+  $("#s-q").value = q || ""; $("#s-q").focus(); runSearch();
+}
+let _st;
+function runSearch() { clearTimeout(_st); _st = setTimeout(async () => {
+  const res = await api("/api/search?q=" + encodeURIComponent($("#s-q").value));
+  $("#s-res").innerHTML = res.map(t => `<div class="hit" data-id="${esc(t.id)}"><b>${esc(t.label)}</b> <span class="id">${esc(t.id)}</span>
+     <div class="hint">${esc(t.path.slice(0, -1).join(" > "))}</div><div class="hint">${esc(t.definition)}</div></div>`).join("") || '<div class="hint">No match</div>';
+  $("#s-res").querySelectorAll(".hit").forEach(h => h.onclick = () => pickTerm(res.find(t => t.id === h.dataset.id)));
+}, 150); }
+function pickTerm(term) {
+  const ctx = S.search, it = byKey(ctx.key), w = working(it);
+  S.terms[term.id] = term;
+  if (ctx.mode === "replace") {
+    const t = w.tags[ctx.index];
+    w.actions.push({term_id: t.term_id, action: "replaced", replaced_by: term.id});
+    w.tags[ctx.index] = {...t, replaced_from: t.origin === "model" ? t.term_id : t.replaced_from, term_id: term.id, status: "accepted", origin: "editor", confidence: null};
+  } else {
+    w.tags.push({term_id: term.id, evidence: ctx.evidence, confidence: null, status: "accepted", origin: "editor"});
+    w.actions.push({term_id: term.id, action: "added"});
+  }
+  closeSearch(); renderMain();
+}
+function closeSearch() { $("#search").style.display = "none"; S.search = null; }
+
+async function save(it, acceptAll) {
+  const w = working(it);
+  if (acceptAll) { w.tags.forEach(t => { if (t.status === "pending") t.status = "accepted"; }); w.news.forEach(n => { if (n.status === "pending") n.status = "approved"; }); }
+  const kept = w.tags.filter(t => t.status !== "rejected");
+  const actions = w.actions.slice();
+  for (const t of w.tags) if (t.origin === "model") actions.push({term_id: t.term_id, action: t.status === "rejected" ? "rejected" : "accepted"});
+  const body = {key: it.key, editor: localStorage.getItem("editor") || "editor",
+    final_tags: kept.map(t => ({term_id: t.term_id, evidence: t.evidence})),
+    rejected_tags: [...w.tags.filter(t => t.status === "rejected").map(t => t.term_id), ...w.tags.filter(t => t.replaced_from).map(t => t.replaced_from)],
+    approved_new_terms: w.news.filter(n => n.status !== "rejected").map(n => ({label: n.label, parent_id: n.parent_id, rationale: n.rationale, evidence: n.evidence})),
+    rejected_new_terms: w.news.filter(n => n.status === "rejected").map(n => n.label),
+    note: w.note, actions, seconds: Math.round((Date.now() - w.opened) / 1000)};
+  try {
+    await api("/api/decision", body);
+    delete S.work[it.key];
+    const vis = visible(); const idx = vis.findIndex(i => i.key === it.key);
+    const next = vis[idx + 1] || vis.find(i => !i.decision && i.key !== it.key);
+    await load(true);
+    if (next) S.cur = next.key;
+    renderList(); renderMain(); toast("Saved. The tagger will use this as a precedent.");
+  } catch (e) { toast(e.message, true); }
+}
+
+async function renderGaps() {
+  const gs = await api("/api/gaps");
+  $("#tab-gaps").innerHTML = `<div class="card"><h3>Taxonomy gaps</h3><div class="hint">New-term proposals grouped across provisions and documents.
+      Repeated proposals under the same parent are strong candidates for a taxonomy update. Approve them in the review queue.</div></div>` +
+    (gs.length ? `<table><tr><th>Suggested term</th><th>Under</th><th>Proposals</th><th>Approved</th><th>Other labels</th><th>Example evidence</th><th>Provisions</th></tr>` +
+      gs.map(g => `<tr><td><b>${esc(g.label)}</b><div class="hint">${esc(g.rationale)}</div></td><td><span class="id">${esc(g.parent_id)}</span><div class="hint">${esc(g.parent_path)}</div></td>
+        <td>${g.count}</td><td>${g.approved}</td><td>${g.labels.slice(1).map(esc).join("<br>")}</td><td>${g.evidence.map(e => `"${esc(e)}"`).join("<br>")}</td>
+        <td>${g.provisions.slice(0, 6).map(esc).join(", ")}${g.provisions.length > 6 ? " ..." : ""}</td></tr>`).join("") + `</table>`
+      : `<div class="hint">No new-term proposals yet.</div>`);
+}
+
+async function tryIt() {
+  const body = {text: $("#t-text").value, heading_path: $("#t-head").value, previous_provision: $("#t-prev").value, doc_id: $("#t-doc").value || "try"};
+  $("#t-go").disabled = true; $("#t-out").innerHTML = '<div class="hint">Tagging...</div>';
+  try {
+    const it = await api("/api/tag", body);
+    await load(true); S.cur = it.key;
+    $("#t-out").innerHTML = `<div class="card"><h3>Strict JSON reply</h3><pre>${esc(JSON.stringify(it.result, null, 2))}</pre>
+      <button class="primary" id="t-review">Review it</button></div>`;
+    $("#t-review").onclick = () => { S.filter = "all"; switchTab("review"); renderFilters(); renderList(); renderMain(); };
+  } catch (e) { $("#t-out").innerHTML = `<div class="card reason">${esc(e.message)}</div>`; }
+  $("#t-go").disabled = false;
+}
+
+function switchTab(t) {
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.tab === t));
+  document.querySelectorAll(".tab").forEach(s => s.classList.toggle("active", s.id === "tab-" + t));
+  if (t === "gaps") renderGaps();
+}
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+$("#s-close").onclick = closeSearch; $("#s-q").oninput = runSearch;
+$("#t-go").onclick = tryIt;
+$("#export").onclick = () => { location.href = "/api/export"; };
+$("#bulk").onclick = async () => { const r = await api("/api/bulk_accept", {}); toast(`Accepted ${r.accepted} high-confidence provisions`); await load(true); };
+document.addEventListener("keydown", e => {
+  if (["INPUT", "TEXTAREA"].includes(document.activeElement.tagName)) { if (e.key === "Escape") { closeSearch(); document.activeElement.blur(); } return; }
+  if (!$("#tab-review").classList.contains("active")) return;
+  const vis = visible(), idx = vis.findIndex(i => i.key === S.cur), it = byKey(S.cur);
+  if (e.key === "j" && vis[idx + 1]) { S.cur = vis[idx + 1].key; renderList(); renderMain(); }
+  else if (e.key === "k" && idx > 0) { S.cur = vis[idx - 1].key; renderList(); renderMain(); }
+  else if (e.key === "a" && it) save(it, true);
+  else if (e.key === "Enter" && it) save(it, false);
+  else if (e.key === "Escape") closeSearch();
+  else if (/^[1-9]$/.test(e.key) && it) { const w = working(it), t = w.tags[+e.key - 1]; if (t) { t.status = t.status === "rejected" ? "accepted" : "rejected"; renderMain(); } }
+});
+load().catch(e => toast(e.message, true));
+</script>
+</body>
+</html>
